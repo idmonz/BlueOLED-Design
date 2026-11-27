@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "test_group_fraction": 0.2,
+  "acyclic_radius": 2,
+  "acyclic_bits": 2048,
+  "acyclic_tanimoto": 0.8,
+  "bootstrap_draws": 1000,
+  "gap_ev": [0.0, 0.2],
+  "min_f1": 0.05,
+  "s1_ev": [2.7, 3.2]
+}

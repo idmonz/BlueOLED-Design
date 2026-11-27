@@ -1,0 +1,33 @@
+{
+  "settings_sha256": "dc1d5934dfafd4ebd310bcc147af820cbff0c2f4fbd9398b348b170605e3bf7d",
+  "outer_folds": {
+    "1": 247,
+    "2": 236,
+    "3": 264,
+    "4": 239,
+    "5": 237
+  },
+  "group_calibration_counts": {
+    "1": 154,
+    "2": 154,
+    "3": 154,
+    "4": 154,
+    "5": 154
+  },
+  "test_scope": "No 358 evaluation IDs, outcomes or model selection inputs",
+  "outer_fold_sha256": "105c249f0ceaca991551ce1e8cbcb8e80c3dfab0bbf433d20dee4e6ca7a77aea",
+  "models": [
+    "raw_td_dft",
+    "mean_residual",
+    "ols",
+    "rf_descriptor",
+    "rf_morgan",
+    "rf_combined",
+    "rf_delta_lf",
+    "rf_delta_descriptor_lf",
+    "rf_delta_morgan_lf",
+    "rf_delta_combined_lf",
+    "extra_delta_combined_lf",
+    "nested_mae_selection"
+  ]
+}

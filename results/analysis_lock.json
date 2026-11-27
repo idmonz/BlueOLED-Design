@@ -1,0 +1,42 @@
+{
+  "inputs_sha256": {
+    "config/analysis.json": "43bc78ca5fe9c515b16a9aa7fc9ba9b93e0607af47d6dcacfc5466dc22259ff0",
+    "data/processed/paired_gap.parquet": "1f8dba7783fd7b39c80969ad2837588a5d621f96faabd54699229bff6c979d32",
+    "data/processed/paired_screening.parquet": "1f8dba7783fd7b39c80969ad2837588a5d621f96faabd54699229bff6c979d32",
+    "data/processed/parent_screening.parquet": "9e056ff24943c71fc325536bc20195adcce9213f0712867bff23fcbab148def5"
+  },
+  "raw_sources_sha256": {
+    "zenodo": "e2dec6da547ac972cd25340a4f48e236289ae185e32cf8368afaa70712636e28",
+    "liverpool": "4a6b5408f7a467b2ce508f768aa51cf18bc10856910269de9875b3e27102f000",
+    "psdi_v3": "31df4286add1a18a0e492a5eebfe6589d32c280f528c3c6b9220feacbd0939ef"
+  },
+  "settings": {
+    "seed": 42,
+    "test_group_fraction": 0.2,
+    "acyclic_radius": 2,
+    "acyclic_bits": 2048,
+    "acyclic_tanimoto": 0.8,
+    "bootstrap_draws": 1000,
+    "gap_ev": [
+      0.0,
+      0.2
+    ],
+    "min_f1": 0.05,
+    "s1_ev": [
+      2.7,
+      3.2
+    ]
+  },
+  "training": "M0 identity; M1 development mean residual; M2 OLS with intercept in development",
+  "eligibility": "signed gaps; paired gap and fully joined screening analyzed separately",
+  "claims": "within the preselected paired benchmark; SC-NEVPT2 computational reference",
+  "split_sha256": "f8830537f264fe82d1681d5db15bb9f809847de120d76e52a54a8420471a397d",
+  "sample_counts": {
+    "development": 1223,
+    "locked_test": 358
+  },
+  "group_counts": {
+    "development": 960,
+    "locked_test": 241
+  }
+}

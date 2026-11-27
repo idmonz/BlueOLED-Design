@@ -1,0 +1,1029 @@
+[
+  {
+    "id": "ASIHOZ",
+    "tier": 1,
+    "record_id": "saaj0-cnd35",
+    "record_url": "https://data-collections.psdi.ac.uk/records/saaj0-cnd35",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/saaj0-cnd35/files/ASIHOZ.out/content",
+    "bytes": 47573262,
+    "published_md5": "30727dc2df2df1f2976930bd40ae3baa",
+    "status": "PASS",
+    "local_log": "phase2/20261127-p2-01/evidence/source_files/ASIHOZ.out",
+    "sha256": "0a0797ffd8831fe1699226d356f55af1f4f86db068c89a77edfb96370615ab15",
+    "casscf_gradient_convergence": 188922,
+    "orca_normal_termination": 623988,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 190159,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 618790,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 618976,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_DIRECT"
+  },
+  {
+    "id": "QIHFAQ",
+    "tier": 1,
+    "record_id": "9vxfv-36t78",
+    "record_url": "https://data-collections.psdi.ac.uk/records/9vxfv-36t78",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/9vxfv-36t78/files/QIHFAQ.out/content",
+    "bytes": 172151529,
+    "published_md5": "a4ee42c895a4ab8d9f2ddc6f7de495c2",
+    "status": "PASS",
+    "local_log": "phase2/20261127-p2-01/evidence/source_files/QIHFAQ.out",
+    "sha256": "3e883890b447fbd80c78792a26b6b5f3f32bada2cab5dda0ece56f9e3041677f",
+    "casscf_gradient_convergence": 674197,
+    "orca_normal_termination": 2239139,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 229,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 232,
+        "input": "nel 8"
+      },
+      {
+        "line": 233,
+        "input": "norb 8"
+      },
+      {
+        "line": 237,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 248,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 676340,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 2229446,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 2229632,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_DIRECT"
+  },
+  {
+    "id": "GATFUE",
+    "tier": 2,
+    "record_id": "5x1ze-xs780",
+    "record_url": "https://data-collections.psdi.ac.uk/records/5x1ze-xs780",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/5x1ze-xs780/files/GATFUE.out/content",
+    "bytes": 56396851,
+    "published_md5": "92551ad8166f2c50b82a3b632e6c2494",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/GATFUE.out",
+    "sha256": "1bb71b968ebde7a6b69506a5390c71f9fd3564bc5129731dacb8dd992ffc4d24",
+    "casscf_gradient_convergence": 223925,
+    "orca_normal_termination": 737631,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 225180,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 732007,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 732165,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "NOFRUX",
+    "tier": 2,
+    "record_id": "35z2j-vg637",
+    "record_url": "https://data-collections.psdi.ac.uk/records/35z2j-vg637",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/35z2j-vg637/files/NOFRUX.out/content",
+    "bytes": 162826266,
+    "published_md5": "6ac708597e9c800eeb8970e431bab9ec",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/NOFRUX.out",
+    "sha256": "74be895eed98986a7b466da4ebe5356dbab0f58881d1ae9c4b22c65b7216ab8a",
+    "casscf_gradient_convergence": 634081,
+    "orca_normal_termination": 2117076,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 636184,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 2107731,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 2107928,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "SAJQUP",
+    "tier": 2,
+    "record_id": "wmk2g-ek742",
+    "record_url": "https://data-collections.psdi.ac.uk/records/wmk2g-ek742",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/wmk2g-ek742/files/SAJQUP.out/content",
+    "bytes": 7808965,
+    "published_md5": "762ddae974768e17e3035980d2d2d78a",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/SAJQUP.out",
+    "sha256": "7c8e7639c1275e51d9dce83a7ff12f907952a4e2215e65fb8d31a1ba08313786",
+    "casscf_energy_convergence": 31464,
+    "casscf_gradient_convergence": 31465,
+    "orca_normal_termination": 105654,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 229,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 232,
+        "input": "nel 8"
+      },
+      {
+        "line": 233,
+        "input": "norb 8"
+      },
+      {
+        "line": 237,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 248,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 32018,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 103059,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 103248,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "ZOWJUQ",
+    "tier": 2,
+    "record_id": "z4622-g9y03",
+    "record_url": "https://data-collections.psdi.ac.uk/records/z4622-g9y03",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/z4622-g9y03/files/ZOWJUQ.out/content",
+    "bytes": 61083191,
+    "published_md5": "ad7b4e237a1f7a0f05a4eca24a4b9fc2",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/ZOWJUQ.out",
+    "sha256": "f0afe24d4a564f34822144116df9a30dd5a1115592d8fb6b19930c724bd3468c",
+    "casscf_gradient_convergence": 237784,
+    "orca_normal_termination": 800433,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 239076,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 794451,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 794613,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "ATUSAL",
+    "tier": 3,
+    "record_id": "r0r52-f1t97",
+    "record_url": "https://data-collections.psdi.ac.uk/records/r0r52-f1t97",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/r0r52-f1t97/files/ATUSAL.out/content",
+    "bytes": 105534467,
+    "published_md5": "17e45938c2f72b71c1a5e90c88fef34c",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/ATUSAL.out",
+    "sha256": "b18d87af521627c4b08015d53e134dd92a94f1b1f620a3608b972fe8c6b69f79",
+    "casscf_gradient_convergence": 413762,
+    "orca_normal_termination": 1377357,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 415534,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 1369690,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 1369895,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "FEVXOW",
+    "tier": 3,
+    "record_id": "e58w1-p0n13",
+    "record_url": "https://data-collections.psdi.ac.uk/records/e58w1-p0n13",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/e58w1-p0n13/files/FEVXOW.out/content",
+    "bytes": 51050116,
+    "published_md5": "d2d274d403dafda56318ea0856ee31c3",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/FEVXOW.out",
+    "sha256": "3f702d81cd9a2b84badfc1c3e0461535fa3e7bcc025cef029a340997545f05bd",
+    "casscf_gradient_convergence": 203026,
+    "orca_normal_termination": 668918,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 204228,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 663587,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 663749,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "WOKPIX",
+    "tier": 3,
+    "record_id": "jxsgc-6mq26",
+    "record_url": "https://data-collections.psdi.ac.uk/records/jxsgc-6mq26",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/jxsgc-6mq26/files/WOKPIX.out/content",
+    "bytes": 164622793,
+    "published_md5": "912c9d04707507aa2106769e853424ba",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/WOKPIX.out",
+    "sha256": "facdeb85c9359e492c543e0af0e6b751420690a44269b2c54b306709c22814dc",
+    "casscf_gradient_convergence": 655148,
+    "orca_normal_termination": 2138192,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 657272,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 2128999,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 2129152,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "AFOJUC",
+    "tier": 4,
+    "record_id": "zsvj4-r7154",
+    "record_url": "https://data-collections.psdi.ac.uk/records/zsvj4-r7154",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/zsvj4-r7154/files/AFOJUC.out/content",
+    "bytes": 27397375,
+    "published_md5": "b9d8761876868914cfd78c1506950a1b",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/AFOJUC.out",
+    "sha256": "3b958a9c17defc9aabc0ad4c72b6877d99eeebc0e8b868b033d4060681f6da6d",
+    "casscf_gradient_convergence": 108223,
+    "orca_normal_termination": 361993,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 109161,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 357766,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 357971,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "AFUZUZ",
+    "tier": 4,
+    "record_id": "eqgzm-tt826",
+    "record_url": "https://data-collections.psdi.ac.uk/records/eqgzm-tt826",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/eqgzm-tt826/files/AFUZUZ.out/content",
+    "bytes": 58017396,
+    "published_md5": "465d3ee75543fbbb972878b4becbfb4a",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/AFUZUZ.out",
+    "sha256": "b24fca8c0380908e7cd22ce7a76a7a3bb6ddc1a23f41e5a8cfaccdeb408db05c",
+    "casscf_gradient_convergence": 225803,
+    "orca_normal_termination": 759376,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 227120,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 753507,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 753710,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "AJUFAN",
+    "tier": 4,
+    "record_id": "t8nf9-cb804",
+    "record_url": "https://data-collections.psdi.ac.uk/records/t8nf9-cb804",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/t8nf9-cb804/files/AJUFAN.out/content",
+    "bytes": 62622942,
+    "published_md5": "6ac78150bb6ec97be0b8fad4dc49d130",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/AJUFAN.out",
+    "sha256": "d434466034cf90f8ccb64c2d6b31b1286d0047c0a3e48c90f932ca904aa94b3f",
+    "casscf_gradient_convergence": 241608,
+    "orca_normal_termination": 818830,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 229,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 232,
+        "input": "nel 8"
+      },
+      {
+        "line": 233,
+        "input": "norb 8"
+      },
+      {
+        "line": 237,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 248,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 242954,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 812760,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 812960,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "AKEQAJ",
+    "tier": 4,
+    "record_id": "92129-rjx91",
+    "record_url": "https://data-collections.psdi.ac.uk/records/92129-rjx91",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/92129-rjx91/files/AKEQAJ.out/content",
+    "bytes": 49071688,
+    "published_md5": "b481877aa5beb41d3607c67b6e0082fc",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/AKEQAJ.out",
+    "sha256": "239977031b0dfafeb7a0a8d7164d5e921b48e8aa9ae7891b3e6c439c5601f2e6",
+    "casscf_gradient_convergence": 194708,
+    "orca_normal_termination": 645385,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 229,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 232,
+        "input": "nel 8"
+      },
+      {
+        "line": 233,
+        "input": "norb 8"
+      },
+      {
+        "line": 237,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 248,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 195925,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 639945,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 640142,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "IPUMUC",
+    "tier": 5,
+    "record_id": "2ewnd-wk670",
+    "record_url": "https://data-collections.psdi.ac.uk/records/2ewnd-wk670",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/2ewnd-wk670/files/IPUMUC.out/content",
+    "bytes": 4789381,
+    "published_md5": "cfce0686e37efc13e42cac67a97eacd6",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/IPUMUC.out",
+    "sha256": "13b9ba663808f891d29da9bc9ec45b6bb847685fd98d875bf2125010c7b20ebd",
+    "casscf_gradient_convergence": 19904,
+    "orca_normal_termination": 66275,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 229,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 232,
+        "input": "nel 8"
+      },
+      {
+        "line": 233,
+        "input": "norb 8"
+      },
+      {
+        "line": 237,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 248,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 20331,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 64080,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 64236,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "QIBKER",
+    "tier": 5,
+    "record_id": "t9g3q-awv64",
+    "record_url": "https://data-collections.psdi.ac.uk/records/t9g3q-awv64",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/t9g3q-awv64/files/QIBKER.out/content",
+    "bytes": 30731323,
+    "published_md5": "77896a78f73d3fb6efc552a82e875a26",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/QIBKER.out",
+    "sha256": "ffd292573c9c483746b2dec77f91971917f708064db85df07bf5c24bc9c5c566",
+    "casscf_gradient_convergence": 121959,
+    "orca_normal_termination": 404221,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 122996,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 399904,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 400091,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_CROSS"
+  },
+  {
+    "id": "BOPFUI",
+    "tier": 5,
+    "record_id": "2de78-hbd74",
+    "record_url": "https://data-collections.psdi.ac.uk/records/2de78-hbd74",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/2de78-hbd74/files/BOPFUI.out/content",
+    "bytes": 10742946,
+    "published_md5": "1159a997d7ddcd6cafc77c13eccffa87",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/BOPFUI.out",
+    "sha256": "4d9d26889d480f8c49b931b18fbedf0e63c20ea84c061239b53e99f212dddd65",
+    "casscf_gradient_convergence": 43714,
+    "orca_normal_termination": 144822,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 44392,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 141924,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 142114,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_DIRECT"
+  },
+  {
+    "id": "PELJOG",
+    "tier": 5,
+    "record_id": "v036m-nq637",
+    "record_url": "https://data-collections.psdi.ac.uk/records/v036m-nq637",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/v036m-nq637/files/PELJOG.out/content",
+    "bytes": 4784204,
+    "published_md5": "e6e3b4e4df97f069e0a4e3a84cd34d3a",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/PELJOG.out",
+    "sha256": "1adc997f01100e74a22f597f840f4687a30a6efce2f844ab377f23ae93bb9157",
+    "casscf_gradient_convergence": 19905,
+    "orca_normal_termination": 66200,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 229,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 232,
+        "input": "nel 8"
+      },
+      {
+        "line": 233,
+        "input": "norb 8"
+      },
+      {
+        "line": 237,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 248,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 20321,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 64017,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 64170,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_DIRECT"
+  },
+  {
+    "id": "FAXYUZ",
+    "tier": 5,
+    "record_id": "sp1jc-21n47",
+    "record_url": "https://data-collections.psdi.ac.uk/records/sp1jc-21n47",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/sp1jc-21n47/files/FAXYUZ.out/content",
+    "bytes": 13878671,
+    "published_md5": "75db8680d3b9c613431593e62bd4e9c1",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/FAXYUZ.out",
+    "sha256": "c157ddd859f5d8564819144525b33782682068afca45aa8822fd589f9045fead",
+    "casscf_gradient_convergence": 55699,
+    "orca_normal_termination": 185982,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 229,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 232,
+        "input": "nel 8"
+      },
+      {
+        "line": 233,
+        "input": "norb 8"
+      },
+      {
+        "line": 237,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 248,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 56394,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 182762,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 182949,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_DIRECT"
+  },
+  {
+    "id": "SSOXAM02",
+    "tier": 5,
+    "record_id": "ahme5-hz525",
+    "record_url": "https://data-collections.psdi.ac.uk/records/ahme5-hz525",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/ahme5-hz525/files/SSOXAM02.out/content",
+    "bytes": 3364667,
+    "published_md5": "7fc4cefba1b384e8156cf262f7419f30",
+    "status": "PASS",
+    "local_log": "phase2_5/20261127-p25-01/evidence/logs/SSOXAM02.out",
+    "sha256": "5f818564aa57749d68a634baa7c47e3c6c9a4cca23ce71f69b544d275345e5ea",
+    "casscf_gradient_convergence": 15049,
+    "orca_normal_termination": 47303,
+    "orca_version": "6.1.0",
+    "orca_version_line": 54,
+    "protocol_input_lines": [
+      {
+        "line": 225,
+        "input": "! def2-TZVPP AutoAux LARGEPRINT"
+      },
+      {
+        "line": 228,
+        "input": "nel 8"
+      },
+      {
+        "line": 229,
+        "input": "norb 8"
+      },
+      {
+        "line": 233,
+        "input": "PTMethod SC_NEVPT2"
+      },
+      {
+        "line": 244,
+        "input": "QDType  QD_VANVLECK"
+      }
+    ],
+    "SA-CASSCF_energy_line": 15437,
+    "SA-CASSCF_ground": [
+      1,
+      0
+    ],
+    "SC-NEVPT2 diagonal_energy_line": 45422,
+    "SC-NEVPT2 diagonal_ground": [
+      1,
+      0
+    ],
+    "QD-NEVPT2_energy_line": 45590,
+    "QD-NEVPT2_ground": [
+      1,
+      0
+    ],
+    "alignment": "VERIFIED_DIRECT"
+  }
+]

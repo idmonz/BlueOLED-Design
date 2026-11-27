@@ -1,0 +1,87 @@
+{
+  "original_gaussian": [
+    {
+      "id": "ASIHOZ",
+      "file": "evidence\\liverpool_logs\\ASIHOZ-1.log",
+      "sha256": "2845c09f0dd0a5344dadaca411fbf801630c9f8355ce40f4f60254fca75b9def",
+      "route": "#p td=(nstates=3,50-50) m062x def2svp integral=ultrafine",
+      "gaussian_atoms": 39,
+      "status": "PASS"
+    },
+    {
+      "id": "QIHFAQ",
+      "file": "evidence\\liverpool_logs\\QIHFAQ-1.log",
+      "sha256": "1f31b103883302d0ad7340a0e6324657947bddb732b2fd3e49df083d735be31b",
+      "route": "#p td=(nstates=3,50-50) m062x def2svp integral=ultrafine",
+      "gaussian_atoms": 92,
+      "status": "PASS"
+    },
+    {
+      "id": "GITWEO",
+      "file": "evidence\\liverpool_logs\\GITWEO-1.log",
+      "sha256": "7ef1a3289807e3a63ffd4aaf037a6d218ba344e8d06883be5f973dd4e290e6b1",
+      "route": "#p td=(nstates=3,50-50) m062x def2svp integral=ultrafine",
+      "gaussian_atoms": 37,
+      "status": "PASS"
+    },
+    {
+      "id": "MUKJOR",
+      "file": "evidence\\liverpool_logs\\MUKJOR-1.log",
+      "sha256": "7ac74b92389f5e6d4c51eb9d60dd0dd91234a168ce34da6ae7e3e42b529402b5",
+      "route": "#p td=(nstates=3,50-50) m062x def2svp integral=ultrafine",
+      "gaussian_atoms": 50,
+      "status": "PASS"
+    },
+    {
+      "id": "VUYYIA",
+      "file": "evidence\\liverpool_logs\\VUYYIA-1.log",
+      "sha256": "8f8fae2eb18ab53213a2f69012371ab102e41dd0593e5d4c348e1a72e647a7d8",
+      "route": "#p td=(nstates=3,50-50) m062x def2svp integral=ultrafine",
+      "gaussian_atoms": 98,
+      "status": "PASS"
+    }
+  ],
+  "geometry": [
+    {
+      "id": "ASIHOZ",
+      "status": "PASS",
+      "heavy_atoms": 25,
+      "rmsd_angstrom": 0.3309633045883839,
+      "max_abs_bond_delta_angstrom": 0.04819583102617697,
+      "max_abs_torsion_delta_degree": 37.14480038768056,
+      "aromatic_rings_measured": 1,
+      "bla_paths_measured": 12,
+      "max_abs_bla_delta_angstrom": 0.019576468968715677,
+      "geometry_mapping_cov_factors": [
+        1.3,
+        1.3
+      ],
+      "optimal_alignment_within_symmetry_matches": 4
+    },
+    {
+      "id": "QIHFAQ",
+      "status": "PASS",
+      "heavy_atoms": 40,
+      "rmsd_angstrom": 0.2931124735431144,
+      "max_abs_bond_delta_angstrom": 0.08839273029478933,
+      "max_abs_torsion_delta_degree": 12.954791877700586,
+      "aromatic_rings_measured": 3,
+      "bla_paths_measured": 2,
+      "max_abs_bla_delta_angstrom": 0.0141250294224049,
+      "geometry_mapping_cov_factors": [
+        1.3,
+        1.3
+      ],
+      "optimal_alignment_within_symmetry_matches": 768
+    }
+  ],
+  "engines_on_path": {
+    "orca": null,
+    "g16": null,
+    "gaussian": null,
+    "nwchem": null,
+    "psi4": null
+  },
+  "execution": "Crossed electronic-structure reruns not performed; input templates are prepared",
+  "coordinate_sources": "Liverpool archived TD-DFT geometries and PSDI deposited optimized XYZ."
+}

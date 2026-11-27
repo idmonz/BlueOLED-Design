@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ASIHOZ",
+    "record": "saaj0-cnd35",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/saaj0-cnd35/files/ASIHOZ.out/content",
+    "output_bytes": 47573262,
+    "output_md5": "30727dc2df2df1f2976930bd40ae3baa",
+    "output_sha256": "0a0797ffd8831fe1699226d356f55af1f4f86db068c89a77edfb96370615ab15",
+    "xyz_sha256": "1717cbea80360059423bb23d45b5a56661e76e1524a1cf64c8b76634ee047a5f",
+    "xyz_md5": "9cefcd2d5d732ac3075455c60bb48bd5",
+    "status": "PASS"
+  },
+  {
+    "id": "QIHFAQ",
+    "record": "9vxfv-36t78",
+    "public_url": "https://data-collections.psdi.ac.uk/api/records/9vxfv-36t78/files/QIHFAQ.out/content",
+    "output_bytes": 172151529,
+    "output_md5": "a4ee42c895a4ab8d9f2ddc6f7de495c2",
+    "output_sha256": "3e883890b447fbd80c78792a26b6b5f3f32bada2cab5dda0ece56f9e3041677f",
+    "xyz_sha256": "519f5a2dc60e5bf23dac25b026833da3007b86af9d92ffcfc84224bcb1892e53",
+    "xyz_md5": "529958d88c27fa6236e203de889bc6cc",
+    "status": "PASS"
+  }
+]

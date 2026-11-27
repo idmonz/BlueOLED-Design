@@ -1,0 +1,46 @@
+{
+  "parent_source": "data/processed/parent_screening.parquet",
+  "paired_exclusion_source": "data/processed/paired_clean.parquet",
+  "parent_pool_n": 47327,
+  "excluded_by_prior_paired_id_or_connectivity": 1581,
+  "eligible_parent_pool_n": 45746,
+  "enrolled_without_hf_n": 15,
+  "enrollment_order": [
+    "tddft_best",
+    "novel_scaffold",
+    "random"
+  ],
+  "initial_budget": {
+    "tddft_best": 5,
+    "novel_scaffold": 5,
+    "random": 5,
+    "ai_best": 5,
+    "predictive_uncertainty": 5,
+    "blue_tadf_literature": 5
+  },
+  "fixed_policies": {
+    "tddft_best": "lowest normalized distance from all three screening windows, tie by refcode",
+    "novel_scaffold": "same ranking with disjoint registered IDs, unique unseen non-empty Bemis-Murcko",
+    "random": "uniform within sorted remaining eligible pool, seed 42",
+    "ai_best": "enrol only after alignment gate opens, pre-registered candidate ranking and no duplicate connectivity",
+    "predictive_uncertainty": "enrol only after alignment gate opens, broad calibrated candidate scores and no duplicate connectivity",
+    "blue_tadf_literature": "check DOI and exact structure, harmonize solid/solution and computed targets, exclude prior paired connectivity"
+  },
+  "later_retrieval_budgets": [
+    10,
+    25,
+    50,
+    100
+  ],
+  "engines_path": {
+    "orca": null,
+    "g16": null,
+    "g09": null,
+    "gaussian": null,
+    "nwchem": null,
+    "psi4": null
+  },
+  "crossed_case_inputs": "phase2/20261127-p2-01/quantum_inputs",
+  "calculation_status": "BLOCKED_NO_VERIFIED_ENGINE",
+  "current_archive_verified_n": 19
+}

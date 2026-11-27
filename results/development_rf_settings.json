@@ -1,0 +1,57 @@
+{
+  "scope": "exploratory, 5-fold group CV on development only; locked holdout never used",
+  "primary_split_sha256": "f8830537f264fe82d1681d5db15bb9f809847de120d76e52a54a8420471a397d",
+  "forest": {
+    "n_estimators": 200,
+    "max_features": "sqrt",
+    "min_samples_leaf": 3,
+    "random_state": 42,
+    "n_jobs": 3
+  },
+  "validation": "GroupKFold",
+  "features": "10 RDKit descriptors plus Morgan radius 2, 1024 bits; M4 also uses original LF gap",
+  "fold_samples": {
+    "1": 247,
+    "2": 236,
+    "3": 264,
+    "4": 239,
+    "5": 237
+  },
+  "metrics": [
+    {
+      "model": "M0",
+      "n": 1223,
+      "mae_ev": 0.4045313197563368,
+      "rmse_ev": 0.52268319140629,
+      "bias_ev": 0.22506590796238754
+    },
+    {
+      "model": "M1",
+      "n": 1223,
+      "mae_ev": 0.352824461588042,
+      "rmse_ev": 0.47291732984128537,
+      "bias_ev": -0.0003468309091143639
+    },
+    {
+      "model": "M2",
+      "n": 1223,
+      "mae_ev": 0.2921729863182507,
+      "rmse_ev": 0.4182784578812572,
+      "bias_ev": -0.0005282127704368566
+    },
+    {
+      "model": "M3_RF_structure",
+      "n": 1223,
+      "mae_ev": 0.3377924173942932,
+      "rmse_ev": 0.4434314073836767,
+      "bias_ev": -0.0007463366833693841
+    },
+    {
+      "model": "M4_RF_delta",
+      "n": 1223,
+      "mae_ev": 0.2792766158683427,
+      "rmse_ev": 0.39228118400233125,
+      "bias_ev": 0.002658575610850882
+    }
+  ]
+}

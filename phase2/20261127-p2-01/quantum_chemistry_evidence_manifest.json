@@ -1,0 +1,48 @@
+[
+  {
+    "id": "ASIHOZ",
+    "status": "PARTIAL",
+    "ccdc_ref_code": "ASIHOZ",
+    "psdi_record": "saaj0-cnd35",
+    "local_log": "evidence\\source_files\\ASIHOZ.out",
+    "sha256": "0a0797ffd8831fe1699226d356f55af1f4f86db068c89a77edfb96370615ab15",
+    "verified_published_md5": "md5:30727dc2df2df1f2976930bd40ae3baa",
+    "available": [
+      "Gaussian TD-DFT log and Cartesian geometry",
+      "PSDI optimized XYZ",
+      "ORCA SA-CASSCF and diagonal SC-NEVPT2 roots and dipoles",
+      "QD-NEVPT2 comparison",
+      "active-space configurations and averaged density"
+    ],
+    "unresolved": [
+      "original deposited CIF",
+      "cross-protocol matched NTOs / electron-hole maps",
+      "same-geometry electronic-structure reruns",
+      "quantified SOC and CT/LE identification"
+    ],
+    "geometry_evidence": "quantum_geometry_evidence.json"
+  },
+  {
+    "id": "QIHFAQ",
+    "status": "PARTIAL",
+    "ccdc_ref_code": "QIHFAQ",
+    "psdi_record": "9vxfv-36t78",
+    "local_log": "evidence\\source_files\\QIHFAQ.out",
+    "sha256": "3e883890b447fbd80c78792a26b6b5f3f32bada2cab5dda0ece56f9e3041677f",
+    "verified_published_md5": "md5:a4ee42c895a4ab8d9f2ddc6f7de495c2",
+    "available": [
+      "Gaussian TD-DFT log and Cartesian geometry",
+      "PSDI optimized XYZ",
+      "ORCA SA-CASSCF and diagonal SC-NEVPT2 roots and dipoles",
+      "QD-NEVPT2 comparison",
+      "active-space configurations and averaged density"
+    ],
+    "unresolved": [
+      "original deposited CIF",
+      "cross-protocol matched NTOs / electron-hole maps",
+      "same-geometry electronic-structure reruns",
+      "quantified SOC and CT/LE identification"
+    ],
+    "geometry_evidence": "quantum_geometry_evidence.json"
+  }
+]

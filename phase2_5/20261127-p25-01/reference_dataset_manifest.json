@@ -1,0 +1,42 @@
+{
+  "published": {
+    "zenodo": {
+      "path": "data/raw/zenodo/Excited_states_energy.csv",
+      "sha256": "e2dec6da547ac972cd25340a4f48e236289ae185e32cf8368afaa70712636e28",
+      "rows": 1581
+    },
+    "psdi_v3": {
+      "path": "data/raw/psdi_v3/BenchmarkSet1500.csv",
+      "sha256": "31df4286add1a18a0e492a5eebfe6589d32c280f528c3c6b9220feacbd0939ef",
+      "rows": 1581
+    }
+  },
+  "versions": {
+    "published": 1581,
+    "state_aligned_verified": 19,
+    "suspected_unresolved_swap_only_default": 303,
+    "suspected_unresolved_swap_either_precision_model": 346,
+    "unresolved_all": 1562
+  },
+  "products": {
+    "state_alignment_verified.csv": "aa90a5859a8b6f799a592014b5613cea535b74d15315bb85e6231cf057836e12",
+    "reference_label_corrections.csv": "93414110d250ad388a8abd416e28a353b0bd6dc1ad1f9aebe8c4b40aaf45cbe7",
+    "candidate_membership_changes.csv": "37eb5f5a018932c19f34b2b161c306e7d270248b8d983fa45cf0e53340be7e2d",
+    "suspected_alignment_mismatch.csv": "627924d4c39ac423d5d4118a94ffe9bcbc6929c72d6b3848b29551c5e64cab0c",
+    "unresolved_state_labels.csv": "acd65a2e5fc48965d8f49065b5134cfbfbcf0e95e3f6838f811fc2b347d41ee5"
+  },
+  "candidate_counts": {
+    "published_label_pass": 23,
+    "diagnostic_swap_only_pass": 24,
+    "verified_overlay_pass": 25
+  },
+  "changed_candidates": {
+    "ATUSAL": 1,
+    "FEVXOW": 1,
+    "GATFUE": -1,
+    "QIBKER": 1,
+    "WOKPIX": 1,
+    "ZOWJUQ": -1
+  },
+  "overlay_semantics": "Only verified energy-rank root changes replace published f. Display rounding is audited separately."
+}

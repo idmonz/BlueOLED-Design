@@ -1,0 +1,181 @@
+model,property,similarity_band,n,mae
+raw_td_dft,s1,0.4 to <0.6,424,0.4383389133466981
+raw_td_dft,s1,<0.4,667,0.5104658132608696
+raw_td_dft,s1,>=0.6,132,0.40261894349999994
+raw_td_dft,t1,0.4 to <0.6,424,0.5055542331273585
+raw_td_dft,t1,<0.4,667,0.4909220262878561
+raw_td_dft,t1,>=0.6,132,0.4725522609242424
+raw_td_dft,f1,0.4 to <0.6,424,0.2686417835801887
+raw_td_dft,f1,<0.4,667,0.18425738210944526
+raw_td_dft,f1,>=0.6,132,0.22696971685606063
+raw_td_dft,gap,0.4 to <0.6,424,0.39571061676179253
+raw_td_dft,gap,<0.4,667,0.40659325660419793
+raw_td_dft,gap,>=0.6,132,0.4224454575757575
+raw_td_dft,derived_gap,0.4 to <0.6,424,0.39571061676179253
+raw_td_dft,derived_gap,<0.4,667,0.40659325660419793
+raw_td_dft,derived_gap,>=0.6,132,0.4224454575757575
+mean_residual,s1,0.4 to <0.6,424,0.4690704855154132
+mean_residual,s1,<0.4,667,0.5257142934153842
+mean_residual,s1,>=0.6,132,0.4806048356019412
+mean_residual,t1,0.4 to <0.6,424,0.3304773582609755
+mean_residual,t1,<0.4,667,0.33817141512256643
+mean_residual,t1,>=0.6,132,0.3173905428621393
+mean_residual,f1,0.4 to <0.6,424,0.27812093396994086
+mean_residual,f1,<0.4,667,0.1949351706842281
+mean_residual,f1,>=0.6,132,0.24223916967659478
+mean_residual,gap,0.4 to <0.6,424,0.32998633854454407
+mean_residual,gap,<0.4,667,0.36779769060571943
+mean_residual,gap,>=0.6,132,0.3505231011005589
+mean_residual,derived_gap,0.4 to <0.6,424,0.32998633854454407
+mean_residual,derived_gap,<0.4,667,0.3677976906057195
+mean_residual,derived_gap,>=0.6,132,0.3505231011005589
+ols,s1,0.4 to <0.6,424,0.4665340600623075
+ols,s1,<0.4,667,0.5155658587119948
+ols,s1,>=0.6,132,0.45874507794687513
+ols,t1,0.4 to <0.6,424,0.33162054176702566
+ols,t1,<0.4,667,0.34263283602442246
+ols,t1,>=0.6,132,0.31098864121663117
+ols,f1,0.4 to <0.6,424,0.2725465649053142
+ols,f1,<0.4,667,0.2107346804307529
+ols,f1,>=0.6,132,0.23300832339015634
+ols,gap,0.4 to <0.6,424,0.2707741980804757
+ols,gap,<0.4,667,0.30101587372939886
+ols,gap,>=0.6,132,0.3162251098756803
+ols,derived_gap,0.4 to <0.6,424,0.3544996490435476
+ols,derived_gap,<0.4,667,0.3877258919058909
+ols,derived_gap,>=0.6,132,0.35480080457290364
+rf_descriptor,s1,0.4 to <0.6,424,0.45632436535639936
+rf_descriptor,s1,<0.4,667,0.6111829360228714
+rf_descriptor,s1,>=0.6,132,0.3835398308654404
+rf_descriptor,t1,0.4 to <0.6,424,0.4277388684780437
+rf_descriptor,t1,<0.4,667,0.5830652242218579
+rf_descriptor,t1,>=0.6,132,0.3530844023322076
+rf_descriptor,f1,0.4 to <0.6,424,0.2738166671890038
+rf_descriptor,f1,<0.4,667,0.22831443619821207
+rf_descriptor,f1,>=0.6,132,0.22358238131705058
+rf_descriptor,gap,0.4 to <0.6,424,0.33850420952519905
+rf_descriptor,gap,<0.4,667,0.39985840870814704
+rf_descriptor,gap,>=0.6,132,0.29690636669576337
+rf_descriptor,derived_gap,0.4 to <0.6,424,0.343994418604905
+rf_descriptor,derived_gap,<0.4,667,0.4127222158624907
+rf_descriptor,derived_gap,>=0.6,132,0.31173976787747176
+rf_morgan,s1,0.4 to <0.6,424,0.4832843879839544
+rf_morgan,s1,<0.4,667,0.6225088832163195
+rf_morgan,s1,>=0.6,132,0.3988659292897195
+rf_morgan,t1,0.4 to <0.6,424,0.4293491590359381
+rf_morgan,t1,<0.4,667,0.5677904825533616
+rf_morgan,t1,>=0.6,132,0.34786714021268367
+rf_morgan,f1,0.4 to <0.6,424,0.2714158572527735
+rf_morgan,f1,<0.4,667,0.22095293003584857
+rf_morgan,f1,>=0.6,132,0.2253220016380986
+rf_morgan,gap,0.4 to <0.6,424,0.3122138521795871
+rf_morgan,gap,<0.4,667,0.39057675363739836
+rf_morgan,gap,>=0.6,132,0.31182243575877594
+rf_morgan,derived_gap,0.4 to <0.6,424,0.31911982815815165
+rf_morgan,derived_gap,<0.4,667,0.3962976709405962
+rf_morgan,derived_gap,>=0.6,132,0.30276970119698887
+rf_combined,s1,0.4 to <0.6,424,0.4539605308925425
+rf_combined,s1,<0.4,667,0.6094419726387218
+rf_combined,s1,>=0.6,132,0.363759385091082
+rf_combined,t1,0.4 to <0.6,424,0.4202813082476872
+rf_combined,t1,<0.4,667,0.5600214737985427
+rf_combined,t1,>=0.6,132,0.3303587223092887
+rf_combined,f1,0.4 to <0.6,424,0.26637194232824113
+rf_combined,f1,<0.4,667,0.2185033996891777
+rf_combined,f1,>=0.6,132,0.2103904588251489
+rf_combined,gap,0.4 to <0.6,424,0.30683823892087403
+rf_combined,gap,<0.4,667,0.38336821607868765
+rf_combined,gap,>=0.6,132,0.29749013910930117
+rf_combined,derived_gap,0.4 to <0.6,424,0.3184153613929991
+rf_combined,derived_gap,<0.4,667,0.3876064716171619
+rf_combined,derived_gap,>=0.6,132,0.30011984930372715
+rf_delta_lf,s1,0.4 to <0.6,424,0.3696797598828025
+rf_delta_lf,s1,<0.4,667,0.4709897383898611
+rf_delta_lf,s1,>=0.6,132,0.38262822857308
+rf_delta_lf,t1,0.4 to <0.6,424,0.2770898395216174
+rf_delta_lf,t1,<0.4,667,0.3160898570948485
+rf_delta_lf,t1,>=0.6,132,0.2880268940983252
+rf_delta_lf,f1,0.4 to <0.6,424,0.22663529733509416
+rf_delta_lf,f1,<0.4,667,0.16471509170504
+rf_delta_lf,f1,>=0.6,132,0.20092277092160638
+rf_delta_lf,gap,0.4 to <0.6,424,0.26838406033624773
+rf_delta_lf,gap,<0.4,667,0.3125291297863884
+rf_delta_lf,gap,>=0.6,132,0.30267411126413435
+rf_delta_lf,derived_gap,0.4 to <0.6,424,0.280267975285844
+rf_delta_lf,derived_gap,<0.4,667,0.3262876149511056
+rf_delta_lf,derived_gap,>=0.6,132,0.31750865517608623
+rf_delta_descriptor_lf,s1,0.4 to <0.6,424,0.32900376549823024
+rf_delta_descriptor_lf,s1,<0.4,667,0.4153200787968489
+rf_delta_descriptor_lf,s1,>=0.6,132,0.3333170284869688
+rf_delta_descriptor_lf,t1,0.4 to <0.6,424,0.2385532825263444
+rf_delta_descriptor_lf,t1,<0.4,667,0.2802735955131371
+rf_delta_descriptor_lf,t1,>=0.6,132,0.2414424458143873
+rf_delta_descriptor_lf,f1,0.4 to <0.6,424,0.21077716794798398
+rf_delta_descriptor_lf,f1,<0.4,667,0.15496346365379648
+rf_delta_descriptor_lf,f1,>=0.6,132,0.17099940978599953
+rf_delta_descriptor_lf,gap,0.4 to <0.6,424,0.25288427713621786
+rf_delta_descriptor_lf,gap,<0.4,667,0.28535994436938283
+rf_delta_descriptor_lf,gap,>=0.6,132,0.26450741331496436
+rf_delta_descriptor_lf,derived_gap,0.4 to <0.6,424,0.26720523772310045
+rf_delta_descriptor_lf,derived_gap,<0.4,667,0.29051962553208543
+rf_delta_descriptor_lf,derived_gap,>=0.6,132,0.2711635610269985
+rf_delta_morgan_lf,s1,0.4 to <0.6,424,0.3536501915949838
+rf_delta_morgan_lf,s1,<0.4,667,0.43930511160120683
+rf_delta_morgan_lf,s1,>=0.6,132,0.3319193617430022
+rf_delta_morgan_lf,t1,0.4 to <0.6,424,0.2623029490173978
+rf_delta_morgan_lf,t1,<0.4,667,0.29369559094912645
+rf_delta_morgan_lf,t1,>=0.6,132,0.24394705588306478
+rf_delta_morgan_lf,f1,0.4 to <0.6,424,0.22534265922239224
+rf_delta_morgan_lf,f1,<0.4,667,0.16206893224430258
+rf_delta_morgan_lf,f1,>=0.6,132,0.1886621052407088
+rf_delta_morgan_lf,gap,0.4 to <0.6,424,0.2526744136773502
+rf_delta_morgan_lf,gap,<0.4,667,0.30381400657233854
+rf_delta_morgan_lf,gap,>=0.6,132,0.2672869575870862
+rf_delta_morgan_lf,derived_gap,0.4 to <0.6,424,0.2575314401433517
+rf_delta_morgan_lf,derived_gap,<0.4,667,0.31758063468886943
+rf_delta_morgan_lf,derived_gap,>=0.6,132,0.2753309095800498
+rf_delta_combined_lf,s1,0.4 to <0.6,424,0.3426726869228974
+rf_delta_combined_lf,s1,<0.4,667,0.4251429174450271
+rf_delta_combined_lf,s1,>=0.6,132,0.3246299010231452
+rf_delta_combined_lf,t1,0.4 to <0.6,424,0.24876842256713275
+rf_delta_combined_lf,t1,<0.4,667,0.28815885920597817
+rf_delta_combined_lf,t1,>=0.6,132,0.23844894191445534
+rf_delta_combined_lf,f1,0.4 to <0.6,424,0.2278886191567232
+rf_delta_combined_lf,f1,<0.4,667,0.1645113483559436
+rf_delta_combined_lf,f1,>=0.6,132,0.1940588049028206
+rf_delta_combined_lf,gap,0.4 to <0.6,424,0.25263665394393503
+rf_delta_combined_lf,gap,<0.4,667,0.3008997884015184
+rf_delta_combined_lf,gap,>=0.6,132,0.2584727659100391
+rf_delta_combined_lf,derived_gap,0.4 to <0.6,424,0.2645792682391531
+rf_delta_combined_lf,derived_gap,<0.4,667,0.31327779119195454
+rf_delta_combined_lf,derived_gap,>=0.6,132,0.2736332123684657
+extra_delta_combined_lf,s1,0.4 to <0.6,424,0.34930990339978907
+extra_delta_combined_lf,s1,<0.4,667,0.42700208936988127
+extra_delta_combined_lf,s1,>=0.6,132,0.3249822158577967
+extra_delta_combined_lf,t1,0.4 to <0.6,424,0.25529931448985443
+extra_delta_combined_lf,t1,<0.4,667,0.2904699319467386
+extra_delta_combined_lf,t1,>=0.6,132,0.23998677101048582
+extra_delta_combined_lf,f1,0.4 to <0.6,424,0.23718994974883892
+extra_delta_combined_lf,f1,<0.4,667,0.17223910635986606
+extra_delta_combined_lf,f1,>=0.6,132,0.18714692888005086
+extra_delta_combined_lf,gap,0.4 to <0.6,424,0.2534429631064818
+extra_delta_combined_lf,gap,<0.4,667,0.31130963770352865
+extra_delta_combined_lf,gap,>=0.6,132,0.2580978345373328
+extra_delta_combined_lf,derived_gap,0.4 to <0.6,424,0.26055733399434544
+extra_delta_combined_lf,derived_gap,<0.4,667,0.32059906059779975
+extra_delta_combined_lf,derived_gap,>=0.6,132,0.2691060556440295
+nested_mae_selection,s1,0.4 to <0.6,424,0.3426726869228974
+nested_mae_selection,s1,<0.4,667,0.4251429174450271
+nested_mae_selection,s1,>=0.6,132,0.3246299010231452
+nested_mae_selection,t1,0.4 to <0.6,424,0.24876842256713275
+nested_mae_selection,t1,<0.4,667,0.28815885920597817
+nested_mae_selection,t1,>=0.6,132,0.23844894191445534
+nested_mae_selection,f1,0.4 to <0.6,424,0.2278886191567232
+nested_mae_selection,f1,<0.4,667,0.1645113483559436
+nested_mae_selection,f1,>=0.6,132,0.1940588049028206
+nested_mae_selection,gap,0.4 to <0.6,424,0.25263665394393503
+nested_mae_selection,gap,<0.4,667,0.3008997884015184
+nested_mae_selection,gap,>=0.6,132,0.2584727659100391
+nested_mae_selection,derived_gap,0.4 to <0.6,424,0.2645792682391531
+nested_mae_selection,derived_gap,<0.4,667,0.31327779119195454
+nested_mae_selection,derived_gap,>=0.6,132,0.2736332123684657

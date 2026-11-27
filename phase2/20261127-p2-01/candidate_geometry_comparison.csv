@@ -1,0 +1,3 @@
+id,status,heavy_atoms,rmsd_angstrom,max_abs_bond_delta_angstrom,max_abs_torsion_delta_degree,aromatic_rings_measured,bla_paths_measured,max_abs_bla_delta_angstrom,geometry_mapping_cov_factors,optimal_alignment_within_symmetry_matches
+ASIHOZ,PASS,25,0.3309633045883839,0.04819583102617697,37.14480038768056,1,12,0.019576468968715677,"[1.3, 1.3]",4
+QIHFAQ,PASS,40,0.2931124735431144,0.08839273029478933,12.954791877700586,3,2,0.0141250294224049,"[1.3, 1.3]",768

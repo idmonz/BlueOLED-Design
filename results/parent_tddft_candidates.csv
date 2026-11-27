@@ -1,0 +1,4 @@
+id,connectivity,canonical_smiles,lf_s1,lf_t1,lf_f1,lf_gap,known_hf_connectivity,lf_all_pass
+GITWEO,BNKJBLDUHCFZEU,c1ccc2c(c1)Oc1ccccc1N2c1ccc(-c2nnns2)cc1,3.170800019,2.989300018,0.0957,0.1815000010000003,False,True
+MUKJOR,GUBPHVKDCQTLRY,N#Cc1nc(-[n+]2c(-c3ccccc3)cc(-c3ccccc3)cc2-c2ccccc2)[n-]c1C#N,2.895500017,2.774400017,0.0533,0.12109999999999976,False,True
+VUYYIA,LYSYZQRVTYDOQB,c1ccc2c(c1)Oc1ccccc1N2c1ccc(-c2nc3cc(N4c5ccccc5Oc5ccccc54)cnc3nc2-c2ccc(N3c4ccccc4Oc4ccccc43)cc2)cc1,2.864200017,2.666400016,0.0748,0.19780000100000006,False,True

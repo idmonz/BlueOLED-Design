@@ -1,0 +1,196 @@
+{
+  "zenodo": {
+    "source": {
+      "id": "zenodo",
+      "version": "v1",
+      "license": "CC BY 4.0",
+      "record": "https://zenodo.org/records/19548907",
+      "doi": "10.5281/zenodo.19548907",
+      "filename": "Excited_states_energy.csv",
+      "urls": [
+        "https://zenodo.org/records/19548907/files/Excited_states_energy.csv?download=1",
+        "https://zenodo.org/api/records/19548907/files/Excited_states_energy.csv/content"
+      ],
+      "published_md5": "90c3c4b44a4d8ca78dc98256faa33045",
+      "expected_rows": 1581,
+      "expected_columns": 28,
+      "required_columns": [
+        "ID",
+        "SMILES",
+        "TDDFT_E(S1)",
+        "NEVPT2_E(S1)"
+      ]
+    },
+    "status": "PASS",
+    "attempts": [
+      {
+        "url": "https://zenodo.org/records/19548907/files/Excited_states_energy.csv?download=1",
+        "http": [
+          "200"
+        ],
+        "utc": "2026-11-27T08:15:50.385661+00:00",
+        "client": "curl.exe",
+        "result": "validated"
+      }
+    ],
+    "bytes": 740546,
+    "md5": "90c3c4b44a4d8ca78dc98256faa33045",
+    "sha256": "e2dec6da547ac972cd25340a4f48e236289ae185e32cf8368afaa70712636e28",
+    "rows": 1581,
+    "columns": [
+      "ID",
+      "SMILES",
+      "InChI",
+      "formula",
+      "#atoms",
+      "ccdc_url",
+      "doi",
+      "TDDFT_E(S1)",
+      "SA_CASSCF_E(S1)",
+      "NEVPT2_E(S1)",
+      "TDDFT_E(S2)",
+      "SA_CASSCF_E(S2)",
+      "NEVPT2_E(S2)",
+      "TDDFT_E(T1)",
+      "SA_CASSCF_E(T1)",
+      "NEVPT2_E(T1)",
+      "TDDFT_E(T2)",
+      "SA_CASSCF_E(T2)",
+      "NEVPT2_E(T2)",
+      "TDDFT_f(S1)",
+      "SA_CASSCF_f(S1)",
+      "NEVPT2_f(S1)",
+      "TDDFT_f(S2)",
+      "SA_CASSCF_f(S2)",
+      "NEVPT2_f(S2)",
+      "TADF",
+      "INVEST",
+      "Anti-Kasha"
+    ],
+    "file": "data/raw/zenodo/Excited_states_energy.csv",
+    "acquired_utc": "2026-11-27T08:15:50.385661+00:00"
+  },
+  "liverpool": {
+    "source": {
+      "id": "liverpool",
+      "version": "DataCat record 1472, metadata revision 3",
+      "license": "CC BY 3.0",
+      "record": "https://datacat.liverpool.ac.uk/1472/",
+      "doi": "10.17638/datacat.liverpool.ac.uk/1472",
+      "filename": "CSD_EES_DB.csv",
+      "urls": [
+        "https://datacat.liverpool.ac.uk/1472/1/CSD_EES_DB.csv"
+      ],
+      "published_md5": null,
+      "expected_rows": 48182,
+      "expected_columns": 16,
+      "required_columns": [
+        "ID",
+        "SMILES",
+        "E(S1)",
+        "E(T1)",
+        "f(S1)"
+      ]
+    },
+    "status": "PASS",
+    "attempts": [
+      {
+        "url": "https://datacat.liverpool.ac.uk/1472/1/CSD_EES_DB.csv",
+        "http": [
+          "200"
+        ],
+        "utc": "2026-11-27T08:15:54.480070+00:00",
+        "client": "curl.exe",
+        "result": "validated"
+      }
+    ],
+    "bytes": 10391696,
+    "md5": "78dbb7b1b358c6ae441186e1d2945e68",
+    "sha256": "4a6b5408f7a467b2ce508f768aa51cf18bc10856910269de9875b3e27102f000",
+    "rows": 48182,
+    "columns": [
+      "ID",
+      "doi",
+      "formula",
+      "NAts",
+      "SMILES",
+      "HOMO",
+      "LUMO",
+      "E(S1)",
+      "f(S1)",
+      "E(S2)",
+      "f(S2)",
+      "E(S3)",
+      "f(S3)",
+      "E(T1)",
+      "E(T2)",
+      "E(T3)"
+    ],
+    "file": "data/raw/liverpool/CSD_EES_DB.csv",
+    "acquired_utc": "2026-11-27T08:15:54.480070+00:00"
+  },
+  "psdi_v3": {
+    "source": {
+      "id": "psdi_v3",
+      "version": "v3, 2026-11-24",
+      "license": "CC BY 4.0",
+      "record": "https://data-collections.psdi.ac.uk/records/ffxg4-z2e65",
+      "metadata_api": "https://data-collections.psdi.ac.uk/api/records/ffxg4-z2e65",
+      "filename": "BenchmarkSet1500.csv",
+      "urls": [
+        "https://data-collections.psdi.ac.uk/records/ffxg4-z2e65/files/BenchmarkSet1500.csv?download=1",
+        "https://data-collections.psdi.ac.uk/api/records/ffxg4-z2e65/files/BenchmarkSet1500.csv/content"
+      ],
+      "published_md5": "d22986b58f141c25927f695941117242",
+      "published_bytes": 656678,
+      "expected_rows": 1581,
+      "expected_columns": 19,
+      "required_columns": [
+        "ID",
+        "SMILES",
+        "SA_CASSCF_E(S1)",
+        "NEVPT2_E(S1)"
+      ]
+    },
+    "status": "PASS",
+    "attempts": [
+      {
+        "url": "https://data-collections.psdi.ac.uk/records/ffxg4-z2e65/files/BenchmarkSet1500.csv?download=1",
+        "http": [
+          "302",
+          "200"
+        ],
+        "utc": "2026-11-27T08:15:54.656162+00:00",
+        "client": "curl.exe",
+        "result": "validated"
+      }
+    ],
+    "bytes": 656678,
+    "md5": "d22986b58f141c25927f695941117242",
+    "sha256": "31df4286add1a18a0e492a5eebfe6589d32c280f528c3c6b9220feacbd0939ef",
+    "rows": 1581,
+    "columns": [
+      "ID",
+      "SMILES",
+      "InChI",
+      "formula",
+      "#atoms",
+      "ccdc_url",
+      "doi",
+      "SA_CASSCF_E(S1)",
+      "NEVPT2_E(S1)",
+      "SA_CASSCF_E(S2)",
+      "NEVPT2_E(S2)",
+      "SA_CASSCF_E(T1)",
+      "NEVPT2_E(T1)",
+      "SA_CASSCF_E(T2)",
+      "NEVPT2_E(T2)",
+      "SA_CASSCF_f(S1)",
+      "NEVPT2_f(S1)",
+      "SA_CASSCF_f(S2)",
+      "NEVPT2_f(S2)"
+    ],
+    "file": "data/raw/psdi_v3/BenchmarkSet1500.csv",
+    "acquired_utc": "2026-11-27T08:15:54.656162+00:00"
+  }
+}

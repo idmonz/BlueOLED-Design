@@ -1,0 +1,2 @@
+# Research manifests hash the original serialized bytes, including line endings.
+* -text

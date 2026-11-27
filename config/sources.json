@@ -1,0 +1,48 @@
+[
+  {
+    "id": "zenodo",
+    "version": "v1",
+    "license": "CC BY 4.0",
+    "record": "https://zenodo.org/records/19548907",
+    "doi": "10.5281/zenodo.19548907",
+    "filename": "Excited_states_energy.csv",
+    "urls": [
+      "https://zenodo.org/records/19548907/files/Excited_states_energy.csv?download=1",
+      "https://zenodo.org/api/records/19548907/files/Excited_states_energy.csv/content"
+    ],
+    "published_md5": "90c3c4b44a4d8ca78dc98256faa33045",
+    "expected_rows": 1581,
+    "expected_columns": 28,
+    "required_columns": ["ID", "SMILES", "TDDFT_E(S1)", "NEVPT2_E(S1)"]
+  },
+  {
+    "id": "liverpool",
+    "version": "DataCat record 1472, metadata revision 3",
+    "license": "CC BY 3.0",
+    "record": "https://datacat.liverpool.ac.uk/1472/",
+    "doi": "10.17638/datacat.liverpool.ac.uk/1472",
+    "filename": "CSD_EES_DB.csv",
+    "urls": ["https://datacat.liverpool.ac.uk/1472/1/CSD_EES_DB.csv"],
+    "published_md5": null,
+    "expected_rows": 48182,
+    "expected_columns": 16,
+    "required_columns": ["ID", "SMILES", "E(S1)", "E(T1)", "f(S1)"]
+  },
+  {
+    "id": "psdi_v3",
+    "version": "v3, 2026-11-24",
+    "license": "CC BY 4.0",
+    "record": "https://data-collections.psdi.ac.uk/records/ffxg4-z2e65",
+    "metadata_api": "https://data-collections.psdi.ac.uk/api/records/ffxg4-z2e65",
+    "filename": "BenchmarkSet1500.csv",
+    "urls": [
+      "https://data-collections.psdi.ac.uk/records/ffxg4-z2e65/files/BenchmarkSet1500.csv?download=1",
+      "https://data-collections.psdi.ac.uk/api/records/ffxg4-z2e65/files/BenchmarkSet1500.csv/content"
+    ],
+    "published_md5": "d22986b58f141c25927f695941117242",
+    "published_bytes": 656678,
+    "expected_rows": 1581,
+    "expected_columns": 19,
+    "required_columns": ["ID", "SMILES", "SA_CASSCF_E(S1)", "NEVPT2_E(S1)"]
+  }
+]

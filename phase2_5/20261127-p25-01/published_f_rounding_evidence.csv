@@ -1,0 +1,4 @@
+id,tier,record_url,local_log,property,published_text,published,logged_fixed_root_f,published_half_step,difference,printed_root,log_line
+BOPFUI,5,https://data-collections.psdi.ac.uk/records/2de78-hbd74,phase2_5/20261127-p25-01/evidence/logs/BOPFUI.out,SA_CASSCF_f(S1),1.30E-05,1.3e-05,1.2989e-05,5e-08,1.0999999999998709e-08,1,144534
+BOPFUI,5,https://data-collections.psdi.ac.uk/records/2de78-hbd74,phase2_5/20261127-p25-01/evidence/logs/BOPFUI.out,NEVPT2_f(S1),1.30E-05,1.3e-05,1.3043e-05,5e-08,4.300000000000111e-08,1,144557
+SSOXAM02,5,https://data-collections.psdi.ac.uk/records/ahme5-hz525,phase2_5/20261127-p25-01/evidence/logs/SSOXAM02.out,SA_CASSCF_f(S1),1.58E-06,1.58e-06,1.575e-06,5e-09,4.999999999999952e-09,1,47015

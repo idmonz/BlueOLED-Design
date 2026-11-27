@@ -1,0 +1,87 @@
+{
+  "config": {
+    "seed": 42,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "trees": 48,
+    "min_samples_leaf": 3,
+    "max_depth": 16,
+    "fp_radius": 2,
+    "fp_bits": 1024,
+    "candidate_s1_ev": [
+      2.7,
+      3.2
+    ],
+    "candidate_gap_ev": [
+      0.0,
+      0.2
+    ],
+    "candidate_f1_lower": 0.05,
+    "budgets": [
+      10,
+      25,
+      50
+    ],
+    "ood_similarity": [
+      0.4,
+      0.6
+    ],
+    "bootstrap_draws": 1000,
+    "conformal_coverage": 0.9
+  },
+  "models": {
+    "rf_descriptor": [
+      "rf",
+      "descriptor",
+      false
+    ],
+    "rf_morgan": [
+      "rf",
+      "morgan",
+      false
+    ],
+    "rf_combined": [
+      "rf",
+      "combined",
+      false
+    ],
+    "rf_delta_lf": [
+      "rf",
+      "lf",
+      true
+    ],
+    "rf_delta_descriptor_lf": [
+      "rf",
+      "descriptor_lf",
+      true
+    ],
+    "rf_delta_morgan_lf": [
+      "rf",
+      "morgan_lf",
+      true
+    ],
+    "rf_delta_combined_lf": [
+      "rf",
+      "combined_lf",
+      true
+    ],
+    "extra_delta_combined_lf": [
+      "extra",
+      "combined_lf",
+      true
+    ]
+  },
+  "nested_candidates": [
+    "ols",
+    "rf_delta_combined_lf",
+    "extra_delta_combined_lf"
+  ],
+  "primary_split_sha256": "f8830537f264fe82d1681d5db15bb9f809847de120d76e52a54a8420471a397d",
+  "before_complete_cases": 1223,
+  "development_n": 1223,
+  "development_groups": 960,
+  "scope": "Phase 1 development partition only; outer GroupKFold and inner grouped MAE selection",
+  "residual_f1": "log1p(f1/0.05) for nonlinear residuals; no upper clipping",
+  "features": "Ten RDKit descriptors, 1024-bit Morgan, or LF S1/T1/f1/signed gap.",
+  "uncertainty": "Fixed ExtraTrees residual model, independent group calibration, one max error per group per property."
+}

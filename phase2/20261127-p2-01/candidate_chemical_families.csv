@@ -1,0 +1,17 @@
+partition,family,paired_n,high_fidelity_positives,groups_n,lf_failure_combination,failure_n,scaffold_groups,median_heavy_atoms,median_rotatable_bonds
+development,acyclic,44,0,44,,,,,
+development,fused_aromatic_carbocycle,80,1,62,gap+s1+f1,1.0,1.0,29.0,2.0
+development,heteroaromatic,491,9,403,f1,2.0,2.0,28.0,5.0
+development,heteroaromatic,491,9,403,gap+f1,2.0,2.0,33.5,9.5
+development,heteroaromatic,491,9,403,gap+s1,1.0,1.0,50.0,8.0
+development,heteroaromatic,491,9,403,gap+s1+f1,1.0,1.0,50.0,2.0
+development,heteroaromatic,491,9,403,s1+f1,3.0,2.0,16.0,3.0
+development,nonaromatic_ring,122,1,78,gap+f1,1.0,1.0,22.0,0.0
+development,other_aromatic_carbocycle,486,10,373,gap+f1,4.0,3.0,28.0,5.5
+development,other_aromatic_carbocycle,486,10,373,gap+s1+f1,5.0,5.0,29.0,6.0
+development,other_aromatic_carbocycle,486,10,373,s1+f1,1.0,1.0,22.0,3.0
+locked_test,acyclic,19,0,19,,,,,
+locked_test,fused_aromatic_carbocycle,23,0,21,,,,,
+locked_test,heteroaromatic,99,1,84,s1+f1,1.0,1.0,40.0,10.0
+locked_test,nonaromatic_ring,34,0,26,,,,,
+locked_test,other_aromatic_carbocycle,183,1,91,gap+s1+f1,1.0,1.0,25.0,2.0

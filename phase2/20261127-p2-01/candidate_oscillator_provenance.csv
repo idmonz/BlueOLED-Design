@@ -1,0 +1,5 @@
+id,label,sa_f,sc_diagonal_f,qd_f,same_sa_and_diagonal_dipole,diag_to_sa_f_ratio,diag_to_sa_energy_ratio,verdict
+ASIHOZ,S1,0.100878512,0.065099099,0.066826722,True,0.6453217608919528,0.6453216717029627,SC diagonal CSV f changes by transition energy at fixed SA dipole
+ASIHOZ,S2,0.057582809,0.035627844,0.033521405,True,0.6187236194052291,0.6187235632048557,SC diagonal CSV f changes by transition energy at fixed SA dipole
+QIHFAQ,S1,0.099155254,0.074711208,0.068644526,True,0.7534770472172861,0.7534770574644998,SC diagonal CSV f changes by transition energy at fixed SA dipole
+QIHFAQ,S2,0.061736116,0.053527823,0.053427665,True,0.8670422836447955,0.8670422181078006,SC diagonal CSV f changes by transition energy at fixed SA dipole

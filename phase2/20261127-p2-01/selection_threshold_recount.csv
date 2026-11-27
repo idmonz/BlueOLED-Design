@@ -1,0 +1,13 @@
+source,basis,n,strict_brightness_cutoff,a_true,a_false,a_unknown,b_true,b_false,b_unknown,intersection_true,intersection_false,intersection_unknown,union_true,union_false,union_unknown,a_only,b_only
+liverpool,original_rows,48182,0.250,1745,46437,0,1312,46870,0,0,48182,0,3057,45125,0,1745,1312
+liverpool,original_rows,48182,0.350,1745,46437,0,1030,47152,0,0,48182,0,2775,45407,0,1745,1030
+liverpool,clean_connectivity_representatives,47327,0.250,1704,45623,0,1295,46032,0,0,47327,0,2999,44328,0,1704,1295
+liverpool,clean_connectivity_representatives,47327,0.350,1704,45623,0,1015,46312,0,0,47327,0,2719,44608,0,1704,1015
+zenodo,original_rows,1581,0.250,751,830,0,645,936,0,0,1581,0,1396,185,0,751,645
+zenodo,original_rows,1581,0.350,751,830,0,505,1076,0,0,1581,0,1256,325,0,751,505
+zenodo,clean_connectivity_representatives,1581,0.250,751,830,0,645,936,0,0,1581,0,1396,185,0,751,645
+zenodo,clean_connectivity_representatives,1581,0.350,751,830,0,505,1076,0,0,1581,0,1256,325,0,751,505
+zenodo,development,1223,0.250,566,657,0,506,717,0,0,1223,0,1072,151,0,566,506
+zenodo,development,1223,0.350,566,657,0,401,822,0,0,1223,0,967,256,0,566,401
+zenodo,locked_test,358,0.250,185,173,0,139,219,0,0,358,0,324,34,0,185,139
+zenodo,locked_test,358,0.350,185,173,0,104,254,0,0,358,0,289,69,0,185,104

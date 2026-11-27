@@ -1,0 +1,8 @@
+partition,lf_failure_combination,n
+development,f1,2
+development,gap+f1,7
+development,gap+s1,1
+development,gap+s1+f1,7
+development,s1+f1,4
+locked_test,gap+s1+f1,1
+locked_test,s1+f1,1

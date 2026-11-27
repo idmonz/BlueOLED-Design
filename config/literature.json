@@ -1,0 +1,326 @@
+{
+  "target": 45,
+  "topic_minimums": {
+    "tadf": 6,
+    "blue_mr": 7,
+    "stability": 5,
+    "quantum": 8,
+    "data": 4,
+    "ml": 9,
+    "validation": 3
+  },
+  "candidates": [
+    {
+      "doi": "10.1038/nature11687",
+      "topic": "tadf",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1038/nphoton.2012.31",
+      "topic": "tadf",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1038/nphoton.2014.12",
+      "topic": "tadf",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1038/ncomms13680",
+      "topic": "tadf",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1126/sciadv.aao6910",
+      "topic": "tadf",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1002/cphc.202001013",
+      "topic": "tadf",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1038/s41598-017-00368-5",
+      "topic": "tadf",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.35848/1882-0786/ac06df",
+      "topic": "tadf",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1002/adma.201505491",
+      "topic": "blue_mr",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1038/s41566-021-00763-5",
+      "topic": "blue_mr",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1038/s41467-025-63908-y",
+      "topic": "blue_mr",
+      "master": false,
+      "core": true
+    },
+    {
+      "doi": "10.1126/sciadv.abq1641",
+      "topic": "blue_mr",
+      "master": false,
+      "core": true
+    },
+    {
+      "doi": "10.1126/sciadv.adf1388",
+      "topic": "blue_mr",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1002/adma.202207416",
+      "topic": "blue_mr",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1002/ange.202306879",
+      "topic": "blue_mr",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1002/anie.202510190",
+      "topic": "blue_mr",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1039/d2cc03347j",
+      "topic": "blue_mr",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1002/adom.202502165",
+      "topic": "stability",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1002/adfm.202402287",
+      "topic": "stability",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1038/srep02127",
+      "topic": "stability",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1021/acsami.7b19030",
+      "topic": "stability",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1002/adom.202301484",
+      "topic": "stability",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1002/adom.202202988",
+      "topic": "stability",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1038/s41467-017-02419-x",
+      "topic": "stability",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1039/d6ta04292a",
+      "topic": "quantum",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1021/acs.jpclett.1c02299",
+      "topic": "quantum",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1021/acs.jctc.2c00905",
+      "topic": "quantum",
+      "master": true,
+      "core": false
+    },
+    {
+      "doi": "10.1021/acs.jpca.4c03273",
+      "topic": "quantum",
+      "master": true,
+      "core": false
+    },
+    {
+      "doi": "10.1039/d5cp01869b",
+      "topic": "quantum",
+      "master": true,
+      "core": false
+    },
+    {
+      "doi": "10.1039/d5cp02144h",
+      "topic": "quantum",
+      "master": true,
+      "core": false
+    },
+    {
+      "doi": "10.1063/5.0301261",
+      "topic": "quantum",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1063/5.0077722",
+      "topic": "quantum",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1126/sciadv.adk3219",
+      "topic": "quantum",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1103/physrevlett.123.233001",
+      "topic": "quantum",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1038/s41597-022-01142-7",
+      "topic": "data",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1038/s41597-023-02897-3",
+      "topic": "data",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1021/acsomega.6c03486",
+      "topic": "data",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1021/acs.jcim.5c03068",
+      "topic": "data",
+      "master": true,
+      "core": false
+    },
+    {
+      "doi": "10.1038/nmat4717",
+      "topic": "ml",
+      "master": true,
+      "core": false
+    },
+    {
+      "doi": "10.1021/acs.jctc.5b00099",
+      "topic": "ml",
+      "master": true,
+      "core": false
+    },
+    {
+      "doi": "10.1063/5.0263384",
+      "topic": "ml",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1039/d5ta03374h",
+      "topic": "ml",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1016/j.heliyon.2024.e40750",
+      "topic": "ml",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1126/sciadv.adr1326",
+      "topic": "ml",
+      "master": false,
+      "core": true
+    },
+    {
+      "doi": "10.1039/d3sc05306g",
+      "topic": "ml",
+      "master": false,
+      "core": true
+    },
+    {
+      "doi": "10.1038/s41524-025-01792-2",
+      "topic": "ml",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1021/acs.jcim.3c01747",
+      "topic": "ml",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1016/j.cclet.2025.111967",
+      "topic": "ml",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1039/d6tc02530g",
+      "topic": "ml",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1039/c7sc02664a",
+      "topic": "validation",
+      "master": true,
+      "core": true
+    },
+    {
+      "doi": "10.1021/ci100050t",
+      "topic": "validation",
+      "master": false,
+      "core": false
+    },
+    {
+      "doi": "10.1021/jm9602928",
+      "topic": "validation",
+      "master": false,
+      "core": false
+    }
+  ]
+}

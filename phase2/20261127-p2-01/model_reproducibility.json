@@ -1,0 +1,70 @@
+{
+  "file_count": 16,
+  "all_exact_byte_match": true,
+  "replayed_outputs": {
+    "applicability_metrics.csv": {
+      "sha256": "e3218970a52e05422fa10966e209f511aea726ef21652cf896132f77c7426ee7",
+      "exact_byte_match": true
+    },
+    "candidate_rankings.csv": {
+      "sha256": "3688b3be67927636865ecfc8b71219c4622db06a6c2ef09e7aba1858ecb172e2",
+      "exact_byte_match": true
+    },
+    "candidate_recovery_by_fold.csv": {
+      "sha256": "209c5069d11b681d8f36e427d12d52d92b4e1d514b7f0414fd8edd289a152173",
+      "exact_byte_match": true
+    },
+    "development_fold_manifest.csv": {
+      "sha256": "105c249f0ceaca991551ce1e8cbcb8e80c3dfab0bbf433d20dee4e6ca7a77aea",
+      "exact_byte_match": true
+    },
+    "development_property_predictions.csv": {
+      "sha256": "a2c99602e9011c3e5dd7b726e6444484b5dd0306f3c52baf2b98ec29ed5db2f1",
+      "exact_byte_match": true
+    },
+    "f1_threshold_metrics.csv": {
+      "sha256": "2ea027e0d7736fa38e48f602da34d6e5276bdc57bb1480103c09a822a695969b",
+      "exact_byte_match": true
+    },
+    "model_candidate_recovery.csv": {
+      "sha256": "4d7a4c9ef94bb546c93d3621f763e7e99d942917ead6596a86e10b202d6a02cf",
+      "exact_byte_match": true
+    },
+    "model_phase2_execution.json": {
+      "sha256": "2cda6ff1d76b590e9b734806d95b6f4522d03d4e214724fa8ebe3c2291544dda",
+      "exact_byte_match": true
+    },
+    "model_phase2_settings.json": {
+      "sha256": "dc1d5934dfafd4ebd310bcc147af820cbff0c2f4fbd9398b348b170605e3bf7d",
+      "exact_byte_match": true
+    },
+    "nested_model_selection.csv": {
+      "sha256": "baec67e2202d5c3d8f3adbb45a506ff45dca59a8523d28f9e9e19d31fdaecf9c",
+      "exact_byte_match": true
+    },
+    "pareto_metrics.csv": {
+      "sha256": "dbfe32018dc13d86f71b6a17ed095bfe0eda696e808356fbaf8f3397d1b69e85",
+      "exact_byte_match": true
+    },
+    "physical_consistency.csv": {
+      "sha256": "ac30895905168048b57b3667e42e26b97472e6104f06beafeba469dd2276e5eb",
+      "exact_byte_match": true
+    },
+    "property_metrics.csv": {
+      "sha256": "e45e4c9505f8d0d769d2c0f34b75b727f600b40255d5bb8666410b3afdeb57d3",
+      "exact_byte_match": true
+    },
+    "scaffold_property_metrics.csv": {
+      "sha256": "32c3c15d3327404f453464954c5767fc565ae10e9ac3aaa8f72cffccf3ae7034",
+      "exact_byte_match": true
+    },
+    "uncertainty_coverage.csv": {
+      "sha256": "57fbcdaf5b3b9a5bb2a43e59ae799080b0ffb77c582e2a22f2450127a06e8185",
+      "exact_byte_match": true
+    },
+    "uncertainty_intervals.csv": {
+      "sha256": "a70512bf0ed6219a17a23baf98a1f46eaa05a648cf1854e83f2a996c05c4722f",
+      "exact_byte_match": true
+    }
+  }
+}

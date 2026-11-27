@@ -1,0 +1,58 @@
+{
+  "url": "https://datacat.liverpool.ac.uk/1472/3/CSD_TDDFT_LOGFILES.zip",
+  "archive_size": 1157685162,
+  "bytes_fetched": 5292649,
+  "archive_members": 48183,
+  "requested_members": {
+    "ASIHOZ": [
+      {
+        "member": "CSD_TDDFT_LOGFILES/CCDC_ASIHOZ_td.log",
+        "file": "ASIHOZ-1.log",
+        "size": 103027,
+        "crc32": "0x6e0fc91d",
+        "sha256": "2845c09f0dd0a5344dadaca411fbf801630c9f8355ce40f4f60254fca75b9def",
+        "status": "PASS"
+      }
+    ],
+    "QIHFAQ": [
+      {
+        "member": "CSD_TDDFT_LOGFILES/CCDC_QIHFAQ_td.log",
+        "file": "QIHFAQ-1.log",
+        "size": 94026,
+        "crc32": "0x4045119",
+        "sha256": "1f31b103883302d0ad7340a0e6324657947bddb732b2fd3e49df083d735be31b",
+        "status": "PASS"
+      }
+    ],
+    "GITWEO": [
+      {
+        "member": "CSD_TDDFT_LOGFILES/CCDC_GITWEO_td.log",
+        "file": "GITWEO-1.log",
+        "size": 102823,
+        "crc32": "0xcf76d311",
+        "sha256": "7ef1a3289807e3a63ffd4aaf037a6d218ba344e8d06883be5f973dd4e290e6b1",
+        "status": "PASS"
+      }
+    ],
+    "MUKJOR": [
+      {
+        "member": "CSD_TDDFT_LOGFILES/CCDC_MUKJOR_td.log",
+        "file": "MUKJOR-1.log",
+        "size": 127879,
+        "crc32": "0x2505330d",
+        "sha256": "7ac74b92389f5e6d4c51eb9d60dd0dd91234a168ce34da6ae7e3e42b529402b5",
+        "status": "PASS"
+      }
+    ],
+    "VUYYIA": [
+      {
+        "member": "CSD_TDDFT_LOGFILES/CCDC_VUYYIA_td.log",
+        "file": "VUYYIA-1.log",
+        "size": 108203,
+        "crc32": "0x9a69d8a6",
+        "sha256": "8f8fae2eb18ab53213a2f69012371ab102e41dd0593e5d4c348e1a72e647a7d8",
+        "status": "PASS"
+      }
+    ]
+  }
+}

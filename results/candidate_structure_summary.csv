@@ -1,0 +1,3 @@
+classification,molecules,scaffolds,median_heavy_atoms,median_hetero_atoms,median_aromatic_rings,median_rotatable_bonds
+SC_NEVPT2_only,23,21,29.0,7.0,2.0,6.0
+neither,1558,1126,25.0,6.0,2.0,4.0

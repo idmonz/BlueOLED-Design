@@ -1,0 +1,33 @@
+{
+  "id_count": 1581,
+  "matched_published_columns": 12,
+  "independent_inputs_sha256": {
+    "root_alignment_diagnostic.csv": "a5409e41b9d5b7234326f81712b5c093d5d5957cc64e0941caea176b16fef9f7",
+    "root_alignment_diagnostic.py": "835109d84f11c573bc9c3ba59075733af19719d15b93fdc439ca7ee43e4c2eed"
+  },
+  "table_comparison_mismatches": {
+    "status": 0,
+    "sa_s1_ev": 0,
+    "sa_s2_ev": 0,
+    "nevpt2_s1_ev": 0,
+    "nevpt2_s2_ev": 0,
+    "sa_f1": 0,
+    "sa_f2": 0,
+    "nevpt2_f1": 0,
+    "nevpt2_f2": 0,
+    "implied_nevpt2_root1_ev": 0,
+    "implied_nevpt2_root2_ev": 0,
+    "published_label_pass": 0,
+    "diagnostic_swap_only_pass": 0
+  },
+  "counts": {
+    "direct_only": 1056,
+    "swap_only_clear": 311,
+    "excluded_low_f_or_nonfinite": 174,
+    "ambiguous_both": 20,
+    "neither": 15,
+    "swap_only_near_degenerate": 5
+  },
+  "published_candidate_count": 23,
+  "counterfactual_candidate_count": 24
+}
