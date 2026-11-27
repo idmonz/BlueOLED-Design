@@ -16,33 +16,32 @@
   },
   "V3": {
     "status": "DIRECT_ONLY",
-    "verified_property_rows": 390,
-    "direct_eligible_candidates": 10,
-    "direct_p0": 54
+    "verified_property_rows": 852,
+    "direct_eligible_candidates": 25,
+    "direct_p0": 123
   },
   "V4": {
-    "status": "NOT_CREATED_INCOMPLETE_P0",
+    "status": "AVAILABLE",
     "required_p0": 123,
-    "remaining": 69,
+    "remaining": 0,
+    "artifact": "candidate_verified_v4.csv",
+    "candidates": 25,
     "energy_definition": "published 3-decimal diagonal energies at frozen inclusive cutoffs"
   },
   "V5": {
     "status": "NOT_CREATED_INCOMPLETE_DATABASE"
   },
   "strict_candidate_range_given_published_energy_gate": [
-    10,
-    79
+    25,
+    25
   ],
   "permutation_only_candidate_range_given_published_energy_gate": [
-    18,
-    45
+    25,
+    25
   ],
   "p0_states": {
-    "VERIFIED_NONCANDIDATE": 44,
-    "UNRESOLVED_BOTH_PUBLISHED_F_BELOW": 34,
-    "UNRESOLVED_POSSIBLE_GAIN": 20,
-    "UNRESOLVED_PUBLISHED_CANDIDATE": 15,
-    "VERIFIED_CANDIDATE": 10
+    "VERIFIED_NONCANDIDATE": 98,
+    "VERIFIED_CANDIDATE": 25
   },
   "author_commit": "fb0ece43a3420306250f60330b0accab21cecc84",
   "author_code_sha256": "99adf2f29a5ece4914607c4e0e3817a86301f6ea9be8464df27fdf61c36b8533",

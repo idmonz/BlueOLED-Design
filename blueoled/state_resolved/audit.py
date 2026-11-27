@@ -208,6 +208,11 @@ def run():
     confidence, memberships = confidence_and_membership(raw,population,verified)
     confidence.to_csv(RUN/"reference_label_confidence.csv",index=False)
     memberships.to_csv(RUN/"candidate_membership_changes.csv",index=False)
+    control = pd.read_csv(RUN/"stratified_random_registration.csv")
+    control = control.merge(memberships[["id","f1_confidence","published_f1","archive_rank_one_f1",
+                                         "archive_rank_one_root"]],on="id",validate="one_to_one")
+    control["acquisition_status"] = control.id.map({key:row["status"] for key,row in records.items()})
+    control.to_csv(RUN/"stratified_random_validation.csv",index=False)
     p0 = memberships[memberships.energy_eligible]
     p0.to_csv(RUN/"candidate_verification_status.csv",index=False)
     v3 = confidence[confidence.v3_value.notna()]
@@ -224,6 +229,8 @@ def run():
         "V3":{"status":"DIRECT_ONLY","verified_property_rows":len(v3),
               "direct_eligible_candidates":confirmed,"direct_p0":len(p0)-len(unknown)},
         "V4":{"status":"AVAILABLE" if all_verified else "NOT_CREATED_INCOMPLETE_P0","required_p0":len(p0),"remaining":len(unknown),
+              "artifact":"candidate_verified_v4.csv" if all_verified else None,
+              "candidates":confirmed if all_verified else None,
               "energy_definition":"published 3-decimal diagonal energies at frozen inclusive cutoffs"},
         "V5":{"status":"AVAILABLE" if all_properties_verified else "NOT_CREATED_INCOMPLETE_DATABASE"},
         "strict_candidate_range_given_published_energy_gate":[confirmed,confirmed+len(unknown)],

@@ -17,3 +17,7 @@ research/literature/full_text/
 **/evidence/source_files/
 **/evidence/liverpool_logs/
 **/evidence/*audit-page*.png
+phase2_6/*/evidence/*.download.json
+phase2_6/*/acquisition_*resume.log
+phase2_6/*/pyscf_*.log
+phase2_6/*/screening_*.log

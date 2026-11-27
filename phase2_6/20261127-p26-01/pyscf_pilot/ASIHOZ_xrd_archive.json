@@ -1,0 +1,26 @@
+{
+  "case": "ASIHOZ_xrd_archive",
+  "engine": "PySCF",
+  "pyscf_version": "2.15.1",
+  "threads": 4,
+  "method": "closed-shell RKS/linear-response TDDFT M06-2X/def2-SVP",
+  "aux_basis": "def2-universal-jkfit density fitting",
+  "grid_level": 3,
+  "charge": 0,
+  "spin_2S": 0,
+  "implementation_scope": "geometry sensitivity pilot; PySCF quadrature/density fitting differ from archived Gaussian",
+  "geometry": {
+    "file": "phase2/20261127-p2-01/quantum_inputs/ASIHOZ_xrd_archive.xyz",
+    "sha256": "e1ddf47b9e8f7ae81bb9d52541d4223ba6f45aef622998d3ed9f1848148ae337"
+  },
+  "started": true,
+  "status": "INTERRUPTED_BEFORE_COMPLETE_TDDFT",
+  "scf_converged": true,
+  "scf_energy_hartree": -7200.512921986814,
+  "n_basis": 472,
+  "scf_wall_seconds": 376.25472679990344,
+  "observed_wall_seconds": 21378.3,
+  "observed_cpu_seconds": 62140.8,
+  "interruption_reason": "Hybrid TDDFT produced no converged roots after the measured local run. The converged SCF checkpoint remains available.",
+  "local_checkpoint_sha256": "db375c0075277912af1a460da1d47f4cdbe2761558db72c03fcb11cc6a6c0178"
+}

@@ -26,7 +26,8 @@ def main():
     code = [*Path("blueoled/state_resolved").glob("*.py"),*Path("tests/state_parser_tests").glob("*.py")]
     code.append(Path("tests/test_phase26.py"))
     archives = json.loads((RUN/"quantum_log_acquisition_manifest.json").read_text(encoding="utf-8"))
-    outputs = [p for p in RUN.iterdir() if p.is_file() and p.name!="run_provenance.json" and
+    outputs = [p for p in RUN.iterdir() if p.is_file() and p.name!="run_provenance.json"
+               and not p.name.startswith("author_inquiry_draft") and
                (p.suffix in (".csv",".json",".parquet",".md") or p.name=="validation.log")]
     outputs.extend(p for p in (RUN/"evidence").glob("*.json") if not p.name.endswith(".download.json"))
     for archive in archives:

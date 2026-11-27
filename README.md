@@ -8,6 +8,7 @@
 |---|---|
 | [Phase 2.6 보고서](phase2_6/20261127-p26-01/state_alignment_audit_report_v2.md) | 상태 파서, 후보 검증 범위, 에너지 예측과 예산별 탐색 |
 | [직접 후보 판정표](phase2_6/20261127-p26-01/candidate_verification_status.csv) | P0 123개와 각 분자의 근거 수준 |
+| [V4 계산 후보](phase2_6/20261127-p26-01/candidate_verified_v4.csv) | P0 전수 감사에서 확인한 25개 후보 |
 | [상태별 Parquet](phase2_6/20261127-p26-01/state_resolved_transitions.parquet) | 방법, root, 전이, 에너지, 원본 SHA-256 및 로그 줄 |
 | [Phase 2 보고서](phase2/20261127-p2-01/phase2_research_report.md) | SC-NEVPT2 기준의 물성 보정 및 후보 회수 |
 | [Phase 2.5 보고서](phase2_5/20261127-p25-01/state_alignment_audit_report.md) | 공개 라벨, 가상 교환 및 로그 검증 참조판 |
@@ -21,13 +22,18 @@
 ```sh
 python -m pip install -r requirements.txt -r phase2_6/requirements-models.txt
 python -m unittest discover -s tests/state_parser_tests -v
+python -m unittest discover -s tests -p test_phase26.py -v
 python -m blueoled.state_resolved.restore_log SAJQUP
 python -m blueoled.state_resolved.state_resolved_parser downloaded_logs/SAJQUP.out
 ```
 
-[로그 매니페스트](phase2_6/20261127-p26-01/quantum_log_acquisition_manifest.json)는 공식 URL, 원본 체크섬, 검증 여부를 포함한다. [에너지 OOF 예측](phase2_6/20261127-p26-01/energy_model_oof.csv), [예산별 회수](phase2_6/20261127-p26-01/budgeted_candidate_recovery.csv), [참조판](phase2_6/20261127-p26-01/reference_version_manifest.json)은 GitHub에서 확인할 수 있다. 전체 재계산은 작업용 복제본에서 공식 원본을 복원한 뒤 `blueoled.state_resolved.acquisition`, `audit`, `energy_model`, `screening`, `report` 모듈 순서로 실행한다.
+로그 매니페스트는 공식 URL, 원본 체크섬, 로컬 보관 경로(`local_log`), 검증 여부를 포함한다. 전체 재계산은 작업용 복제본에 원본 CSV, 해당 ORCA 로그와 Liverpool의 Gaussian 멤버를 복원한 뒤 `blueoled.state_resolved.acquisition`, `audit`, `energy_model`, `screening`, `report` 모듈 순서로 실행한다. [로그 매니페스트](phase2_6/20261127-p26-01/quantum_log_acquisition_manifest.json) · [Liverpool 멤버](phase2/20261127-p2-01/evidence/liverpool_log_inventory.json)
+
+코드 실행 없이 공개 결과를 확인하려면 에너지 예측, 예산별 후보 회수, 참조판, 양자화학 실행 매니페스트를 읽을 수 있다. [에너지 OOF 예측](phase2_6/20261127-p26-01/energy_model_oof.csv) · [예산별 회수](phase2_6/20261127-p26-01/budgeted_candidate_recovery.csv) · [참조판](phase2_6/20261127-p26-01/reference_version_manifest.json) · [양자화학 실행 매니페스트](phase2_6/20261127-p26-01/independent_reference_calculation_manifest.json)
 
 [Term Paper v4](phase2_6/20261127-p26-01/term_paper_draft_v4.md) · [PPT 설계 v1.5](phase2_6/20261127-p26-01/OLED_PPT_design_v1.5.md)
+
+PySCF 파일럿은 `python -m pip install -r requirements.txt -r phase2_6/requirements-quantum.txt`로 의존성을 설치한 뒤 `python -m blueoled.state_resolved.quantum_pilot water`로 확인한다. 기본 설정은 M06-2X/def2-SVP다. 간이 기하 비교에서 사용한 PBE/def2-SVP 설정은 `--protocol pbe-pilot`로 선택한다. 같은 입력·설정의 로컬 SCF 체크포인트가 있으면 `--resume`을 사용할 수 있다. [양자화학 입력](phase2/20261127-p2-01/quantum_inputs/README.md)
 
 ## 재현
 
@@ -54,6 +60,7 @@ python -m venv .venv
 - [분할과 조건](results/analysis_lock.json), [모델 지표](results/model_metrics.csv), [후보 회수](results/candidate_recovery.csv)
 - [짝 데이터 후보](results/paired_candidate_shortlist.csv), [Liverpool 선별](results/parent_tddft_candidates.csv), [음의 간격 탐색군](results/invest_exploratory.csv)
 - [문헌 45편](research/literature/literature_matrix.csv)
+- [논문별 근거](wiki/papers/index.md), [데이터와 물성 정의](wiki/datasets/organic_semiconductors.md), [보정과 분할](wiki/methods/calibration_and_screening.md)
 - [Term Paper 초고 v3](phase2_5/20261127-p25-01/term_paper_draft_v3.md)와 [PPT 설계 v1.4](phase2_5/20261127-p25-01/OLED_PPT_design_v1.4.md)
 
 `python -m blueoled.literature`는 서지 확인과 유럽 PMC 공개 원문 확보를 재현한다. 원문 파일을 갖춘 다음 `python -m blueoled.core_review`로 열람 범위를 문헌 목록에 반영할 수 있다. [핵심 문헌 검토](research/literature/core_reading_notes.md)에 추가 원문과 보충자료 범위를 기록했다. 원본 CSV, 로컬 원문과 가상환경은 작업 폴더에 보관한다.

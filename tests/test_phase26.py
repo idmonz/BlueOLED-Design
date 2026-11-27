@@ -31,6 +31,11 @@ class Phase26Checks(unittest.TestCase):
         self.assertEqual(meta["strict_candidate_range_given_published_energy_gate"],
                          [int(positives),int(positives+remaining)])
         self.assertEqual(p0.set_index("id").at["QIBKER","status"],"VERIFIED_CANDIDATE")
+        if not remaining:
+            v4 = pd.read_csv(RUN/"candidate_verified_v4.csv")
+            self.assertEqual(meta["V4"]["status"],"AVAILABLE")
+            self.assertEqual(meta["V4"]["candidates"],len(v4))
+            self.assertEqual(set(v4.id),set(p0.loc[p0.v3_candidate.eq(True),"id"]))
 
     def test_energy_forecasts_and_original_fold_assignments(self):
         initial = pd.read_csv("phase2/20261127-p2-01/development_fold_manifest.csv")

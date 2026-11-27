@@ -1,5 +1,5 @@
 {
-  "status": "PYSCF_SMOKE_TEST_PASS_GEOMETRY_PENDING",
+  "status": "PYSCF_GEOMETRY_PILOT_EXECUTED",
   "paths_detected": {
     "orca": null,
     "g16": null,
@@ -24,22 +24,81 @@
     "method comparison at matched geometry and explicit state mapping"
   ],
   "pyscf_smoke_status": "PASS",
-  "pyscf_completed_geometry_jobs": [],
-  "pyscf_completed_pairs": [],
+  "pyscf_completed_geometry_jobs": [
+    "ASIHOZ_b3lyp_archive.pbe-pilot",
+    "ASIHOZ_xrd_archive.pbe-pilot"
+  ],
+  "pyscf_scf_converged_geometry_jobs": [
+    "ASIHOZ_b3lyp_archive",
+    "ASIHOZ_b3lyp_archive.pbe-pilot",
+    "ASIHOZ_xrd_archive",
+    "ASIHOZ_xrd_archive.pbe-pilot"
+  ],
+  "pyscf_interrupted_geometry_jobs": [
+    "ASIHOZ_b3lyp_archive",
+    "ASIHOZ_xrd_archive"
+  ],
+  "pyscf_unstarted_geometry_jobs": [
+    "QIHFAQ_xrd_archive",
+    "QIHFAQ_b3lyp_archive"
+  ],
+  "pyscf_completed_pairs": [
+    "ASIHOZ"
+  ],
+  "pyscf_full_singlet_triplet_pairs": [
+    "ASIHOZ"
+  ],
   "pyscf_run_artifacts": {
     "ASIHOZ_b3lyp_archive": {
-      "status": "RUNNING",
-      "path": "pyscf_pilot/ASIHOZ_b3lyp_archive.json"
+      "status": "INTERRUPTED_BEFORE_COMPLETE_TDDFT",
+      "protocol": "m062x",
+      "path": "pyscf_pilot/ASIHOZ_b3lyp_archive.json",
+      "elapsed_seconds": 21378.3
+    },
+    "ASIHOZ_b3lyp_archive.pbe-pilot": {
+      "status": "PASS",
+      "protocol": "pbe-pilot",
+      "path": "pyscf_pilot/ASIHOZ_b3lyp_archive.pbe-pilot.json",
+      "elapsed_seconds": 729.7291671999265
     },
     "ASIHOZ_xrd_archive": {
+      "status": "INTERRUPTED_BEFORE_COMPLETE_TDDFT",
+      "protocol": "m062x",
+      "path": "pyscf_pilot/ASIHOZ_xrd_archive.json",
+      "elapsed_seconds": 21378.3
+    },
+    "ASIHOZ_xrd_archive.pbe-pilot": {
+      "status": "PASS",
+      "protocol": "pbe-pilot",
+      "path": "pyscf_pilot/ASIHOZ_xrd_archive.pbe-pilot.json",
+      "elapsed_seconds": 741.3675216000993
+    },
+    "QIHFAQ_b3lyp_archive.pbe-pilot": {
       "status": "RUNNING",
-      "path": "pyscf_pilot/ASIHOZ_xrd_archive.json"
+      "protocol": "pbe-pilot",
+      "path": null,
+      "elapsed_seconds": null
+    },
+    "QIHFAQ_xrd_archive.pbe-pilot": {
+      "status": "RUNNING",
+      "protocol": "pbe-pilot",
+      "path": null,
+      "elapsed_seconds": null
     },
     "water": {
       "status": "PASS",
-      "path": "pyscf_pilot/water.json"
+      "protocol": "m062x",
+      "path": "pyscf_pilot/water.json",
+      "elapsed_seconds": 8.489863200113177
+    },
+    "water.pbe-pilot": {
+      "status": "PASS",
+      "protocol": "pbe-pilot",
+      "path": "pyscf_pilot/water.pbe-pilot.json",
+      "elapsed_seconds": 4.712725799996406
     }
   },
   "pyscf_scope": "same-functional and basis geometry pilot; distinct from archived Gaussian and higher-fidelity references",
+  "reference_level": "new independent high-fidelity candidate labels",
   "new_reference_calculations_executed": 0
 }

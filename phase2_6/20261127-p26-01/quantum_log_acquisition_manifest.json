@@ -6,7 +6,17 @@
     "bytes": 19988769,
     "published_md5": "d816ff27c7d981c3a1577b375b4a6136",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/00zss-rys64/files/ABAROL.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/ABAROL.out",
+    "sha256": "448aaf255818eaa7b060bb8f99fcfc122cb2f87935b6164021d1d7938e125d79",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 79808,
+      "orca_normal_termination": 265148
+    },
+    "n_states": 15
   },
   {
     "id": "AJULEX",
@@ -53,7 +63,17 @@
     "bytes": 114710863,
     "published_md5": "4c51cd9d1495c5c12fed9e6192609632",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/v4c0g-6fq18/files/BAQBUS.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/BAQBUS.out",
+    "sha256": "b5ea42de3721a6fed2a2a20eaa63a1767d6833e9af77ab8f1d1fc0588fdeb3f9",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 447881,
+      "orca_normal_termination": 1494932
+    },
+    "n_states": 15
   },
   {
     "id": "BBTHLD",
@@ -81,7 +101,17 @@
     "bytes": 52441050,
     "published_md5": "e4b4bd0078749247593a42ccafffd5a8",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/8whv9-bvs33/files/BEJMIM.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/BEJMIM.out",
+    "sha256": "f995f714a42742e4f0a95a8f2795783ca6ef162fcb346872116f11e182f77bf3",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 202796,
+      "orca_normal_termination": 687841
+    },
+    "n_states": 15
   },
   {
     "id": "BEQXED",
@@ -90,7 +120,17 @@
     "bytes": 137095698,
     "published_md5": "3b6c9efaea178cd1e68af7c3ad9700eb",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/5mcx0-2ax51/files/BEQXED.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/BEQXED.out",
+    "sha256": "28e23a2977a96e280a708c59d10bc52bfa3c05050588b21816181ae95814f92d",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 536192,
+      "orca_normal_termination": 1785242
+    },
+    "n_states": 15
   },
   {
     "id": "BIXMIG",
@@ -99,7 +139,17 @@
     "bytes": 15237565,
     "published_md5": "fe5537d0c0792bb0f677fde4c08e3e02",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/h5q5x-tcs25/files/BIXMIG.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/BIXMIG.out",
+    "sha256": "f6140aa05d008edfebc10f2684387d6a65d4c17926e39844e60bf94f0fa9d7d8",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 60817,
+      "orca_normal_termination": 203444
+    },
+    "n_states": 15
   },
   {
     "id": "BOJXAC",
@@ -108,7 +158,17 @@
     "bytes": 112475929,
     "published_md5": "ba05c4f94a77d30455427feb05e3f56c",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/9bybb-65370/files/BOJXAC.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/BOJXAC.out",
+    "sha256": "384ee800638532705d1fc5530552be2174c510b2c37a6d1495117d9a5e99fe77",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 435962,
+      "orca_normal_termination": 1466895
+    },
+    "n_states": 15
   },
   {
     "id": "BOTRUY",
@@ -136,7 +196,17 @@
     "bytes": 87320781,
     "published_md5": "7ebff7b9a3c60bd248ae85472bd6e293",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/p927w-y5k08/files/BUNQIM.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/BUNQIM.out",
+    "sha256": "e530f5c60547fd2901b6596c7cc1773a101976ccb8358fe12ae0cd6ceeea632b",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 341732,
+      "orca_normal_termination": 1141908
+    },
+    "n_states": 15
   },
   {
     "id": "BUSFIE",
@@ -145,7 +215,17 @@
     "bytes": 46157382,
     "published_md5": "2ad18174c253c6fc9fe7a0de30e53d27",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/wqnbw-cy211/files/BUSFIE.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/BUSFIE.out",
+    "sha256": "08001f711ab92d8dc832b6111c78b43e7a34bc6bbfcb7a67eb2f26186a30367a",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 178553,
+      "orca_normal_termination": 606346
+    },
+    "n_states": 15
   },
   {
     "id": "CIVHOH",
@@ -173,7 +253,17 @@
     "bytes": 42053146,
     "published_md5": "f00fe7ff925ed27f53c886c8aa2ace7c",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/0rcxm-30582/files/COSWAK.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/COSWAK.out",
+    "sha256": "df91e6067d33a5a4afd9d4ff27f84332061a30c0d93ede84743bcf36a65e38ff",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 165230,
+      "orca_normal_termination": 553750
+    },
+    "n_states": 15
   },
   {
     "id": "CUTLOS",
@@ -182,7 +272,17 @@
     "bytes": 72061767,
     "published_md5": "73b58fa771ed5ddbbd6c515758fad111",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/mcqdm-x9n70/files/CUTLOS.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/CUTLOS.out",
+    "sha256": "bdce5469471d49dc13e89153ea4768dddeab69f2d823d5e1f15b19882061d6e0",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 283752,
+      "orca_normal_termination": 943612
+    },
+    "n_states": 15
   },
   {
     "id": "DARTAS",
@@ -229,7 +329,17 @@
     "bytes": 154830938,
     "published_md5": "05bc00ebb7aaa6459e17bd7ae0a099f9",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/8pbbm-t4d26/files/DORXEP.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/DORXEP.out",
+    "sha256": "95d43e689af79fe88434e39909545f90e7290152dfaa14f32963beedec6604ae",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 611347,
+      "orca_normal_termination": 2014401
+    },
+    "n_states": 15
   },
   {
     "id": "DUXXID",
@@ -238,7 +348,17 @@
     "bytes": 40924752,
     "published_md5": "a3ec0b585cd0fe31da112ceed3d9915e",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/ekbva-mht57/files/DUXXID.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/DUXXID.out",
+    "sha256": "eee36b6f16fe718d02ed36958140164cabc2f23e069c8baff98f3ae06efa94a4",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 161753,
+      "orca_normal_termination": 538816
+    },
+    "n_states": 15
   },
   {
     "id": "ENAVIY",
@@ -247,7 +367,17 @@
     "bytes": 79111205,
     "published_md5": "6c4f4e0ab1bb6fecd7b3c406bd4a3f49",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/dszf0-wt927/files/ENAVIY.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/ENAVIY.out",
+    "sha256": "421cb66dbf65ac6dbd23db8ee6d24f05e166f14137164035b6b01680bffca0fb",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 311277,
+      "orca_normal_termination": 1034344
+    },
+    "n_states": 15
   },
   {
     "id": "FABLEC",
@@ -275,7 +405,17 @@
     "bytes": 33440134,
     "published_md5": "eb7882e68b8a7b3a7c676d8b0a473c9c",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/ktmj2-btx92/files/FAMCIF.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/FAMCIF.out",
+    "sha256": "2f3587b5df44d3b52b41626982910a2287914ce43189017226f26fe80a9708f5",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 132426,
+      "orca_normal_termination": 440488
+    },
+    "n_states": 15
   },
   {
     "id": "FARHAK",
@@ -284,7 +424,17 @@
     "bytes": 111801459,
     "published_md5": "3569d76f6aa7d67f3d326bff7fff47cf",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/4y758-fsx02/files/FARHAK.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/FARHAK.out",
+    "sha256": "9ea6741212883f7fc5ea126177b79a5a1f88dccd702f53df9b7976fb47b0bba0",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 439030,
+      "orca_normal_termination": 1458379
+    },
+    "n_states": 15
   },
   {
     "id": "FILXON",
@@ -293,7 +443,17 @@
     "bytes": 8105843,
     "published_md5": "01ec96fc9e15d186a64e6578eb30407d",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/t0fm3-33e32/files/FILXON.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/FILXON.out",
+    "sha256": "7caa17feca4321ead059d3948a85124210d91830bb87f7c7f8f15b3e8996feb9",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 33555,
+      "orca_normal_termination": 110002
+    },
+    "n_states": 15
   },
   {
     "id": "FIPLUL",
@@ -302,7 +462,17 @@
     "bytes": 52529818,
     "published_md5": "f982041eb91253adabdbcb764e78877a",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/arjwn-v4e04/files/FIPLUL.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/FIPLUL.out",
+    "sha256": "b5e2158f42b3f08b960f5b6ea1c2361182ac5538677b397c97f4a11112ef141c",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 202756,
+      "orca_normal_termination": 687391
+    },
+    "n_states": 15
   },
   {
     "id": "FIPMEW",
@@ -311,7 +481,17 @@
     "bytes": 64309151,
     "published_md5": "3d70ad0c03d680f6496bf2ee9d82e688",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/c8cyv-fj996/files/FIPMEW.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/FIPMEW.out",
+    "sha256": "5841a373eeb7674f57ca204322e1c7f5f86b46a59ae76a14ecf06a4d94f76cf7",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 249245,
+      "orca_normal_termination": 841473
+    },
+    "n_states": 15
   },
   {
     "id": "FOQBIY",
@@ -339,7 +519,17 @@
     "bytes": 174270233,
     "published_md5": "e4788bc8689dd953f0543c77eb04b1b5",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/j82yp-k7593/files/GATXEH.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/GATXEH.out",
+    "sha256": "5ee8a99a4301438eae38f1a268b8ec67c46f452b50f2d26dfca7ff3a5599b40e",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 686255,
+      "orca_normal_termination": 2265174
+    },
+    "n_states": 15
   },
   {
     "id": "GIWBUJ",
@@ -348,7 +538,17 @@
     "bytes": 73493278,
     "published_md5": "637ff2cb3e9eb3f460b8c75375a615c0",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/75gjv-z4m60/files/GIWBUJ.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/GIWBUJ.out",
+    "sha256": "99b1be187780bafd193de490ec091c24cb23c9a678c517237bd3057b40f93b2e",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 289007,
+      "orca_normal_termination": 959794
+    },
+    "n_states": 15
   },
   {
     "id": "HICZEB",
@@ -357,7 +557,17 @@
     "bytes": 58101908,
     "published_md5": "e60deb0f407292f58a59df7fb5c6abcc",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/7591e-p7p10/files/HICZEB.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/HICZEB.out",
+    "sha256": "41452a8a21bbc113e799347caace913996780c5beac4a5404ffbc9864f292194",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 228922,
+      "orca_normal_termination": 762569
+    },
+    "n_states": 15
   },
   {
     "id": "HIFQIY",
@@ -366,7 +576,17 @@
     "bytes": 71373731,
     "published_md5": "1eb9aa6bef832987cc9ca7c417a2317b",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/bkb2n-9a042/files/HIFQIY.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/HIFQIY.out",
+    "sha256": "26f1a074a26b212d18d1dbdbaf90fd208eb29f54a7836262403200bfa94f461e",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 282486,
+      "orca_normal_termination": 933734
+    },
+    "n_states": 15
   },
   {
     "id": "HODZAD",
@@ -394,7 +614,17 @@
     "bytes": 100703754,
     "published_md5": "097c75b10bab75aaf078eb954b6a8340",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/xfwjy-btq82/files/HOLLOK.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/HOLLOK.out",
+    "sha256": "97ad47cb5e096b4ea10eb3c30a77821cb4493b24d2bccc6f01f7059f903c9fb6",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 395101,
+      "orca_normal_termination": 1314855
+    },
+    "n_states": 15
   },
   {
     "id": "HURQAO",
@@ -403,7 +633,17 @@
     "bytes": 61101264,
     "published_md5": "272aecdc2a3996efd6647ff9c61d8ce9",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/b233t-kw521/files/HURQAO.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/HURQAO.out",
+    "sha256": "1dac355b71e52cf6292ea9b94a21eb604aebed48dc36090a4052640d5e96b166",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 237671,
+      "orca_normal_termination": 801275
+    },
+    "n_states": 15
   },
   {
     "id": "HURXOH",
@@ -488,7 +728,17 @@
     "bytes": 18016825,
     "published_md5": "a86fb07da5194acb50c7a9b31de4b80d",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/n7qd5-rhy94/files/HUYTAY.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/HUYTAY.out",
+    "sha256": "bbe01403697c2b46998e3b3f79c69d46636417bdecef7b61a588b0f2b7d52073",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 69567,
+      "orca_normal_termination": 238556
+    },
+    "n_states": 15
   },
   {
     "id": "ICAHIE",
@@ -497,7 +747,17 @@
     "bytes": 31066335,
     "published_md5": "1832750bd640362bde25e072b4213a20",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/b3wp6-9s185/files/ICAHIE.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/ICAHIE.out",
+    "sha256": "4355dcd04ca43c8538df1244b836a66f232b3e6e3ab39c23bcb1de787bb3efad",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 124166,
+      "orca_normal_termination": 410604
+    },
+    "n_states": 15
   },
   {
     "id": "ICIWIB",
@@ -506,7 +766,17 @@
     "bytes": 187450286,
     "published_md5": "fdbe8c9b0975e376c868f4a3fcfea0c3",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/1p1jf-0xv42/files/ICIWIB.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/ICIWIB.out",
+    "sha256": "6d918ae7f2ea56c00159023ec5b6fa3f686872ed251a07cea3aba35ffee911bf",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 731365,
+      "orca_normal_termination": 2437190
+    },
+    "n_states": 15
   },
   {
     "id": "IGIBEH",
@@ -515,7 +785,17 @@
     "bytes": 75641471,
     "published_md5": "77257ebcd43449d74dfd641077f2c3a5",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/8aeg1-b5c28/files/IGIBEH.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/IGIBEH.out",
+    "sha256": "27acfcb814ac466e9b3b38fb0ab29972b85042ab039470f3d9a488c721fdf03a",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 300381,
+      "orca_normal_termination": 988616
+    },
+    "n_states": 15
   },
   {
     "id": "ITEZIQ",
@@ -524,7 +804,17 @@
     "bytes": 219863195,
     "published_md5": "e27b8ebe2d719da7c5620cc5bd6023fe",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/x0cnq-tv134/files/ITEZIQ.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/ITEZIQ.out",
+    "sha256": "311410200b756279e14e8e75f3630591089fa0e4eb09a45414bfc601cb43d736",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 876573,
+      "orca_normal_termination": 2854780
+    },
+    "n_states": 15
   },
   {
     "id": "JATGOB",
@@ -552,7 +842,17 @@
     "bytes": 88121198,
     "published_md5": "1551b7700902350a1fda6ae3c35905d1",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/vww4b-e6y47/files/JEFKUB.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/JEFKUB.out",
+    "sha256": "5803c3d8241846afb49c5026b46f608b1d01d0a880f8b33ac2728772395fda70",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 340707,
+      "orca_normal_termination": 1151905
+    },
+    "n_states": 15
   },
   {
     "id": "JIZXUM",
@@ -561,7 +861,17 @@
     "bytes": 56981468,
     "published_md5": "737d6d7838549ff9bd2b0cf926a895f9",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/jm885-5sk81/files/JIZXUM.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/JIZXUM.out",
+    "sha256": "b804db2a6f3dc0fd6b225009e1dce77fae1c764c8965c729806bfce4dd36f001",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 226766,
+      "orca_normal_termination": 748101
+    },
+    "n_states": 15
   },
   {
     "id": "KAYNAC",
@@ -570,7 +880,17 @@
     "bytes": 31750718,
     "published_md5": "ca1038c69c47b8672466cfda2dbd5498",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/cvdg1-rpx17/files/KAYNAC.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/KAYNAC.out",
+    "sha256": "9dbe7d8754565a47424f608197058aef8869377f496279ce8daff4078e4469cc",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 122352,
+      "orca_normal_termination": 419062
+    },
+    "n_states": 15
   },
   {
     "id": "KIXRAK",
@@ -579,7 +899,17 @@
     "bytes": 12756389,
     "published_md5": "8a14c5542ce72f6431eccb462dc49d4d",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/h5dgg-96r70/files/KIXRAK.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/KIXRAK.out",
+    "sha256": "9408114420293f397361c574beaba4e339168a54ab03dc1ddc7c70aff014ce10",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 52244,
+      "orca_normal_termination": 171386
+    },
+    "n_states": 15
   },
   {
     "id": "KOLLEE",
@@ -588,7 +918,17 @@
     "bytes": 119478622,
     "published_md5": "a39ef18743ac20182e46ff3a6a0727fd",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/rn6kr-74e84/files/KOLLEE.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/KOLLEE.out",
+    "sha256": "a15eb1de4a2c4ff911b8af8f7ee650112ff0a264acc95907e24baa70287b5b1d",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 477804,
+      "orca_normal_termination": 1556670
+    },
+    "n_states": 15
   },
   {
     "id": "LAFROA",
@@ -616,7 +956,17 @@
     "bytes": 84464486,
     "published_md5": "4f43583e033c1386ebacf35a1e82f0d3",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/kfpgy-dfk11/files/LAHBUT.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/LAHBUT.out",
+    "sha256": "bcf3076908141289bc4a8fa8ecec2b9eac9ee41194cc148ad880fa579242cd02",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 328491,
+      "orca_normal_termination": 1101995
+    },
+    "n_states": 15
   },
   {
     "id": "LOBSAY",
@@ -625,7 +975,17 @@
     "bytes": 21965550,
     "published_md5": "e540a15e390aab42d19b56a0356a4540",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/31r72-a5355/files/LOBSAY.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/LOBSAY.out",
+    "sha256": "7b9dd25f2e452acc5c439c6cad676cbf35e88bdb8bf62b3e328d1e1a768d3ca1",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 85876,
+      "orca_normal_termination": 291509
+    },
+    "n_states": 15
   },
   {
     "id": "LOKNOO",
@@ -653,7 +1013,17 @@
     "bytes": 47522346,
     "published_md5": "20e882b9e40524d829b9c8c17da77199",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/ykxnp-n1s13/files/LOKNUU.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/LOKNUU.out",
+    "sha256": "f325ec5c9785974459b04618254fffe0fb95a3297bb3b071f53bd9d34932a8b2",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 187750,
+      "orca_normal_termination": 624238
+    },
+    "n_states": 15
   },
   {
     "id": "LUPYOM",
@@ -662,7 +1032,17 @@
     "bytes": 54427697,
     "published_md5": "e5e9d1d44d0cfdb7235da07843613208",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/jmr3e-w3z73/files/LUPYOM.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/LUPYOM.out",
+    "sha256": "180b5abe37c63d9f281dcc7b04de4386aed3372b4ae67f95c32afad01039b7cd",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 209351,
+      "orca_normal_termination": 713043
+    },
+    "n_states": 15
   },
   {
     "id": "MEJMAQ",
@@ -671,7 +1051,17 @@
     "bytes": 163133671,
     "published_md5": "b395a44cc851599599f6a9903ce95fde",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/4p9qk-mpq87/files/MEJMAQ.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/MEJMAQ.out",
+    "sha256": "f265788f39311dc390841f8dc4401d850edf3849d058e9a04b61f99ed45be396",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 649258,
+      "orca_normal_termination": 2119732
+    },
+    "n_states": 15
   },
   {
     "id": "MOYLAN",
@@ -699,7 +1089,17 @@
     "bytes": 28921510,
     "published_md5": "e796a98b2e7b54196ce4f1e0d801bbde",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/csnps-cpn24/files/MTCMTZ.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/MTCMTZ.out",
+    "sha256": "59108ce8c244273303b384ca6fffed4b3df86f5ceefa4f72b1a27cec07482122",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 114456,
+      "orca_normal_termination": 381890
+    },
+    "n_states": 15
   },
   {
     "id": "MUXLAS",
@@ -708,7 +1108,17 @@
     "bytes": 22888100,
     "published_md5": "52b467adb002723933084a02fd271f80",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/j96t2-dg297/files/MUXLAS.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/MUXLAS.out",
+    "sha256": "e3bda2dcf002e7fa650ffe75a2ba923c940f909508df90f02dbb5f82c78d32bf",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 91869,
+      "orca_normal_termination": 303446
+    },
+    "n_states": 15
   },
   {
     "id": "NAHJOW",
@@ -755,7 +1165,17 @@
     "bytes": 94542714,
     "published_md5": "11dfc20a7c329961afca49b53b9bb398",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/41jwt-dz422/files/NENCUG.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/NENCUG.out",
+    "sha256": "8cdbcc0adccbad21a8d4873a790a11cd8c37e3473956d1b922dfa7ace9bb766c",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 369677,
+      "orca_normal_termination": 1234155
+    },
+    "n_states": 15
   },
   {
     "id": "NEQVAI01",
@@ -764,7 +1184,17 @@
     "bytes": 24179878,
     "published_md5": "d806f41500e50f1bdc1b32282ff0f373",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/yt41d-wmr66/files/NEQVAI01.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/NEQVAI01.out",
+    "sha256": "fe07d7daff3fd0237360ef2cf6fa09540dbe8a2443f8c0aba8869e3dbbe8d190",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 97025,
+      "orca_normal_termination": 320647
+    },
+    "n_states": 15
   },
   {
     "id": "NIFCEL",
@@ -792,7 +1222,17 @@
     "bytes": 48079282,
     "published_md5": "d85bcdae6c31d0033d8632e598a2e3d3",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/4xd0g-6d543/files/NIGVAB.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/NIGVAB.out",
+    "sha256": "4f059ef9a5067cdd23a6f417d8093d344b937448e5228f5a716ea46b84057df0",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 190767,
+      "orca_normal_termination": 629766
+    },
+    "n_states": 15
   },
   {
     "id": "NUNPOB",
@@ -839,7 +1279,17 @@
     "bytes": 171340046,
     "published_md5": "7afdb0439b92eda83afc80c93675f4a1",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/w444q-xr541/files/OHOJAW.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/OHOJAW.out",
+    "sha256": "bfbb97308ed89309b550d427d2137a47b742f0d3f95e26f00035a6a143a13886",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 670476,
+      "orca_normal_termination": 2226632
+    },
+    "n_states": 15
   },
   {
     "id": "OKUTUK",
@@ -848,7 +1298,17 @@
     "bytes": 43826399,
     "published_md5": "f4d9450ca573656c104bc47c37b33a53",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/w3s7f-kfz52/files/OKUTUK.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/OKUTUK.out",
+    "sha256": "75dadd67cfebbcaa0749ec6717f3b7b35607164af05d5adf1053588c0723ceed",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 170175,
+      "orca_normal_termination": 575010
+    },
+    "n_states": 15
   },
   {
     "id": "OMUMIT",
@@ -857,7 +1317,17 @@
     "bytes": 100769570,
     "published_md5": "cd1bb6509465801105bb7343fe06cc43",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/43b30-jzm07/files/OMUMIT.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/OMUMIT.out",
+    "sha256": "6484b2ee3e7e3415750b95cc2f80f0133799c85d3aab644927ea82f9f87d30d7",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 390843,
+      "orca_normal_termination": 1315904
+    },
+    "n_states": 15
   },
   {
     "id": "OPAVAD",
@@ -885,7 +1355,17 @@
     "bytes": 32141328,
     "published_md5": "29ad9e1d2082b532bae7b952f42a4241",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/8ghdn-yac35/files/OQEWOX.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/OQEWOX.out",
+    "sha256": "e0564655fe8c421422e3a03238d8da59eff6a91bd65e51ce21c7214cdb60d8d5",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 125113,
+      "orca_normal_termination": 423465
+    },
+    "n_states": 15
   },
   {
     "id": "ORERUZ",
@@ -894,7 +1374,17 @@
     "bytes": 60250246,
     "published_md5": "fbb2524594bc0a47c3fa5c808f11e876",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/y6kg6-n1250/files/ORERUZ.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/ORERUZ.out",
+    "sha256": "a0d62b10ae8ad85f68040a71a21d6cb6fd53da47e41e79c2a16ce5119a1010d8",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 234612,
+      "orca_normal_termination": 789145
+    },
+    "n_states": 15
   },
   {
     "id": "OVIRES",
@@ -922,7 +1412,17 @@
     "bytes": 20485575,
     "published_md5": "46e888f006149fe58cd9cc422dea2d2f",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/h6fns-ngj15/files/PEGHEQ.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/PEGHEQ.out",
+    "sha256": "3784999ba98561e41c2517f76e4e81846656154b13912b76e12685369e54d0bd",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 82817,
+      "orca_normal_termination": 272622
+    },
+    "n_states": 15
   },
   {
     "id": "PEVRAK",
@@ -950,7 +1450,17 @@
     "bytes": 42984221,
     "published_md5": "304310c63fdbe1a6aa532c8399ddb098",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/cc4gr-pk770/files/PITCTZ10.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/PITCTZ10.out",
+    "sha256": "c6e410f08373e12fd0ce1c4cad5c7e03ae95993d9bdd0e7887afaa322d9e61c6",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 169248,
+      "orca_normal_termination": 563782
+    },
+    "n_states": 15
   },
   {
     "id": "POKPAG",
@@ -978,7 +1488,17 @@
     "bytes": 62915382,
     "published_md5": "f6e6f4280ce1a92f4368ff849507ef31",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/9mt81-60h77/files/PORDEG.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/PORDEG.out",
+    "sha256": "77cf9428b9a54394601aa7543f8bda409dabc7e8322f9516ee825355bb0bd28d",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 251701,
+      "orca_normal_termination": 824077
+    },
+    "n_states": 15
   },
   {
     "id": "QQQAWY01",
@@ -987,7 +1507,17 @@
     "bytes": 43394710,
     "published_md5": "354e1a1eebff781c2af1d024d6eabde1",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/q8hg4-jn498/files/QQQAWY01.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/QQQAWY01.out",
+    "sha256": "2d1adcf8ee67095024c801f96bf0d60e0239a008d9a6e9c334827eeb2b18da98",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 166571,
+      "orca_normal_termination": 569945
+    },
+    "n_states": 15
   },
   {
     "id": "QUBGOK",
@@ -1015,7 +1545,17 @@
     "bytes": 157145275,
     "published_md5": "43ec222627c419a0173284095d492e8d",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/dgqcf-vey75/files/REDLUI.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/REDLUI.out",
+    "sha256": "36fb776430bde4bb089855948d6cee8191a7ad797a9711b6521ff3c2998a3d89",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 622470,
+      "orca_normal_termination": 2044893
+    },
+    "n_states": 15
   },
   {
     "id": "RIFHET",
@@ -1081,7 +1621,17 @@
     "bytes": 155481035,
     "published_md5": "bb9aba6b47f68869c820915c78d9e794",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/sa0n4-g5x07/files/RUTYOU.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/RUTYOU.out",
+    "sha256": "3f2efa5db8683123204b8b04836e17229a4f8b6062bd63c3501f6790a99404c3",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 613028,
+      "orca_normal_termination": 2021126
+    },
+    "n_states": 15
   },
   {
     "id": "SAKGOA",
@@ -1090,7 +1640,17 @@
     "bytes": 59615559,
     "published_md5": "7e64d1bc382f30987b605347930bc2a7",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/kq1ae-5jp15/files/SAKGOA.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/SAKGOA.out",
+    "sha256": "024ca5f6b1cd7a237852d2a4deff474af23d8971e9f42bbc3bea093c6ca7b3de",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 231972,
+      "orca_normal_termination": 780185
+    },
+    "n_states": 15
   },
   {
     "id": "SAYYOH",
@@ -1118,7 +1678,17 @@
     "bytes": 95098151,
     "published_md5": "4097ae10bf5024546165493220f8c8ca",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/rysgd-cmy59/files/SEFTII.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/SEFTII.out",
+    "sha256": "5dee654741b6fc4c827dae5eb4b795f2482bbc6be76cb219d9385d899c269017",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 373284,
+      "orca_normal_termination": 1240132
+    },
+    "n_states": 15
   },
   {
     "id": "SESQOX",
@@ -1127,7 +1697,17 @@
     "bytes": 66359905,
     "published_md5": "5bd22504ef83502f151165762dab0ff6",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/g4kvm-pvc81/files/SESQOX.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/SESQOX.out",
+    "sha256": "08f2fa5a689327e0ad1788194a61de948fc04305b867a61e5cd930d100e0aa49",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 262617,
+      "orca_normal_termination": 869765
+    },
+    "n_states": 15
   },
   {
     "id": "SIMDOI",
@@ -1193,7 +1773,17 @@
     "bytes": 53355336,
     "published_md5": "0aabe1784673df6c02e9be774c39af44",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/whhcm-4k064/files/SUDTUI.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/SUDTUI.out",
+    "sha256": "281c55dfdad0a9568d342b072a7f68bb03b9702dd0e39f99986b05ee49680992",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 206664,
+      "orca_normal_termination": 699986
+    },
+    "n_states": 15
   },
   {
     "id": "TEGVAF",
@@ -1202,7 +1792,17 @@
     "bytes": 54056087,
     "published_md5": "65fa4851ac96f1e4786fdf67f3c794c3",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/mjnk8-j4v79/files/TEGVAF.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/TEGVAF.out",
+    "sha256": "ca8a7743def8d9a1f0c405a92fca2eca884906a99824799b5389d75af26f8f03",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 210175,
+      "orca_normal_termination": 708085
+    },
+    "n_states": 15
   },
   {
     "id": "TELJEB",
@@ -1230,7 +1830,17 @@
     "bytes": 122075294,
     "published_md5": "f0c378c70d396b1d7b3a508bf74cfead",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/agfgs-83z65/files/TIGPUW.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/TIGPUW.out",
+    "sha256": "5844e12731654c0c777abf4088ec1a5ec5cb6ac1c09b276c3cba605b501904e4",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 478280,
+      "orca_normal_termination": 1591366
+    },
+    "n_states": 15
   },
   {
     "id": "TPMALP",
@@ -1258,7 +1868,17 @@
     "bytes": 196058960,
     "published_md5": "73a19663619c3c0d08bbcbcef34d25c1",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/vv7ya-7nx68/files/TUWPOS.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/TUWPOS.out",
+    "sha256": "c29ba564cb2074d70b1db90e438e077be850e67f1aa6b9e6cb93ce179ea1723e",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 773737,
+      "orca_normal_termination": 2550173
+    },
+    "n_states": 15
   },
   {
     "id": "UBAKAM",
@@ -1286,7 +1906,17 @@
     "bytes": 86669333,
     "published_md5": "052d53c6e5aa640e4bae7bca7a947e77",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/876aa-hc233/files/UKUPIZ.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/UKUPIZ.out",
+    "sha256": "e8e03bbdb58d3bb663aa030154800e68b10b8b38b1b8db3dc63e6e1623f8d5de",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 344244,
+      "orca_normal_termination": 1132064
+    },
+    "n_states": 15
   },
   {
     "id": "VAJFER",
@@ -1295,7 +1925,17 @@
     "bytes": 106233222,
     "published_md5": "7b9cb044be4abc6ec4a0d6dcfebf25af",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/787tk-5xr60/files/VAJFER.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/VAJFER.out",
+    "sha256": "20d6927c3ea233da08ec0486939c69e9220ae1025ea1b72d24c44f9552b53fae",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 412794,
+      "orca_normal_termination": 1386220
+    },
+    "n_states": 15
   },
   {
     "id": "VIKKEF",
@@ -1361,7 +2001,17 @@
     "bytes": 67207288,
     "published_md5": "5c73269944ee2d74eb01f026313a5377",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/pjem1-wwm72/files/WERWOG.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/WERWOG.out",
+    "sha256": "9b4ad4e8128886b02a146ca110c51b7521eaebe8a51cec0a0ece5054f352fb4f",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 268087,
+      "orca_normal_termination": 878692
+    },
+    "n_states": 15
   },
   {
     "id": "WEZJIX",
@@ -1370,7 +2020,17 @@
     "bytes": 20746039,
     "published_md5": "522a729d4563efdc4c974daf86fc801a",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/m70ab-bwf38/files/WEZJIX.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/WEZJIX.out",
+    "sha256": "edc915ce338e64b598e34030323ada3117c23181d5cd3c0f1c99035040eab006",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 81047,
+      "orca_normal_termination": 274713
+    },
+    "n_states": 15
   },
   {
     "id": "WICLIG",
@@ -1398,7 +2058,17 @@
     "bytes": 159067437,
     "published_md5": "ae40d1d386087c506379f55aeb0c6459",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/wj6qr-sxb81/files/WIYCEN.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/WIYCEN.out",
+    "sha256": "ec16115ccf41585cac81dfe973137e81bfc398866cd862f14efa8b672b7e2170",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 622363,
+      "orca_normal_termination": 2071311
+    },
+    "n_states": 15
   },
   {
     "id": "WOGDUT",
@@ -1426,7 +2096,17 @@
     "bytes": 22448438,
     "published_md5": "26cefb72a6c7e2abbb0ee5230dad6714",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/ghzch-zz272/files/WUKHIV.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/WUKHIV.out",
+    "sha256": "0ceec83b11e3be64a6071d062ca570f6e2a7e926c29ccadadc2386be06548fec",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 90403,
+      "orca_normal_termination": 297604
+    },
+    "n_states": 15
   },
   {
     "id": "WUKWIJ",
@@ -1435,7 +2115,17 @@
     "bytes": 54066723,
     "published_md5": "c6773b96fec26d3d7fdff51a87bf4ef5",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/bq58g-98a73/files/WUKWIJ.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/WUKWIJ.out",
+    "sha256": "0e4dcb752053bf7c3588a2a3d13f9eb14827fb0d92c08e7e78fe2bc91c0c8f13",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 214030,
+      "orca_normal_termination": 709567
+    },
+    "n_states": 15
   },
   {
     "id": "XARHEE",
@@ -1444,7 +2134,17 @@
     "bytes": 45347906,
     "published_md5": "5bfe4240c0eae2d938b0539bd8e986eb",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/8924k-x2785/files/XARHEE.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/XARHEE.out",
+    "sha256": "e2d2664e6695c095dcf35f224c26bdc75779cb1a8c1121e6dd20ff9b67b3fbf0",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 176482,
+      "orca_normal_termination": 594514
+    },
+    "n_states": 15
   },
   {
     "id": "XINPER",
@@ -1453,7 +2153,17 @@
     "bytes": 166548781,
     "published_md5": "117cf7a1a7c2b8c6d71085b631ef16a6",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/j6p42-0yf57/files/XINPER.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/XINPER.out",
+    "sha256": "32849c4682c0b59fb83c63d5b144446f821c736b699249cc1fd9a3868a311c26",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 655291,
+      "orca_normal_termination": 2163741
+    },
+    "n_states": 15
   },
   {
     "id": "XUQBUH",
@@ -1462,7 +2172,17 @@
     "bytes": 74024101,
     "published_md5": "5f1b418143d70b6839c67d5d3bbe8816",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/9yjkp-y9997/files/XUQBUH.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/XUQBUH.out",
+    "sha256": "448fe12ac690278a744f3f8a3899946a94193b9c5c0e4cb8530cc08cb9cf4011",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 288270,
+      "orca_normal_termination": 966836
+    },
+    "n_states": 15
   },
   {
     "id": "YAPHED",
@@ -1509,7 +2229,17 @@
     "bytes": 52101256,
     "published_md5": "8c2afc08d9dc4301e68025d901578a18",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/dyb47-j9c30/files/YATYEX.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/YATYEX.out",
+    "sha256": "d5600e7c9d0d010e053ca1a018903ae842e169423338940756b6d4053983106b",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 208936,
+      "orca_normal_termination": 683027
+    },
+    "n_states": 15
   },
   {
     "id": "YECPON",
@@ -1518,7 +2248,17 @@
     "bytes": 189592867,
     "published_md5": "2a34f2934a1b1578fb12a9bc38a65eca",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/bqm1b-qhk61/files/YECPON.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/YECPON.out",
+    "sha256": "0920c3edba8f7831ae01606d5d5e82f5f17b9cc726c6dcd8dc0d6544465e33f4",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 749345,
+      "orca_normal_termination": 2463908
+    },
+    "n_states": 15
   },
   {
     "id": "YURQAF",
@@ -1527,7 +2267,17 @@
     "bytes": 176827139,
     "published_md5": "eda8c65f5f29b2870e75875309ec865c",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/fbh3b-n7q77/files/YURQAF.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/YURQAF.out",
+    "sha256": "d1d22edc571c0e57f509b3883477d6851871e9e868c030890a9f1e0f4c1e1764",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 697199,
+      "orca_normal_termination": 2300080
+    },
+    "n_states": 15
   },
   {
     "id": "ZAPTUH",
@@ -1536,7 +2286,17 @@
     "bytes": 70997705,
     "published_md5": "48932c7b1f4b6da5fcfc17dda1048845",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/pdttv-c7589/files/ZAPTUH.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/ZAPTUH.out",
+    "sha256": "837e9de25d86835b2e20f903b8d7075cbe66a55d3f9e16e56f01ea65506b072d",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 280105,
+      "orca_normal_termination": 927091
+    },
+    "n_states": 15
   },
   {
     "id": "ZOKPAQ",
@@ -1564,7 +2324,17 @@
     "bytes": 95669270,
     "published_md5": "c7ba1b407c2cbf5aff83dd3727cce467",
     "public_url": "https://data-collections.psdi.ac.uk/api/records/sf3w3-zgp56/files/ZOYQIN.out/content",
-    "status": "NOT_STARTED"
+    "status": "ACQUIRED",
+    "local_log": "phase2_6/20261127-p26-01/evidence/logs/ZOYQIN.out",
+    "sha256": "7ee652e9bfeb7ca2c762c521b250742698a195be8be68303cd1333da9db0d082",
+    "origin": "official_range_download",
+    "retries": 0,
+    "parser_status": "PASS",
+    "orca_markers": {
+      "casscf_convergence": 376244,
+      "orca_normal_termination": 1248328
+    },
+    "n_states": 15
   },
   {
     "id": "ASIHOZ",

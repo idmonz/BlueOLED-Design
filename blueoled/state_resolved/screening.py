@@ -49,6 +49,8 @@ def compare(membership, oof, earlier):
     verified = set(membership.index[membership.status.isin(("VERIFIED_CANDIDATE","VERIFIED_NONCANDIDATE"))])&dev_all
     scopes = {"development":dev_all, "verified_p0_development_common":verified}
     truths = {"V0":membership.v0_candidate, "V2":membership.v2_candidate}
+    if membership.loc[membership.energy_eligible,"v3_candidate"].notna().all():
+        truths["V4"] = membership.v3_candidate.eq(True)
     for scope,ids in scopes.items():
         if not ids:
             continue
@@ -114,40 +116,70 @@ def gates(membership):
     })
     artifacts = [EARLIER/n for n in ("external_reference_queue.csv","external_reference_protocol.json")]
     engines = {name:which(name) for name in ("orca","g16","g09","gaussian","nwchem","psi4")}
-    pilots = {p.stem:json.loads(p.read_text(encoding="utf-8")) for p in (RUN/"pyscf_pilot").glob("*.json")}
-    complete = [case for case,result in pilots.items() if case!="water" and result.get("status")=="PASS"]
+    pilots = {p.stem:json.loads(p.read_text(encoding="utf-8")) for p in sorted((RUN/"pyscf_pilot").glob("*.json"))}
+    complete = [key for key,row in pilots.items() if row["case"]!="water" and row.get("status")=="PASS"]
+    completed_scf = [key for key,row in pilots.items() if row["case"]!="water" and row.get("scf_converged")]
+    first_pair = ("ASIHOZ","QIHFAQ")
+    forms = ("xrd","b3lyp")
+    protocols = {"m062x":"", "pbe-pilot":".pbe-pilot"}
+    expected = [f"{molecule}_{form}_archive{suffix}" for molecule in first_pair
+                for form in forms for suffix in protocols.values()]
     completed_pairs = []
-    for molecule in ("ASIHOZ","QIHFAQ"):
-        xrd,optimized = (pilots.get(f"{molecule}_{form}_archive",{}) for form in ("xrd","b3lyp"))
-        if xrd.get("status")!="PASS" or optimized.get("status")!="PASS":
-            continue
-        case = {"id":molecule,"engine":"PySCF 2.15.1","scope":"ranked states at identical TDDFT protocol"}
-        for name,row in (("xrd",xrd),("optimized",optimized)):
-            singlet,triplet = (row["excited_states"][key] for key in ("singlet","triplet"))
-            s1,t1 = singlet["excitation_ev"][0],triplet["excitation_ev"][0]
-            case.update({f"{name}_s1_ev":s1,f"{name}_t1_ev":t1,f"{name}_gap_ev":s1-t1,
-                         f"{name}_f1":singlet["oscillator_strength"][0]})
-        for field in ("s1_ev","t1_ev","gap_ev","f1"):
-            case[f"optimized_minus_xrd_{field}"] = case[f"optimized_{field}"]-case[f"xrd_{field}"]
-        completed_pairs.append(case)
+    for protocol,suffix in protocols.items():
+        for molecule in first_pair:
+            xrd,optimized = (pilots.get(f"{molecule}_{form}_archive{suffix}",{}) for form in forms)
+            paired = (xrd.get("excited_states",{}),optimized.get("excited_states",{}))
+            if not all(row.get("singlet",{}).get("converged") and all(row["singlet"]["converged"]) for row in paired):
+                continue
+            settings = ("method","grid_level","aux_basis","pyscf_version","charge","spin_2S")
+            if any(xrd[key] != optimized[key] for key in settings):
+                raise ValueError(f"Inconsistent paired-geometry settings for {molecule}: {protocol}")
+            triplets = all(row.get("triplet",{}).get("converged") and all(row["triplet"]["converged"]) for row in paired)
+            case = {"id":molecule,"engine":f"PySCF {xrd['pyscf_version']}","protocol":protocol,
+                    "method":xrd["method"],"grid_level":xrd["grid_level"],
+                    "scope":"ranked states at identical TDDFT protocol",
+                    "singlets_converged":True,"triplets_converged":triplets}
+            for name,row in zip(("xrd","optimized"),paired):
+                singlet = row["singlet"]
+                s1 = singlet["excitation_ev"][0]
+                t1 = row["triplet"]["excitation_ev"][0] if triplets else None
+                case.update({f"{name}_s1_ev":s1,f"{name}_t1_ev":t1,f"{name}_gap_ev":s1-t1 if triplets else None,
+                             f"{name}_f1":singlet["oscillator_strength"][0]})
+            for field in ("s1_ev","f1",*(("t1_ev","gap_ev") if triplets else ())):
+                case[f"optimized_minus_xrd_{field}"] = case[f"optimized_{field}"]-case[f"xrd_{field}"]
+            completed_pairs.append(case)
     if completed_pairs:
         pd.DataFrame(completed_pairs).to_csv(RUN/"pyscf_geometry_comparison.csv",index=False)
     smoke = pilots.get("water",{}).get("status")
-    engine_status = ("PYSCF_GEOMETRY_PILOT_EXECUTED" if completed_pairs else "PYSCF_SMOKE_TEST_PASS_GEOMETRY_PENDING"
-        if smoke=="PASS" else "PYSCF_EXECUTION_FAILED" if smoke=="FAIL" else
-        "ENGINE_FOUND_UNVERIFIED" if any(engines.values()) else "BLOCKED_NO_VERIFIED_EXECUTION_ENGINE")
+    if completed_pairs:
+        engine_status = "PYSCF_GEOMETRY_PILOT_EXECUTED"
+    elif completed_scf:
+        engine_status = "PYSCF_SCF_CONVERGED_TDDFT_PAIR_INCOMPLETE"
+    elif smoke=="PASS":
+        engine_status = "PYSCF_SMOKE_TEST_PASS_GEOMETRY_PENDING"
+    elif smoke=="FAIL":
+        engine_status = "PYSCF_EXECUTION_FAILED"
+    else:
+        engine_status = "ENGINE_FOUND_UNVERIFIED" if any(engines.values()) else "BLOCKED_NO_VERIFIED_EXECUTION_ENGINE"
     write_json(RUN/"independent_reference_calculation_manifest.json",{
         "status":engine_status,
         "paths_detected":engines,"pilot_n":len(pd.read_csv(artifacts[0])),
         "frozen_artifacts_sha256":{file.as_posix():sha256(file) for file in artifacts},
-        "planned_first_pair":["ASIHOZ","QIHFAQ"],"geometry_inputs":(PHASE2/"quantum_inputs").as_posix(),
+        "planned_first_pair":first_pair,"geometry_inputs":(PHASE2/"quantum_inputs").as_posix(),
         "method_order":["licensed engine smoke test","same TD-DFT method on original and optimized geometry",
                         "method comparison at matched geometry and explicit state mapping"],
         "pyscf_smoke_status":smoke,"pyscf_completed_geometry_jobs":complete,
-        "pyscf_completed_pairs":[x["id"] for x in completed_pairs],
-        "pyscf_run_artifacts":{case:{"status":row["status"],"path":f"pyscf_pilot/{case}.json"}
-                              for case,row in pilots.items()},
+        "pyscf_scf_converged_geometry_jobs":completed_scf,
+        "pyscf_interrupted_geometry_jobs":[case for case,row in pilots.items() if row["status"].startswith("INTERRUPTED")],
+        "pyscf_unstarted_geometry_jobs":[case for case in expected if case not in pilots],
+        "pyscf_completed_pairs":sorted({x["id"] for x in completed_pairs}),
+        "pyscf_full_singlet_triplet_pairs":sorted({x["id"] for x in completed_pairs if x["triplets_converged"]}),
+        "pyscf_run_artifacts":{key:{"status":row["status"],"protocol":row.get("protocol","m062x"),
+                                   "path":f"pyscf_pilot/{key}.json" if row["status"]!="RUNNING" else None,
+                                   "elapsed_seconds":row.get("wall_seconds",row.get("observed_wall_seconds"))}
+                              for key,row in pilots.items()},
         "pyscf_scope":"same-functional and basis geometry pilot; distinct from archived Gaussian and higher-fidelity references",
+        "reference_level":"new independent high-fidelity candidate labels",
         "new_reference_calculations_executed":0,
     })
 

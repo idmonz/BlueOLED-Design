@@ -20,6 +20,8 @@ def main():
     archives = load("quantum_log_acquisition_manifest")
     available = [r for r in archives if r["status"]=="ACQUIRED"]
     completeness = sum(r.get("parser_status")=="PASS" for r in available)
+    confidence = pd.read_csv(RUN/"reference_label_confidence.csv")
+    crossed = int(((confidence.property=="f(S1)")&(confidence.v2_status=="VERIFIED_CORRECTED")).sum())
     prior_size = sum(r["origin"]=="prior_verified_archive" for r in available)
     raw_table = pd.read_csv(RUN/"candidate_verification_status.csv")
     status = versions["p0_states"]
@@ -29,13 +31,21 @@ def main():
     remaining = versions["V4"]["remaining"]
     bounds = "–".join(map(str,versions["strict_candidate_range_given_published_energy_gate"]))
     permutation = "–".join(map(str,versions["permutation_only_candidate_range_given_published_energy_gate"]))
+    gains = int((~raw_table.v0_candidate & raw_table.v3_candidate.eq(True)).sum())
+    losses = int((raw_table.v0_candidate & raw_table.v3_candidate.eq(False)).sum())
+    candidate_scope = (f"공개 에너지 조건을 고정한 보수적 후보 수 범위는 {bounds}개다. "
+                       f"미검증 행에서 공개 $f_1,f_2$의 대응만 바뀐다고 가정하면 {permutation}개다."
+                       if remaining else
+                       f"고정한 공개 에너지 조건에서 후보 **{positives}개**를 V4에 확정했다. "
+                       f"V0에서 V4로 갱신하면서 {gains}개가 추가됐고 {losses}개가 제외됐다.")
+    v4_link = " · [V4 후보](candidate_verified_v4.csv)" if remaining == 0 else ""
     v2 = versions["V2"]["candidates"]
     complete_p0 = versions["V3"]["direct_p0"]
     references = raw_table[raw_table.status.eq("VERIFIED_CANDIDATE")].id.tolist()
-    catalogue = pd.read_csv(RUN/"candidate_energy_eligible_ids.csv")
-    in_p0 = set(catalogue.id)
-    planned_random = set(pd.read_csv(RUN/"stratified_random_registration.csv").id)
-    acquired_random = len({r["id"] for r in available}&planned_random)
+    control = pd.read_csv(RUN/"stratified_random_validation.csv")
+    acquired_random = int(control.acquisition_status.eq("ACQUIRED").sum())
+    verified_random = int(control.f1_confidence.str.startswith("VERIFIED").sum())
+    corrected_random = int(control.f1_confidence.eq("VERIFIED_CORRECTED").sum())
     f_gate = load("oscillator_model_gate")
     engine = load("independent_reference_calculation_manifest")
     energy = pd.read_csv(RUN/"energy_model_metrics.csv")
@@ -46,15 +56,16 @@ def main():
                              for label in energy_models)
     uncertainty = pd.read_csv(RUN/"energy_model_paired_uncertainty.csv")
     gap_ols = uncertainty[(uncertainty.property=="gap")&(uncertainty.baseline=="ols_joint_cg")].iloc[0]
+    scoring_ref = "V2" if remaining else "V4"
     budget = pd.read_csv(RUN/"budgeted_candidate_recovery.csv")
     budget = budget[(budget.cohort=="development")&(budget.fold=="pooled")&(budget.requested_budget==50)]
     budget_table = "\n".join(f"| {name} | {group.set_index('reference_version').at['V0','tp']:.2f} | "
-        f"{group.set_index('reference_version').at['V2','tp']:.2f} | {group.set_index('reference_version').at['V2','fp']:.2f} |"
+        f"{group.set_index('reference_version').at[scoring_ref,'tp']:.2f} | {group.set_index('reference_version').at[scoring_ref,'fp']:.2f} |"
         for name,group in budget.groupby("strategy",sort=False))
     counts = budget.groupby("reference_version").reference_positives.first()
     v0_model = int(counts["V0"])
-    v2_model = int(counts["V2"])
-    old_vs_new = {row.strategy:row.tp for row in budget[budget.reference_version.eq("V2")].itertuples()}
+    current_positives = int(counts[scoring_ref])
+    old_vs_new = {row.strategy:row.tp for row in budget[budget.reference_version.eq(scoring_ref)].itertuples()}
     raw_hits = int(old_vs_new["raw_tddft_distance"])
     hybrid_hits = int(old_vs_new["new_energy_with_fixed_ols_f_distance"])
     probability_hits = int(old_vs_new["new_energy_frequency_conditioned_on_fixed_f"])
@@ -66,26 +77,35 @@ def main():
     if completed_q:
         pilot = pd.read_csv(RUN/"pyscf_geometry_comparison.csv")
         observations = ". ".join(
-            f"{row.id} ΔS₁={row.optimized_minus_xrd_s1_ev:+.4f} eV, ΔT₁={row.optimized_minus_xrd_t1_ev:+.4f} eV, Δf₁={row.optimized_minus_xrd_f1:+.4f}"
+            (f"{row.id} ({row.method.split()[-1]}) ΔS₁={row.optimized_minus_xrd_s1_ev:+.4f} eV, Δf₁={row.optimized_minus_xrd_f1:+.4f}"
+             + (f", ΔT₁={row.optimized_minus_xrd_t1_ev:+.4f} eV, 간격 변화={row.optimized_minus_xrd_gap_ev:+.4f} eV"
+                if row.triplets_converged else ", 삼중항 비교 대기"))
             for row in pilot.itertuples())
-        quantum = ("PySCF 2.15.1의 동일 M06-2X/def2-SVP 조건에서 결정 좌표와 최적화 좌표로 TD-DFT를 실행했다. "
+        quantum = ("PySCF 2.15.1로 분자마다 결정 좌표와 최적화 좌표에 동일한 TD-DFT 설정을 적용했다. "
                    f"최적화–결정 차이는 다음과 같다. {observations}. "
                    "두 기하의 최저 에너지 순위를 비교했으며 파동함수나 NTO의 겹침은 미검증이다. "
-                   "수치 적분과 보조기저를 사용한 PySCF 파일럿은 별도 구현이다. [기하별 차이](pyscf_geometry_comparison.csv)")
+                   "PBE 파일럿은 원래 Gaussian M06-2X 및 ORCA SC-NEVPT2와 별도 프로토콜이다. "
+                   "[기하별 차이](pyscf_geometry_comparison.csv) · [PBE 원저](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.77.3865)")
     elif engine.get("pyscf_smoke_status")=="PASS":
+        scf_count = len(engine["pyscf_scf_converged_geometry_jobs"])
         quantum = ("PySCF 2.15.1로 물의 M06-2X/def2-SVP SCF와 단일항·삼중항 TD-DFT 시험을 완료했다. "
-                   "ASIHOZ·QIHFAQ의 두 기하 비교 결과는 아직 확보 중이다. [시험 결과](pyscf_pilot/water.json)")
+                   f"분자 기하 {scf_count}개에서 바닥상태 SCF 수렴을 확인했다. "
+                   "두 기하를 모두 완료한 분자의 들뜬상태 비교는 아직 없다. [시험 결과](pyscf_pilot/water.json)")
     else:
         quantum = "로컬에서 검증된 양자화학 실행 환경은 확인 대기다."
+    if engine.get("pyscf_interrupted_geometry_jobs"):
+        quantum += (" ASIHOZ의 M06-2X 계산은 두 기하에서 SCF 수렴을 확인했으며, 약 6시간 후 TD-DFT 결과 없이 중단했다. "
+                    "SCF 체크포인트는 로컬에 보관했다. "
+                    "[계산 상태](independent_reference_calculation_manifest.json)")
     quantum_gate = "PARTIAL" if engine.get("pyscf_smoke_status")=="PASS" else "BLOCKED"
     root_method = "[저자 코드](https://github.com/OrganicAI-Lab/PSDI_Benchmark_Set_1500/blob/fb0ece43a3420306250f60330b0accab21cecc84/4_cclib.py)"
     paper = "[Zollner·Nematiaram 2026](https://strathprints.strath.ac.uk/97072/)"
 
     write("state_alignment_audit_report_v2.md", fr"""# BlueOLED-Design 상태 대응 감사와 에너지 모델
 
-2026년 11월 27일 · 실행 `{RUN.name}` · 제출 기한 2026년 12월 10일
+2026년 11월 27–28일 · 실행 `{RUN.name}` · 제출 기한 2026년 12월 10일
 
-**공개 에너지 조건 123개 중 {complete_p0}개를 직접 판정했다.** 이 중 {positives}개는 후보, {negatives}개는 부적합이다. 전체에서 직접 검증한 변경을 공개 라벨 위에 반영한 V2 후보 수는 {v2}개다. V2에는 미검증 공개값이 남아 있다. 개발 1,223개의 중첩 골격 평가에서 에너지 모델의 간격 MAE는 원본 0.405 eV에서 0.277 eV로 낮아졌다. V2 상위 50개에서 원본 거리 순위는 {raw_hits}개, 새 에너지와 고정 $f_1$ 거리 순위는 {hybrid_hits}개를 회수했다. [후보 상태](candidate_verification_status.csv) · [모델 지표](energy_model_metrics.csv)
+**공개 에너지 조건 123개 중 {complete_p0}개를 직접 판정했다.** 이 중 {positives}개는 후보, {negatives}개는 부적합이다. 직접 검증한 변경을 공개 라벨 위에 반영한 V2 후보 수는 {v2}개다. 개발 1,223개의 중첩 골격 평가에서 에너지 모델의 간격 MAE는 원본 0.405 eV에서 0.277 eV로 낮아졌다. {scoring_ref} 상위 50개에서 원본 거리 순위는 {raw_hits}개, 새 에너지와 고정 $f_1$ 거리 순위는 {hybrid_hits}개를 회수했다. [후보 상태](candidate_verification_status.csv) · [모델 지표](energy_model_metrics.csv)
 
 ## 1. 파서와 독립 재현
 
@@ -95,7 +115,7 @@ def main():
 
 ## 2. 직접 검증 범위와 참조판
 
-공개 Zenodo와 PSDI의 동일한 계산 에너지를 대조했고, 3자리 에너지 수치에서 $0\le S_1-T_1\le0.20$ eV와 $2.7\le S_1\le3.2$ eV를 유리수로 평가했다. 공개 에너지 조건을 충족한 123개와 과거 후보가 P0에 포함된다. 어느 전이 세기가 대응하는지에 따라 $f_1\ge0.05$ 판정이 달라지는 사례를 먼저 확보했다. 원본 {len(available)}개 중 이전 증거 {prior_size}개를 재사용했고, 새 원본 {len(available)-prior_size}개를 공식 MD5와 크기로 확인했다. {completeness}개는 두 단일항과 두 삼중항의 공개 에너지 및 두 단일항 전이 라벨을 모두 검증했다. 선정된 자료는 모집단 불일치율 추정을 위한 확률표본이 아니다. [P0 목록](candidate_energy_eligible_ids.csv) · [로그 매니페스트](quantum_log_acquisition_manifest.json)
+공개 Zenodo와 PSDI의 동일한 계산 에너지를 대조했고, 3자리 에너지 수치에서 $0\le S_1-T_1\le0.20$ eV와 $2.7\le S_1\le3.2$ eV를 유리수로 평가했다. 공개 에너지 조건을 충족한 123개와 과거 후보가 P0에 포함된다. 어느 전이 세기가 대응하는지에 따라 $f_1\ge0.05$ 판정이 달라지는 사례를 먼저 확보했다. 원본 {len(available)}개 중 이전 증거 {prior_size}개를 재사용했고, 새 원본 {len(available)-prior_size}개를 공식 MD5와 크기로 확인했다. {completeness}개는 모든 대상 에너지와 전이 라벨을 직접 검증했다. 최저 단일항 전이를 상태 순위에 맞게 수정한 분자는 {crossed}개다. 이 건수는 표적 감사 범위에 한정된다. [P0 목록](candidate_energy_eligible_ids.csv) · [로그 매니페스트](quantum_log_acquisition_manifest.json)
 
 | 판정 | 수 |
 |---|---:|
@@ -105,9 +125,9 @@ def main():
 | 미검증이고 공개 $f_2$로 추가 가능 | {possible_gain} |
 | 미검증이고 공개 $f_1,f_2$ 모두 0.05 미만 | {status.get('UNRESOLVED_BOTH_PUBLISHED_F_BELOW',0)} |
 
-**공개 에너지 조건을 고정한 보수적 후보 수 범위는 {bounds}개**다. 미검증 행에서 공개 $f_1,f_2$를 서로 연결하는 문제만 남았다고 가정하면 범위는 {permutation}개다. 확인한 후보는 {", ".join(references)}다. 에너지와 $f$의 검증 상태를 별도로 기록했다. V0는 공개 23개, V1은 가상 교환 24개, Phase 2.5 V2는 25개로 보존했다. 이 실행 V2는 {v2}개이고, V3는 로그로 검증한 물성만 포함한다. V4 상태는 `{versions['V4']['status']}`이며 V5는 전수 감사 대기다. [참조판 매니페스트](reference_version_manifest.json) · [물성별 신뢰도](reference_label_confidence.csv) · [후보 변동](candidate_membership_changes.csv)
+{candidate_scope} 확인한 후보는 {", ".join(references)}다. 에너지와 $f$의 검증 상태를 별도로 기록했다. V0는 공개 23개, V1은 가상 교환 24개, Phase 2.5 V2는 25개로 보존했다. 이 실행 V2는 {v2}개이고, V3는 로그로 검증한 물성만 포함한다. V4 상태는 `{versions['V4']['status']}`이며 V5는 전수 감사 대기다. [참조판 매니페스트](reference_version_manifest.json) · [물성별 신뢰도](reference_label_confidence.csv) · [후보 변동](candidate_membership_changes.csv){v4_link}
 
-P1의 간접 정상군 표본 10개를 f 하한 기준 두 층에서 추출했다. 추출 시드와 층별 모집단·선정확률을 다운로드 전에 기록했으며 현재 {acquired_random}개 로그를 확보했다. P0 다운로드는 원본 크기와 결과를 남기며 완료된 로그를 다시 받지 않는다. P1과 P2 분류는 별도 모집단 표에 보존했다. [층화 사전 추출](stratified_random_registration.csv) · [우선순위 모집단](audit_population.csv)
+P1의 간접 정상군 10개를 $f_1$ 하한 기준 두 층에서 무작위 추출했다. 시드와 층별 모집단·선정확률을 다운로드 전에 기록했다. 표본에서 로그 {acquired_random}개를 확보해 $f_1$ {verified_random}개를 직접 확인했고 그중 {corrected_random}개는 상태 순위에 맞게 값을 변경했다. P1과 P2의 우선순위는 모집단 표에 보존했다. [층화 사전 추출](stratified_random_registration.csv) · [층화 검증](stratified_random_validation.csv) · [우선순위 모집단](audit_population.csv)
 
 ## 3. 에너지 모델과 후보 예산
 
@@ -119,9 +139,9 @@ P1의 간접 정상군 표본 10개를 f 하한 기준 두 층에서 추출했�
 
 공동 중첩 모형과 공동 OLS의 간격 MAE 차이는 {gap_ols.delta_mae:+.4f} eV다. 고정 개발 OOF 오차를 골격 그룹으로 함께 재표집한 기술적 95% 구간은 [{gap_ols.lo_95:+.4f}, {gap_ols.hi_95:+.4f}] eV였다. [짝지은 오차 차이](energy_model_paired_uncertainty.csv)
 
-동일한 개발 예측을 V0 양성 {v0_model}개와 V2 양성 {v2_model}개에 다시 채점했다. 거리, 임계값, 골격 다양성, 무작위, 내부 홀드 예측의 잔차 쌍을 사용한 에너지 통과 빈도를 비교했다. 통과 빈도는 기존 $f$ 예측을 고정한 조건에서 사용했다. 검증된 결합 $f$ 확률은 후속 단계다. 다음은 전체 개발 풀 $K=50$의 회수 수이며, $K=10,25,50,100$, 폴드별 예산 및 검증 공통 표본도 파일에 있다. [예산별 회수](budgeted_candidate_recovery.csv) · [임계값 비교](hard_threshold_candidate_recovery.csv) · [폴드별 척도](energy_rank_score_scale.csv)
+동일한 개발 예측을 V0 양성 {v0_model}개와 {scoring_ref} 양성 {current_positives}개에 다시 채점했다. 거리, 임계값, 골격 다양성, 무작위, 내부 홀드 예측의 잔차 쌍을 사용한 에너지 통과 빈도를 비교했다. 통과 빈도는 기존 $f$ 예측을 고정한 조건에서 사용했다. 검증된 결합 $f$ 확률은 후속 단계다. 다음은 전체 개발 풀 $K=50$의 회수 수이며, $K=10,25,50,100$, 폴드별 예산 및 검증 공통 표본도 파일에 있다. [예산별 회수](budgeted_candidate_recovery.csv) · [임계값 비교](hard_threshold_candidate_recovery.csv) · [폴드별 척도](energy_rank_score_scale.csv)
 
-| 선택 규칙 | V0 회수 | V2 회수 | V2 거짓 양성 |
+| 선택 규칙 | V0 회수 | {scoring_ref} 회수 | {scoring_ref} 거짓 양성 |
 |---|---:|---:|---:|
 {budget_table}
 
@@ -157,11 +177,11 @@ ORCA·Gaussian 설치와 두 방법의 일치 검증은 미완료다. 사전 등
 """)
     write("term_paper_draft_v4.md", fr"""# 청색 TADF 계산 선별의 전자 상태 대응과 물리 일관 에너지 예측
 
-BlueOLED-Design Term Paper 초고 v4 · 2026년 11월 27일 · 12월 10일 제출
+BlueOLED-Design Term Paper 초고 v4 · 2026년 11월 28일 갱신 · 12월 10일 제출
 
 ## 초록
 
-계산 기반 TADF 후보 판정에서 에너지와 진동자 세기의 원래 전자 상태를 연결하는 절차를 검증했다. 공식 ORCA 원본 19개와 고정 root 추출을 재현한 뒤 후보 관련 아카이브를 추가 감사했다. 공개 에너지 조건 123개 가운데 {complete_p0}개를 직접 판정해 후보 {positives}개와 부적합 {negatives}개를 확인했다. 확인한 라벨 변경만 반영한 V2의 후보는 {v2}개이며 미검증 공개값을 포함한다. 개발 1,223개에서 에너지 중심과 부호 있는 간격을 공동으로 예측한 중첩 모형은 간격 MAE를 0.405 eV에서 0.277 eV로 낮췄다. 원본 TD-DFT 거리 순위는 보정 참조판의 상위 50개에서 {raw_hits}개를 회수했고 새 에너지와 고정 진동자 세기를 결합한 거리 순위는 {hybrid_hits}개를 회수했다.
+계산 기반 TADF 후보 판정에서 에너지와 진동자 세기의 원래 전자 상태를 연결하는 절차를 검증했다. 공식 ORCA 원본 19개와 고정 root 추출을 재현한 뒤 후보 관련 아카이브를 추가 감사했다. 공개 에너지 조건 123개 가운데 {complete_p0}개를 직접 판정해 후보 {positives}개와 부적합 {negatives}개를 확인했다. 개발 1,223개에서 에너지 중심과 부호 있는 간격을 공동으로 예측한 중첩 모형은 간격 MAE를 0.405 eV에서 0.277 eV로 낮췄다. 원본 TD-DFT 거리 순위는 {scoring_ref} 상위 50개에서 {raw_hits}개를 회수했고 새 에너지와 고정 진동자 세기를 결합한 거리 순위는 {hybrid_hits}개를 회수했다.
 
 ## 1. 문제와 배경
 
@@ -179,13 +199,13 @@ Zenodo v1 및 PSDI v3에서 동일 CSD refcode와 영구 출처를 기록하고,
 
 기존 공식 ORCA 19개에서 13개 교차와 QIBKER 판정이 재현됐다. QIBKER에서 공개 $f_1=0.012313863$은 root 1에 대응했고 기하가 고정된 같은 대각 출력의 최저 단일항은 root 2이며 $f=0.073378726$이다. 대각 QIBKER $S_1$은 2.716 eV인 데 비해 별도 QD-NEVPT2 스펙트럼에서는 2.678 eV로 색 지표 아래였다. 같은 상태 정렬과 계산 프로토콜 선택 모두 선별 결과에 영향을 준다. [QIBKER 원본](https://data-collections.psdi.ac.uk/records/t9g3q-awv64) · [19개 재현](phase25_independent_reproduction.csv)
 
-공개 에너지 조건 표본 {complete_p0}/123개에서 후보 {positives}개와 부적합 {negatives}개를 직접 확인했다. {remaining}개는 미해결이다. 공개 23개, 가상 교환 24개, 이전 보정판 25개, 이 실행에서 확인한 변경 반영판 {v2}개를 구분한다. 공개 에너지 정의를 고정하면 직접 확인 수와 미확인 수에 따른 범위는 {bounds}개다. 공개 전이 세기 두 값의 순열만 허용하면 {permutation}개다. [후보 변화](candidate_membership_changes.csv) · [참조판](reference_version_manifest.json)
+공개 에너지 조건 표본 {complete_p0}/123개에서 후보 {positives}개와 부적합 {negatives}개를 직접 확인했다. {candidate_scope} 공개 23개, 가상 교환 24개, 이전 보정판 25개, 이 실행에서 확인한 변경 반영판 {v2}개를 구분한다. [후보 변화](candidate_membership_changes.csv) · [참조판](reference_version_manifest.json){v4_link}
 
 | 모형 | $S_1$ MAE (eV) | $T_1$ MAE (eV) | $G$ MAE (eV) |
 |---|---:|---:|---:|
 {energy_table}
 
-중첩 선택은 전체 외부 폴드에서 공동 $C,G$를 선택했다. 개발 풀에서 $K=50$을 적용하면 V2의 참조 양성은 {v2_model}개다. 원본 거리 순위는 {raw_hits}개, 공동 에너지와 고정 $f$ 거리 순위는 {hybrid_hits}개, 기존 $f$에 조건부 에너지 통과 빈도를 적용한 순위는 {probability_hits}개를 회수했다. 이 비교는 새 에너지 모형과 라벨 버전에 대한 민감도이며, 발표 시 최초 358개 평가와 구분한다. [예산 평가](budgeted_candidate_recovery.csv) · [전체 지표](energy_model_metrics.csv)
+중첩 선택은 전체 외부 폴드에서 공동 $C,G$를 선택했다. 개발 풀에서 $K=50$을 적용하면 {scoring_ref}의 참조 양성은 {current_positives}개다. 원본 거리 순위는 {raw_hits}개, 공동 에너지와 고정 $f$ 거리 순위는 {hybrid_hits}개, 기존 $f$에 조건부 에너지 통과 빈도를 적용한 순위는 {probability_hits}개를 회수했다. 이 비교의 평가 범위는 개발 표본이다. [예산 평가](budgeted_candidate_recovery.csv) · [전체 지표](energy_model_metrics.csv)
 
 ## 4. 한계와 결론
 
@@ -203,11 +223,13 @@ Zenodo v1 및 PSDI v3에서 동일 CSD refcode와 영구 출처를 기록하고,
         9: f"직접 후보 판정 {complete_p0}/123개와 공개·가상·검증 반영·직접 검증 참조판을 구분한다.",
         10: "개발 1,223개의 공동 C,G 중첩 모형이 간격 MAE를 0.405에서 0.277 eV로 낮췄다.",
         11: "간격 오차와 후보 회수를 분리하고 기존 f₁ 병목과 이어서 설명한다.",
-        12: f"상위 50개에서 V2 원본 TD-DFT 거리 순위 {raw_hits}개와 새 에너지·고정 f₁ 거리 순위 {hybrid_hits}개를 비교한다.",
+        12: f"{scoring_ref} 상위 50개에서 원본 TD-DFT 거리 순위 {raw_hits}개와 새 에너지·고정 f₁ 거리 순위 {hybrid_hits}개를 비교한다.",
         13: "STATE, ROOT, 전이 ID를 먼저 대응시킨 뒤 에너지 순위와 길이 게이지 관계를 확인한다.",
         14: "기존 19개 로그에서 13개 교차를 재현하고, 가상 교환에서 빠진 QIBKER를 직접 확인했다.",
-        15: f"진동자 모델은 대표성 검증 대기이며 신규 {engine['pilot_n']}개는 독립 계산 파일럿으로 보존한다.",
-        16: f"확인된 후보 {positives}개와 미해결 {remaining}개를 제시하고, 현재 반영판 {v2}개의 범위를 설명한다.",
+        15: (f"{', '.join(completed_q)}의 두 기하에서 같은 TD-DFT 설정을 사용한 파일럿의 한계를 제시한다."
+             if completed_q else f"진동자 모델은 대표성 검증 대기이며 신규 {engine['pilot_n']}개는 독립 계산 파일럿으로 보존한다."),
+        16: (f"확인된 후보 {positives}개와 미해결 {remaining}개를 제시하고, 현재 반영판 {v2}개의 범위를 설명한다."
+             if remaining else f"공개 에너지 조건 123개를 전수 감사해 V4에 확정한 계산 후보 {positives}개를 제시한다."),
     }
     output = []
     for line in table_lines:
@@ -220,7 +242,7 @@ Zenodo v1 및 PSDI v3에서 동일 CSD refcode와 영구 출처를 기록하고,
         raise ValueError("Presentation lost a slide")
     write("OLED_PPT_design_v1.5.md",fr"""# BlueOLED-Design 발표 설계 v1.5
 
-2026년 11월 27일 · 실행 `{RUN.name}` · 실제 슬라이드 제작 전
+2026년 11월 28일 갱신 · 실행 `{RUN.name}` · 실제 슬라이드 제작 전
 
 청색 TADF 선별의 물리적 기준을 도입하고, 간격 오차 감소와 후보 회수의 차이를 보여 준다. 에너지 순위와 전이 상태의 대응을 로그로 확인한 뒤, 후보 코호트의 검증 범위와 에너지 모델의 평가를 구분한다. Term Paper 제출과 추가 양자화학 및 소재 탐색은 별도로 관리한다. [v1.4](../../phase2_5/20261127-p25-01/OLED_PPT_design_v1.4.md)
 
@@ -234,7 +256,7 @@ Zenodo v1 및 PSDI v3에서 동일 CSD refcode와 영구 출처를 기록하고,
 
 | 날짜 | 버전 | 변경 | 주체 |
 |---|---|---|---|
-| 2026-11-27 | v1.5 | 스토리라인 및 7–16장 증거 갱신, 전체 16장 확인 | 연구 범위 사용자, 증거 정리 AI |
+| 2026-11-27–28 | v1.5 | 스토리라인 및 7–16장 증거 갱신, 전체 16장 확인 | 연구 범위 사용자, 증거 정리 AI |
 
 ## 근거
 
