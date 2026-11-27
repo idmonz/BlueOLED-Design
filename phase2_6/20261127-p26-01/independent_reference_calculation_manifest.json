@@ -32,7 +32,9 @@
     "ASIHOZ_b3lyp_archive",
     "ASIHOZ_b3lyp_archive.pbe-pilot",
     "ASIHOZ_xrd_archive",
-    "ASIHOZ_xrd_archive.pbe-pilot"
+    "ASIHOZ_xrd_archive.pbe-pilot",
+    "QIHFAQ_b3lyp_archive.pbe-pilot",
+    "QIHFAQ_xrd_archive.pbe-pilot"
   ],
   "pyscf_interrupted_geometry_jobs": [
     "ASIHOZ_b3lyp_archive",

@@ -93,8 +93,21 @@ def main():
                    "두 기하를 모두 완료한 분자의 들뜬상태 비교는 아직 없다. [시험 결과](pyscf_pilot/water.json)")
     else:
         quantum = "로컬에서 검증된 양자화학 실행 환경은 확인 대기다."
+    cross_file = RUN/"pyscf_cross_protocol_comparison.csv"
+    if cross_file.is_file():
+        cross = pd.read_csv(cross_file)
+        differences = ", ".join(f"{row.id} {'결정' if row.geometry=='xrd' else '최적화'} 좌표 {row.pyscf_minus_archive_s1_ev:+.3f} eV"
+                                for row in cross.itertuples())
+        quantum += (f"\n\n원본 로그와 원자 순서 및 좌표가 인쇄 정밀도에서 일치한 {len(cross)}개 기하에서 "
+                    f"$S_1$의 PySCF–아카이브 차이를 계산했다. {differences}. 엔진과 계산 프로토콜이 함께 달라졌다. "
+                    "[동일 좌표의 프로토콜 비교](pyscf_cross_protocol_comparison.csv)")
+    qih_scf = sum(key.startswith("QIHFAQ") and key.endswith(".pbe-pilot")
+                  for key in engine["pyscf_scf_converged_geometry_jobs"])
+    if qih_scf and "QIHFAQ" not in engine["pyscf_full_singlet_triplet_pairs"]:
+        quantum += (f"\n\nQIHFAQ의 기하 {qih_scf}개에서 PBE 바닥상태 SCF가 수렴했다. 단일항·삼중항을 모두 포함한 "
+                    "기하 비교는 미완료다. [계산 상태](independent_reference_calculation_manifest.json)")
     if engine.get("pyscf_interrupted_geometry_jobs"):
-        quantum += (" ASIHOZ의 M06-2X 계산은 두 기하에서 SCF 수렴을 확인했으며, 약 6시간 후 TD-DFT 결과 없이 중단했다. "
+        quantum += ("\n\nASIHOZ의 M06-2X 계산은 두 기하에서 SCF 수렴을 확인했으며, 약 6시간 후 TD-DFT 결과 없이 중단했다. "
                     "SCF 체크포인트는 로컬에 보관했다. "
                     "[계산 상태](independent_reference_calculation_manifest.json)")
     quantum_gate = "PARTIAL" if engine.get("pyscf_smoke_status")=="PASS" else "BLOCKED"

@@ -39,4 +39,10 @@ Zenodo v1 및 PSDI v3에서 동일 CSD refcode와 영구 출처를 기록하고,
 
 에너지를 보정하는 연구와 전이 상태를 검증하는 연구는 병행할 수 있다. 후보 회수에는 에너지와 전이 세기의 결합 오차가 함께 관여했다. 현재 자료는 후보 변화에 맞춰 원본을 우선 검증해 모집단 오류율 추정과 신규 $f$ 모델 평가에는 편향이 있다. 검증된 참조판을 확장하고 같은 기하의 전자 상태 대응을 확인한 뒤 $f$ 직접 회귀와 전이 쌍극자 기반 회귀를 비교한다. 기존 독립 15개는 계산 절차 파일럿이며, 강의 DB 인정 여부는 미확인이다. [연구보고서](state_alignment_audit_report_v2.md) · [독립 참조 등록](independent_reference_calculation_manifest.json) · [발표 설계 v1.5](OLED_PPT_design_v1.5.md)
 
-PySCF 2.15.1로 분자마다 결정 좌표와 최적화 좌표에 동일한 TD-DFT 설정을 적용했다. 최적화–결정 차이는 다음과 같다. ASIHOZ (PBE/def2-SVP) ΔS₁=-0.1483 eV, Δf₁=-0.0045, ΔT₁=-0.1146 eV, 간격 변화=-0.0338 eV. 두 기하의 최저 에너지 순위를 비교했으며 파동함수나 NTO의 겹침은 미검증이다. PBE 파일럿은 원래 Gaussian M06-2X 및 ORCA SC-NEVPT2와 별도 프로토콜이다. [기하별 차이](pyscf_geometry_comparison.csv) · [PBE 원저](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.77.3865) ASIHOZ의 M06-2X 계산은 두 기하에서 SCF 수렴을 확인했으며, 약 6시간 후 TD-DFT 결과 없이 중단했다. SCF 체크포인트는 로컬에 보관했다. [계산 상태](independent_reference_calculation_manifest.json)
+PySCF 2.15.1로 분자마다 결정 좌표와 최적화 좌표에 동일한 TD-DFT 설정을 적용했다. 최적화–결정 차이는 다음과 같다. ASIHOZ (PBE/def2-SVP) ΔS₁=-0.1483 eV, Δf₁=-0.0045, ΔT₁=-0.1146 eV, 간격 변화=-0.0338 eV. 두 기하의 최저 에너지 순위를 비교했으며 파동함수나 NTO의 겹침은 미검증이다. PBE 파일럿은 원래 Gaussian M06-2X 및 ORCA SC-NEVPT2와 별도 프로토콜이다. [기하별 차이](pyscf_geometry_comparison.csv) · [PBE 원저](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.77.3865)
+
+원본 로그와 원자 순서 및 좌표가 인쇄 정밀도에서 일치한 2개 기하에서 $S_1$의 PySCF–아카이브 차이를 계산했다. ASIHOZ 최적화 좌표 -0.873 eV, ASIHOZ 결정 좌표 -0.984 eV. 엔진과 계산 프로토콜이 함께 달라졌다. [동일 좌표의 프로토콜 비교](pyscf_cross_protocol_comparison.csv)
+
+QIHFAQ의 기하 2개에서 PBE 바닥상태 SCF가 수렴했다. 단일항·삼중항을 모두 포함한 기하 비교는 미완료다. [계산 상태](independent_reference_calculation_manifest.json)
+
+ASIHOZ의 M06-2X 계산은 두 기하에서 SCF 수렴을 확인했으며, 약 6시간 후 TD-DFT 결과 없이 중단했다. SCF 체크포인트는 로컬에 보관했다. [계산 상태](independent_reference_calculation_manifest.json)

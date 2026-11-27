@@ -35,6 +35,8 @@ python -m blueoled.state_resolved.state_resolved_parser downloaded_logs/SAJQUP.o
 
 PySCF 파일럿은 `python -m pip install -r requirements.txt -r phase2_6/requirements-quantum.txt`로 의존성을 설치한 뒤 `python -m blueoled.state_resolved.quantum_pilot water`로 확인한다. 기본 설정은 M06-2X/def2-SVP다. 간이 기하 비교에서 사용한 PBE/def2-SVP 설정은 `--protocol pbe-pilot`로 선택한다. 같은 입력·설정의 로컬 SCF 체크포인트가 있으면 `--resume`을 사용할 수 있다. [양자화학 입력](phase2/20261127-p2-01/quantum_inputs/README.md)
 
+동일 좌표의 원본–파일럿 비교는 로컬에 아카이브를 복원한 뒤 `python -m blueoled.state_resolved.cross_protocol`로 검산한다. [좌표 대조와 프로토콜별 에너지](phase2_6/20261127-p26-01/pyscf_cross_protocol_comparison.csv)
+
 ## 재현
 
 Python 3.12에서 실행했다. 아래 명령은 PowerShell을 사용한다.
