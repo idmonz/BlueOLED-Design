@@ -1,0 +1,12 @@
+{
+  "unchanged": true,
+  "counts": {
+    "phase1": 28,
+    "phase2_code": 13,
+    "phase2_evidence": 133
+  },
+  "phase2_manifest_sha256": "7760902f1e2cb7503963eabd4a682bb3f4285eaa653db02e84eed7b02c02ba72",
+  "phase25_code": 9,
+  "phase25_evidence": 103,
+  "phase25_manifest_sha256": "985186514674b78354a76f1a830d5defaaba933cc8e45213605c86c03aae4e15"
+}

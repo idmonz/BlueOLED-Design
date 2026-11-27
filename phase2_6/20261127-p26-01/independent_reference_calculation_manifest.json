@@ -1,0 +1,45 @@
+{
+  "status": "PYSCF_SMOKE_TEST_PASS_GEOMETRY_PENDING",
+  "paths_detected": {
+    "orca": null,
+    "g16": null,
+    "g09": null,
+    "gaussian": null,
+    "nwchem": null,
+    "psi4": null
+  },
+  "pilot_n": 15,
+  "frozen_artifacts_sha256": {
+    "phase2_5/20261127-p25-01/external_reference_queue.csv": "5e813ce16302591d0f8a89a93701868f456ebe01ff1d7c6d46bcb3f6da70f2bd",
+    "phase2_5/20261127-p25-01/external_reference_protocol.json": "4e09cac9ec74a0accf22ce5f1ac5cf3bb3c324e36d75c13c2ba483ed595f6425"
+  },
+  "planned_first_pair": [
+    "ASIHOZ",
+    "QIHFAQ"
+  ],
+  "geometry_inputs": "phase2/20261127-p2-01/quantum_inputs",
+  "method_order": [
+    "licensed engine smoke test",
+    "same TD-DFT method on original and optimized geometry",
+    "method comparison at matched geometry and explicit state mapping"
+  ],
+  "pyscf_smoke_status": "PASS",
+  "pyscf_completed_geometry_jobs": [],
+  "pyscf_completed_pairs": [],
+  "pyscf_run_artifacts": {
+    "ASIHOZ_b3lyp_archive": {
+      "status": "RUNNING",
+      "path": "pyscf_pilot/ASIHOZ_b3lyp_archive.json"
+    },
+    "ASIHOZ_xrd_archive": {
+      "status": "RUNNING",
+      "path": "pyscf_pilot/ASIHOZ_xrd_archive.json"
+    },
+    "water": {
+      "status": "PASS",
+      "path": "pyscf_pilot/water.json"
+    }
+  },
+  "pyscf_scope": "same-functional and basis geometry pilot; distinct from archived Gaussian and higher-fidelity references",
+  "new_reference_calculations_executed": 0
+}

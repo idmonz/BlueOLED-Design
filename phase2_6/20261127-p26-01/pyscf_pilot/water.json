@@ -1,0 +1,60 @@
+{
+  "case": "water",
+  "engine": "PySCF",
+  "pyscf_version": "2.15.1",
+  "threads": 4,
+  "method": "closed-shell RKS/linear-response TDDFT M06-2X/def2-SVP",
+  "aux_basis": "def2-universal-jkfit density fitting",
+  "grid_level": 3,
+  "charge": 0,
+  "spin_2S": 0,
+  "implementation_scope": "geometry sensitivity pilot; PySCF quadrature/density fitting differ from archived Gaussian",
+  "geometry": {
+    "geometry_water_angstrom": "O 0 0 0; H 0 .757 .586; H 0 -.757 .586"
+  },
+  "started": true,
+  "status": "PASS",
+  "scf_converged": true,
+  "scf_energy_hartree": -76.32312397758444,
+  "n_basis": 24,
+  "scf_wall_seconds": 0.655617100186646,
+  "excited_states": {
+    "singlet": {
+      "excitation_ev": [
+        7.956025989815058,
+        9.747615568433499
+      ],
+      "converged": [
+        true,
+        true
+      ],
+      "oscillator_strength": [
+        0.019153386738564662,
+        1.2368652721719399e-28
+      ],
+      "dipole_au": [
+        [
+          0.31346976283714134,
+          7.079164467762884e-15,
+          5.711280247036783e-14
+        ],
+        [
+          -1.0280638685954866e-14,
+          -1.3625168474638819e-14,
+          -1.5052811175330153e-14
+        ]
+      ]
+    },
+    "triplet": {
+      "excitation_ev": [
+        7.404055662930245,
+        9.382215386698972
+      ],
+      "converged": [
+        true,
+        true
+      ]
+    }
+  },
+  "wall_seconds": 8.489863200113177
+}

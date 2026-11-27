@@ -26,6 +26,12 @@ GROUND = re.compile(r"LOWEST ROOT \(ROOT\s*(\d+)\s*,\s*MULT\s*(\d+)\)")
 TRANSITION = re.compile(r"^(\d+)-(\d+)(\S+)\s*->\s*(\d+)-(\d+)(\S+)\s+(.+)$")
 GAUSSIAN_STATE = re.compile(rf"^Excited State\s+(\d+):\s+(Singlet|Triplet)-(\S+)\s+({NUMBER})\s+eV.*?\bf=\s*({NUMBER})")
 GAUSSIAN_ROW = re.compile(rf"^(\d+)\s+({NUMBER})\s+({NUMBER})\s+({NUMBER})\s+({NUMBER})\s+({NUMBER})$")
+SECTION_MARKERS = re.compile(
+    rb"TRANSITION ENERGIES|UV, CD spectra and dipole moments|ABSORPTION SPECTRUM VIA|"
+    rb"CD SPECTRUM|EMISSION SPECTRUM|Ground to excited state transition electric dipole moments|"
+    rb"Excited State|ORCA TERMINATED NORMALLY|THE CAS-SCF|Normal termination of Gaussian|"
+    rb"Error termination|ORCA finished by error termination"
+)
 
 
 def portable_path(path):
@@ -81,6 +87,8 @@ def _scan(path):
     with path.open("rb") as handle:
         for line, raw in enumerate(handle,1):
             digest.update(raw)
+            if not (energy_block or inside_electric or inside_gaussian) and not SECTION_MARKERS.search(raw):
+                continue
             word = raw.decode("utf-8", errors="replace").strip()
             if word in ENERGY:
                 energy_block = ENERGY[word]
@@ -118,8 +126,9 @@ def _scan(path):
                 inside_electric = True
                 occurrences[method_block,"optics"] += 1
                 continue
-            if inside_electric and TRANSITION.fullmatch(word):
-                identity, fields = _optical_row(TRANSITION.fullmatch(word),line)
+            transition = TRANSITION.fullmatch(word) if inside_electric else None
+            if transition:
+                identity, fields = _optical_row(transition,line)
                 if identity in spectra[method_block]:
                     occurrences[method_block,"duplicate_transition"] += 1
                 spectra[method_block][identity] = fields

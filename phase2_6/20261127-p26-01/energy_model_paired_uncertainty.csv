@@ -1,0 +1,7 @@
+property,baseline,n,groups,delta_mae,lo_95,hi_95,scope
+s1,raw_td_dft,1223,960,-0.09453781811126344,-0.1256585578529372,-0.06442747627782984,paired bootstrap of frozen development OOF predictions
+s1,ols_joint_cg,1223,960,-0.09540585006989209,-0.11527257217653773,-0.0745198700526233,paired bootstrap of frozen development OOF predictions
+t1,raw_td_dft,1223,960,-0.22641997462171984,-0.25236958285632416,-0.20048257486172685,paired bootstrap of frozen development OOF predictions
+t1,ols_joint_cg,1223,960,-0.06662385568521538,-0.08106320452487067,-0.05268743923785815,paired bootstrap of frozen development OOF predictions
+gap,raw_td_dft,1223,960,-0.1276170422249498,-0.14580774562888174,-0.11003888067592013,paired bootstrap of frozen development OOF predictions
+gap,ols_joint_cg,1223,960,-0.006073639887008221,-0.01825423384753666,0.004233797866941696,paired bootstrap of frozen development OOF predictions

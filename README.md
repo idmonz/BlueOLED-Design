@@ -6,12 +6,28 @@
 
 | 자료 | 내용 |
 |---|---|
+| [Phase 2.6 보고서](phase2_6/20261127-p26-01/state_alignment_audit_report_v2.md) | 상태 파서, 후보 검증 범위, 에너지 예측과 예산별 탐색 |
+| [직접 후보 판정표](phase2_6/20261127-p26-01/candidate_verification_status.csv) | P0 123개와 각 분자의 근거 수준 |
+| [상태별 Parquet](phase2_6/20261127-p26-01/state_resolved_transitions.parquet) | 방법, root, 전이, 에너지, 원본 SHA-256 및 로그 줄 |
 | [Phase 2 보고서](phase2/20261127-p2-01/phase2_research_report.md) | SC-NEVPT2 기준의 물성 보정 및 후보 회수 |
 | [Phase 2.5 보고서](phase2_5/20261127-p25-01/state_alignment_audit_report.md) | 공개 라벨, 가상 교환 및 로그 검증 참조판 |
 | [상태 레코드 파서](blueoled/state_resolved/state_resolved_parser.py) | 에너지와 전이를 root로 결합하고 에너지 순위를 부여 |
 | [공식 데이터와 체크섬](data/data_manifest.json) | Zenodo, Liverpool, PSDI 버전, 라이선스 및 다운로드 URL |
 
 상태 파서의 유닛 테스트는 외부 데이터 없이 `python -m unittest discover -s tests/state_parser_tests -v`로 실행할 수 있다.
+
+## Phase 2.6 결과의 검산
+
+```sh
+python -m pip install -r requirements.txt -r phase2_6/requirements-models.txt
+python -m unittest discover -s tests/state_parser_tests -v
+python -m blueoled.state_resolved.restore_log SAJQUP
+python -m blueoled.state_resolved.state_resolved_parser downloaded_logs/SAJQUP.out
+```
+
+[로그 매니페스트](phase2_6/20261127-p26-01/quantum_log_acquisition_manifest.json)는 공식 URL, 원본 체크섬, 검증 여부를 포함한다. [에너지 OOF 예측](phase2_6/20261127-p26-01/energy_model_oof.csv), [예산별 회수](phase2_6/20261127-p26-01/budgeted_candidate_recovery.csv), [참조판](phase2_6/20261127-p26-01/reference_version_manifest.json)은 GitHub에서 확인할 수 있다. 전체 재계산은 작업용 복제본에서 공식 원본을 복원한 뒤 `blueoled.state_resolved.acquisition`, `audit`, `energy_model`, `screening`, `report` 모듈 순서로 실행한다.
+
+[Term Paper v4](phase2_6/20261127-p26-01/term_paper_draft_v4.md) · [PPT 설계 v1.5](phase2_6/20261127-p26-01/OLED_PPT_design_v1.5.md)
 
 ## 재현
 

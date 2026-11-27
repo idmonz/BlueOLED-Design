@@ -1,0 +1,34 @@
+test_blocks_are_kept_separate (state_parser_tests.test_state_resolved_parser.StateParserTests.test_blocks_are_kept_separate) ... ok
+test_crossed_energy_rank_keeps_transition (state_parser_tests.test_state_resolved_parser.StateParserTests.test_crossed_energy_rank_keeps_transition) ... ok
+test_missing_identity_is_not_assigned_by_position (state_parser_tests.test_state_resolved_parser.StateParserTests.test_missing_identity_is_not_assigned_by_position) ... ok
+test_near_degenerate_uses_precise_transition (state_parser_tests.test_state_resolved_parser.StateParserTests.test_near_degenerate_uses_precise_transition) ... ok
+test_nonconverged_state (state_parser_tests.test_state_resolved_parser.StateParserTests.test_nonconverged_state) ... ok
+test_original_energy_rank (state_parser_tests.test_state_resolved_parser.StateParserTests.test_original_energy_rank) ... ok
+test_state_and_root_not_the_same_number (state_parser_tests.test_state_resolved_parser.StateParserTests.test_state_and_root_not_the_same_number) ... ok
+test_very_small_strength_and_rounding (state_parser_tests.test_state_resolved_parser.StateParserTests.test_very_small_strength_and_rounding) ... ok
+test_windows_and_linux_relative_path (state_parser_tests.test_state_resolved_parser.StateParserTests.test_windows_and_linux_relative_path) ... ok
+test_zero_strength_still_verified (state_parser_tests.test_state_resolved_parser.StateParserTests.test_zero_strength_still_verified) ... ok
+test_decimal_recount_and_switchers (test_phase2.Phase2Checks.test_decimal_recount_and_switchers) ... ok
+test_group_folds_and_candidate_metrics (test_phase2.Phase2Checks.test_group_folds_and_candidate_metrics) ... ok
+test_phase1_checksums_unchanged (test_phase2.Phase2Checks.test_phase1_checksums_unchanged) ... ok
+test_quantum_archive_and_dipole_relation (test_phase2.Phase2Checks.test_quantum_archive_and_dipole_relation) ... ok
+test_research_documents_and_slide_numbering (test_phase2.Phase2Checks.test_research_documents_and_slide_numbering) ... ok
+test_taxonomy_and_oracle (test_phase2.Phase2Checks.test_taxonomy_and_oracle) ... ok
+test_archived_reproduction_and_candidate_ranges (test_phase26.Phase26Checks.test_archived_reproduction_and_candidate_ranges) ... ok
+test_energy_forecasts_and_original_fold_assignments (test_phase26.Phase26Checks.test_energy_forecasts_and_original_fold_assignments) ... ok
+test_presentation_design_keeps_all_16_slides (test_phase26.Phase26Checks.test_presentation_design_keeps_all_16_slides) ... ok
+test_frozen_groups_and_reproduced_metrics (test_research.ResearchChecks.test_frozen_groups_and_reproduced_metrics) ... ok
+test_raw_snapshot_and_paired_reference (test_research.ResearchChecks.test_raw_snapshot_and_paired_reference) ... ok
+test_screen_reconciliation (test_research.ResearchChecks.test_screen_reconciliation) ... ok
+test_structure_exploration_excludes_holdout (test_research.ResearchChecks.test_structure_exploration_excludes_holdout) ... ok
+test_structure_grain (test_research.ResearchChecks.test_structure_grain) ... ok
+test_corrections_use_log_energy_rank_and_transition (test_state_alignment.StateAlignmentChecks.test_corrections_use_log_energy_rank_and_transition) ... ok
+test_document_links_and_ppt_16_rows (test_state_alignment.StateAlignmentChecks.test_document_links_and_ppt_16_rows) ... ok
+test_indirect_table_reconciliation_and_scope (test_state_alignment.StateAlignmentChecks.test_indirect_table_reconciliation_and_scope) ... ok
+test_metrics_and_prospective_selection (test_state_alignment.StateAlignmentChecks.test_metrics_and_prospective_selection) ... ok
+test_old_and_new_path_metadata (test_state_alignment.StateAlignmentChecks.test_old_and_new_path_metadata) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 7.651s
+
+OK

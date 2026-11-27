@@ -6,6 +6,7 @@ data/raw/
 data/processed/
 research/literature/full_text/
 *.out
+*.chk
 *.part
 *.zip
 *.pdf

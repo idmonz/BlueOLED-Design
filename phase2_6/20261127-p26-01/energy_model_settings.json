@@ -1,0 +1,18 @@
+{
+  "n": 1223,
+  "holdout_used": false,
+  "source": "published SC-NEVPT2 energy, archive extraction checked on acquired subset",
+  "outer_folds_sha256": "105c249f0ceaca991551ce1e8cbcb8e80c3dfab0bbf433d20dee4e6ca7a77aea",
+  "inner_group_folds": 3,
+  "seed": 42,
+  "features": "RDKit descriptors and two TD-DFT energies; no f features",
+  "objective": "average of S1, T1 and signed gap absolute errors on inner group predictions",
+  "versions": {
+    "catboost": "1.2.10",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "rdkit": "2026.9.2"
+  },
+  "energy_uncertainty": "empirical paired residual frequency; no external or joint-f calibration"
+}
