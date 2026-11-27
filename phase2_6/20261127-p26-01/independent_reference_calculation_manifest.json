@@ -26,7 +26,9 @@
   "pyscf_smoke_status": "PASS",
   "pyscf_completed_geometry_jobs": [
     "ASIHOZ_b3lyp_archive.pbe-pilot",
-    "ASIHOZ_xrd_archive.pbe-pilot"
+    "ASIHOZ_xrd_archive.pbe-pilot",
+    "QIHFAQ_b3lyp_archive.pbe-pilot",
+    "QIHFAQ_xrd_archive.pbe-pilot"
   ],
   "pyscf_scf_converged_geometry_jobs": [
     "ASIHOZ_b3lyp_archive",
@@ -45,10 +47,12 @@
     "QIHFAQ_b3lyp_archive"
   ],
   "pyscf_completed_pairs": [
-    "ASIHOZ"
+    "ASIHOZ",
+    "QIHFAQ"
   ],
   "pyscf_full_singlet_triplet_pairs": [
-    "ASIHOZ"
+    "ASIHOZ",
+    "QIHFAQ"
   ],
   "pyscf_run_artifacts": {
     "ASIHOZ_b3lyp_archive": {
@@ -76,16 +80,16 @@
       "elapsed_seconds": 741.3675216000993
     },
     "QIHFAQ_b3lyp_archive.pbe-pilot": {
-      "status": "RUNNING",
+      "status": "PASS",
       "protocol": "pbe-pilot",
-      "path": null,
-      "elapsed_seconds": null
+      "path": "pyscf_pilot/QIHFAQ_b3lyp_archive.pbe-pilot.json",
+      "elapsed_seconds": 3581.3552363000344
     },
     "QIHFAQ_xrd_archive.pbe-pilot": {
-      "status": "RUNNING",
+      "status": "PASS",
       "protocol": "pbe-pilot",
-      "path": null,
-      "elapsed_seconds": null
+      "path": "pyscf_pilot/QIHFAQ_xrd_archive.pbe-pilot.json",
+      "elapsed_seconds": 3310.6008768000174
     },
     "water": {
       "status": "PASS",

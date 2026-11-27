@@ -29,6 +29,6 @@ test_metrics_and_prospective_selection (test_state_alignment.StateAlignmentCheck
 test_old_and_new_path_metadata (test_state_alignment.StateAlignmentChecks.test_old_and_new_path_metadata) ... ok
 
 ----------------------------------------------------------------------
-Ran 29 tests in 5.649s
+Ran 29 tests in 2.316s
 
 OK

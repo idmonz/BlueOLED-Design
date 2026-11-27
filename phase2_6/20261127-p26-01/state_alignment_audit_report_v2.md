@@ -55,11 +55,9 @@ P1의 간접 정상군 10개를 $f_1$ 하한 기준 두 층에서 무작위 추�
 
 ## 4. 양자화학 실행 환경
 
-PySCF 2.15.1로 분자마다 결정 좌표와 최적화 좌표에 동일한 TD-DFT 설정을 적용했다. 최적화–결정 차이는 다음과 같다. ASIHOZ (PBE/def2-SVP) ΔS₁=-0.1483 eV, Δf₁=-0.0045, ΔT₁=-0.1146 eV, 간격 변화=-0.0338 eV. 두 기하의 최저 에너지 순위를 비교했으며 파동함수나 NTO의 겹침은 미검증이다. PBE 파일럿은 원래 Gaussian M06-2X 및 ORCA SC-NEVPT2와 별도 프로토콜이다. [기하별 차이](pyscf_geometry_comparison.csv) · [PBE 원저](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.77.3865)
+PySCF 2.15.1로 분자마다 결정 좌표와 최적화 좌표에 동일한 TD-DFT 설정을 적용했다. 최적화–결정 차이는 다음과 같다. ASIHOZ (PBE/def2-SVP) ΔS₁=-0.1483 eV, Δf₁=-0.0045, ΔT₁=-0.1146 eV, 간격 변화=-0.0338 eV. QIHFAQ (PBE/def2-SVP) ΔS₁=+0.1223 eV, Δf₁=+0.0107, ΔT₁=+0.0820 eV, 간격 변화=+0.0403 eV. 두 기하의 최저 에너지 순위를 비교했으며 파동함수나 NTO의 겹침은 미검증이다. PBE 파일럿은 원래 Gaussian M06-2X 및 ORCA SC-NEVPT2와 별도 프로토콜이다. [기하별 차이](pyscf_geometry_comparison.csv) · [PBE 원저](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.77.3865)
 
-원본 로그와 원자 순서 및 좌표가 인쇄 정밀도에서 일치한 2개 기하에서 $S_1$의 PySCF–아카이브 차이를 계산했다. ASIHOZ 최적화 좌표 -0.873 eV, ASIHOZ 결정 좌표 -0.984 eV. 엔진과 계산 프로토콜이 함께 달라졌다. [동일 좌표의 프로토콜 비교](pyscf_cross_protocol_comparison.csv)
-
-QIHFAQ의 기하 2개에서 PBE 바닥상태 SCF가 수렴했다. 단일항·삼중항을 모두 포함한 기하 비교는 미완료다. [계산 상태](independent_reference_calculation_manifest.json)
+원본 로그와 원자 순서 및 좌표가 인쇄 정밀도에서 일치한 4개 기하에서 $S_1$의 PySCF–아카이브 차이를 계산했다. ASIHOZ 최적화 좌표 -0.873 eV, ASIHOZ 결정 좌표 -0.984 eV, QIHFAQ 최적화 좌표 -1.249 eV, QIHFAQ 결정 좌표 -1.704 eV. 엔진과 계산 프로토콜이 함께 달라졌다. [동일 좌표의 프로토콜 비교](pyscf_cross_protocol_comparison.csv)
 
 ASIHOZ의 M06-2X 계산은 두 기하에서 SCF 수렴을 확인했으며, 약 6시간 후 TD-DFT 결과 없이 중단했다. SCF 체크포인트는 로컬에 보관했다. [계산 상태](independent_reference_calculation_manifest.json)
 

@@ -1,0 +1,52 @@
+{
+  "case": "QIHFAQ_b3lyp_archive",
+  "protocol": "pbe-pilot",
+  "engine": "PySCF",
+  "pyscf_version": "2.15.1",
+  "threads": 4,
+  "method": "closed-shell RKS/linear-response TDDFT PBE/def2-SVP",
+  "aux_basis": "def2-universal-jkfit density fitting",
+  "grid_level": 1,
+  "charge": 0,
+  "spin_2S": 0,
+  "implementation_scope": "geometry sensitivity pilot; PySCF quadrature/density fitting differ from archived Gaussian",
+  "geometry": {
+    "file": "phase2/20261127-p2-01/quantum_inputs/QIHFAQ_b3lyp_archive.xyz",
+    "sha256": "de5a3d48306fb424abca88262e0fcf53db709339cfd0a8112ed13a17b9288086"
+  },
+  "started": true,
+  "status": "PASS",
+  "scf_converged": true,
+  "scf_energy_hartree": -2526.6141869846642,
+  "n_basis": 832,
+  "scf_wall_seconds": 850.6656093001366,
+  "excited_states": {
+    "singlet": {
+      "excitation_ev": [
+        1.9360401417737738
+      ],
+      "converged": [
+        true
+      ],
+      "oscillator_strength": [
+        0.013299402612067858
+      ],
+      "dipole_au": [
+        [
+          -0.3899333701297404,
+          -0.35772594410258646,
+          0.019294970529670302
+        ]
+      ]
+    },
+    "triplet": {
+      "excitation_ev": [
+        1.8615034016529306
+      ],
+      "converged": [
+        true
+      ]
+    }
+  },
+  "wall_seconds": 3581.3552363000344
+}
