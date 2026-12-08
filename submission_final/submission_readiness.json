@@ -1,0 +1,118 @@
+{
+  "state": "PACKAGE_COMPLETE_USER_SUBMISSION_PENDING",
+  "internal_target": "2026-12-10",
+  "official_deadline": "2026-12-13T23:59:00+09:00",
+  "deadline_source": "최종 강의 공지의 사용자 제공 문구",
+  "registered_study_refs": 45,
+  "references_cited_in_paper": 12,
+  "candidate_cards": 25,
+  "exam_questions": 54,
+  "word_pdf_pages": 11,
+  "slides": 16,
+  "planned_narration_seconds": 600,
+  "spoken_hangul_syllables_in_draft": 2314,
+  "timed_by_researcher": false,
+  "local_regression_tests_passed": 29,
+  "deck_native_tables": 6,
+  "deck_native_charts": 3,
+  "deck_notes_verified": 16,
+  "academic_checks": "V4/OOF 분모, 통제 16행, 후보 구조와 원천 DOI, ACS 인용, D01–D11 역할 분리",
+  "render_checks": "Microsoft Word 및 PowerPoint PDF 내보내기, Poppler 전 장 렌더, 시각 검토",
+  "official_submission_routes": [
+    "학생별로 공유된 Google Drive 폴더",
+    "공지된 이메일 경로"
+  ],
+  "submission_video": "RESEARCHER_RECORDING_PENDING",
+  "official_upload": "NOT_PERFORMED",
+  "zoom_oral_exam": "10분 1:1, 공지의 시간 선택 링크 사용, 1개 시간만 선택",
+  "cover": "성명·학번·조 반영. 제출일은 실제 제출 시 기입",
+  "data_course_acceptance": "UNCONFIRMED",
+  "pending_research": [
+    "전체 V5 상태 재검증",
+    "대표 f1 학습",
+    "새 독립 고충실도 참조 및 실험 확인"
+  ],
+  "artifacts": [
+    {
+      "file": "BlueOLED_Term_Paper_Final.md",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "51ea03d1e37775b7f61ac9e496cf1d10e0c4917562e445ca4ceee5ebdb313195"
+    },
+    {
+      "file": "BlueOLED_Term_Paper_Final.docx",
+      "scope": "LOCAL_ONLY"
+    },
+    {
+      "file": "BlueOLED_Term_Paper_Final.pdf",
+      "scope": "LOCAL_ONLY"
+    },
+    {
+      "file": "BlueOLED_Presentation_Final.pptx",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "49de4e7450425d2d0113c82e35f445bd6792465d2efc6c0ead0e103f6108829a"
+    },
+    {
+      "file": "BlueOLED_Presentation_Final.pdf",
+      "scope": "LOCAL_ONLY"
+    },
+    {
+      "file": "OLED_PPT_design_v1.6.md",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "df0d6c83115d32b77ce99ca1bb3b5ca248c30499ccccc0594c57ae699f0d2475"
+    },
+    {
+      "file": "presentation_script_10min.md",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "91e24354adcc6213bcdc598798ef1b426974111081c1f0fb924522ba6db043e1"
+    },
+    {
+      "file": "oral_exam_study_guide.md",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "130e89b27042315deb7173290a91b887a0b4d2899fafaab641420512b9c022c2"
+    },
+    {
+      "file": "oral_exam_question_bank.md",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "a4b81c91df2a5472b85687838bc656441b40bdf552e1238d69f1b93dfed63183"
+    },
+    {
+      "file": "final_research_audit.md",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "c3d90d014c7b69d481314ed8f080c7a5d2741df00de808b7cd1481cdfea01330"
+    },
+    {
+      "file": "literature_evidence_matrix.csv",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "e9f6d19d212f119679aee059f2e832387f3d50bb55ebd3923f430c0f2245f5a1"
+    },
+    {
+      "file": "v4_candidate_cards.md",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "39c6d0977e481ff06dac0102f883123485bdc39004179989ffce14e7ff8c0059"
+    },
+    {
+      "file": "controlled_property_ablation.csv",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "95591fbd6350cdd0cec2584560963f3e424d5b8b04f1aa832ee27fcd760cf367"
+    },
+    {
+      "file": "research_decision_summary.md",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "7744dc3032e66c4a3040d8877c9fa888536936bab6ea168e188a8662eec56ef7"
+    },
+    {
+      "file": "future_research_roadmap.md",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "95632bb965d77709e1222c4cb3f5beaa1c757d786b7edf537e230a6eab6a7c30"
+    },
+    {
+      "file": "submission_readiness.json",
+      "scope": "PUBLIC_SAFE"
+    },
+    {
+      "file": "README.md",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "13735f55c5de60f5253968dad8e3859a983d387446e2582376c7c8a01fb584b0"
+    }
+  ]
+}
