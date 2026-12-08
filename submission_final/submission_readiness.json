@@ -10,6 +10,7 @@
   "word_pdf_pages": 11,
   "slides": 16,
   "planned_narration_seconds": 600,
+  "presentation_design_version": "1.7",
   "spoken_hangul_syllables_in_draft": 2314,
   "timed_by_researcher": false,
   "local_regression_tests_passed": 29,
@@ -49,7 +50,7 @@
     {
       "file": "BlueOLED_Presentation_Final.pptx",
       "scope": "PUBLIC_SAFE",
-      "sha256": "49de4e7450425d2d0113c82e35f445bd6792465d2efc6c0ead0e103f6108829a"
+      "sha256": "3be3bb87570c7e854e361e1378eca8176baca036b7dbc499abb2fe439b97038f"
     },
     {
       "file": "BlueOLED_Presentation_Final.pdf",
@@ -61,9 +62,14 @@
       "sha256": "df0d6c83115d32b77ce99ca1bb3b5ca248c30499ccccc0594c57ae699f0d2475"
     },
     {
+      "file": "OLED_PPT_design_v1.7.md",
+      "scope": "PUBLIC_SAFE",
+      "sha256": "c128f7379f2e504611f622f82f668cc4fe5b042b8da85d87133fa147c14b1b2b"
+    },
+    {
       "file": "presentation_script_10min.md",
       "scope": "PUBLIC_SAFE",
-      "sha256": "91e24354adcc6213bcdc598798ef1b426974111081c1f0fb924522ba6db043e1"
+      "sha256": "c78e6ad0d926876e9bfb686a3cf4200db02e3ce5e050c17b1c0d99dfff42c204"
     },
     {
       "file": "oral_exam_study_guide.md",
@@ -112,7 +118,7 @@
     {
       "file": "README.md",
       "scope": "PUBLIC_SAFE",
-      "sha256": "13735f55c5de60f5253968dad8e3859a983d387446e2582376c7c8a01fb584b0"
+      "sha256": "bc899f0a02961dce2bb8f29fc5874b2e264ae3cacf74e2f5c54c815661b15771"
     }
   ]
 }

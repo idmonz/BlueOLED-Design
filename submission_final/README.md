@@ -5,7 +5,7 @@
 | 사용 목적 | 자료 |
 |---|---|
 | 최종 보고서 | [원고 Markdown](BlueOLED_Term_Paper_Final.md), 로컬 `BlueOLED_Term_Paper_Final.docx`와 `BlueOLED_Term_Paper_Final.pdf` |
-| 발표 | [16장 PowerPoint](BlueOLED_Presentation_Final.pptx), 로컬 `BlueOLED_Presentation_Final.pdf`, [설계 v1.6](OLED_PPT_design_v1.6.md), [10분 대본](presentation_script_10min.md) |
+| 발표 | [16장 PowerPoint](BlueOLED_Presentation_Final.pptx), 로컬 `BlueOLED_Presentation_Final.pdf`, [설계 v1.7](OLED_PPT_design_v1.7.md), [10분 대본](presentation_script_10min.md) |
 | 구두시험 | [전공 학습서](oral_exam_study_guide.md), [54개 질문과 해설](oral_exam_question_bank.md) |
 | 재현과 근거 | [최종 감사](final_research_audit.md), [문헌 45편](literature_evidence_matrix.csv), [V4 카드 25개](v4_candidate_cards.md), [통제 분석](controlled_property_ablation.csv) |
 | 연구자 역할과 이후 작업 | [D01–D11](research_decision_summary.md), [후속 연구 로드맵](future_research_roadmap.md), [제출 상태](submission_readiness.json) |
