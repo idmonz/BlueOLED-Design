@@ -1,5 +1,19 @@
 # BlueOLED-Design
 
+## 최신 제출본 v2.1
+
+간격 오차 보정에서 시작해 후보 회수 실패, 전이의 전자 상태 검증, 후보 재판정과 통제 순위 비교로 이어지는 최종 보고서다. 발표와 보충자료를 함께 확인할 수 있다.
+
+| 제출 및 검증 자료 | 내용 |
+|---|---|
+| [Term Paper v2](submission_final/BlueOLED_Term_Paper_Final_v2.md) | 이론, DB 감사, 실제 학습 방법, 결과와 후속 연구 |
+| [PowerPoint](submission_final/BlueOLED_Presentation_Final_v2.pptx) · [슬라이드 PDF](submission_final/BlueOLED_Presentation_Final_v2.pdf) | 16장 발표와 검증 근거 |
+| [보충자료 PDF](submission_final/supplementary_materials.pdf) · [V4 전체표](submission_final/v4_candidate_table.csv) | 25개 후보 구조·물성·원본 근거, 모델 지표 및 문헌 목록 |
+| [대본](submission_final/presentation_script_10min_v2.md) · [구두시험 학습서](submission_final/oral_exam_study_guide_v2.md) · [54문항](submission_final/oral_exam_question_bank_v2.md) | 발표와 구두 설명 연습 |
+| [최종 감사](submission_final/final_revision_audit.md) · [제출 상태](submission_final/submission_readiness_v2.json) | 수치·렌더 검증과 제출 준비 기록 |
+
+전체 파일과 이전 버전은 [제출 자료 안내](submission_final/README.md)에서 찾을 수 있다.
+
 청색 TADF 발광분자의 계산 선별, 전자 상태 대응, 다중 충실도 물성 예측을 연구한다. 공개 저장소에는 프로젝트 코드, 연구보고서, 검증표와 파생 실험 결과를 제공한다. [전자 상태 대응 감사](phase2_5/20261127-p25-01/state_alignment_audit_report.md)
 
 ## 처음 읽을 자료

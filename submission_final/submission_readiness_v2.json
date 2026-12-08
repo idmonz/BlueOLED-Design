@@ -1,0 +1,111 @@
+{
+  "revision": "v2.1",
+  "presentation_design": "v1.8",
+  "release_tag": "submission-v2.1",
+  "prior_submission_baseline": "ff8175f15277ca08c81d885045149238d9cb2515",
+  "research_baseline": "f97306b67dfc83c03cd325ba57e5c97c146228b6",
+  "decision_records_baseline": "f31eb3906d75f19b989b84b5b7a29bcfc1d96f5e",
+  "official_deadline": "2026-12-13T23:59:00+09:00",
+  "deadline_source": "사용자 제공 최종 강의 공지",
+  "submission_preparation": "PASS",
+  "course_database_acceptance": "UNCONFIRMED",
+  "official_submission_routes": [
+    "개인 공유 Drive 폴더",
+    "공지 지정 이메일"
+  ],
+  "actual_submission_date": "PENDING",
+  "oral_exam_timeslot": "UNCONFIRMED",
+  "official_upload": "NOT_PERFORMED",
+  "recording": "NOT_PERFORMED",
+  "narration_seconds_planned": 600,
+  "narration_real_timing": "PENDING",
+  "narration_draft_hangul_syllables": 2162,
+  "validation": {
+    "paper_pdf_pages": 15,
+    "supplement_pdf_pages": 10,
+    "slides_and_speaker_notes": 16,
+    "slide_native_tables": 7,
+    "slide_editable_charts": 2,
+    "academic_references": 45,
+    "acs_references_in_paper": 12,
+    "v4_candidate_rows": 25,
+    "oral_exam_questions": 54,
+    "regression_tests_passed": 29,
+    "controlled_replay_rows": 16,
+    "pdf_renderer": "Microsoft Word / PowerPoint"
+  },
+  "artifacts": [
+    {
+      "path": "BlueOLED_Term_Paper_Final_v2.md",
+      "visibility": "PUBLIC",
+      "sha256": "d51a6363db25760541233e27a6798688a431c1c883b80b62f6caff7c75103696"
+    },
+    {
+      "path": "BlueOLED_Term_Paper_Final_v2.docx",
+      "visibility": "LOCAL_ONLY"
+    },
+    {
+      "path": "BlueOLED_Term_Paper_Final_v2.pdf",
+      "visibility": "LOCAL_ONLY"
+    },
+    {
+      "path": "BlueOLED_Presentation_Final_v2.pptx",
+      "visibility": "PUBLIC",
+      "sha256": "541ea2644607ec060b8c4cafa86adb182d08017baf9840e69ed7343a144a4642"
+    },
+    {
+      "path": "BlueOLED_Presentation_Final_v2.pdf",
+      "visibility": "PUBLIC",
+      "sha256": "3ffd4efeb8ccb14ad187f8f619747a0ebc393f1141f5a0b11591ef2147fcd1bd"
+    },
+    {
+      "path": "supplementary_materials.pdf",
+      "visibility": "PUBLIC",
+      "sha256": "f5b48f5f802f1ded66e107c5363fbd0af8e84d160e5a46e21f2df59d2ec60b65"
+    },
+    {
+      "path": "OLED_PPT_design_v1.8.md",
+      "visibility": "PUBLIC",
+      "sha256": "c38d4432522e567c7790225678c07355bcf47c76d2dce3a8fd8e89cb86535a2f"
+    },
+    {
+      "path": "presentation_script_10min_v2.md",
+      "visibility": "PUBLIC",
+      "sha256": "9d97fceca3b1c8738c75d7fc426a817d26fe2799958760a2e360c6fd78c0426e"
+    },
+    {
+      "path": "oral_exam_study_guide_v2.md",
+      "visibility": "PUBLIC",
+      "sha256": "966dab542dfb8fb13b96d7b3d7fcde72744ad5ab74dc39aab246bad94fb10309"
+    },
+    {
+      "path": "oral_exam_question_bank_v2.md",
+      "visibility": "PUBLIC",
+      "sha256": "449a6635fe493c38ef9e2183424ecf3523bda2ea6841eb54f57969e782ff05ad"
+    },
+    {
+      "path": "literature_evidence_matrix.csv",
+      "visibility": "PUBLIC",
+      "sha256": "e9f6d19d212f119679aee059f2e832387f3d50bb55ebd3923f430c0f2245f5a1"
+    },
+    {
+      "path": "v4_candidate_table.csv",
+      "visibility": "PUBLIC",
+      "sha256": "e0dbc8b70cf2b706ee837d7ebf5c729c069f77ec06be7530d1eddc53c8308bf9"
+    },
+    {
+      "path": "final_revision_audit.md",
+      "visibility": "PUBLIC",
+      "sha256": "4b4d22c449a2d1efbfce74b5996c54bab019dfb95e44ceccc5224d62e3387444"
+    },
+    {
+      "path": "submission_readiness_v2.json",
+      "visibility": "PUBLIC"
+    },
+    {
+      "path": "assets/joint_energy_v2.png",
+      "visibility": "PUBLIC",
+      "sha256": "e6fd210d98879d9d1e7d1cc1a1d60bd2ea860539e1d408efed36bb63c6fcf978"
+    }
+  ]
+}

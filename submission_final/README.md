@@ -1,5 +1,17 @@
 # BlueOLED-Design 최종 제출 패키지
 
+## 제출 개정 v2.1
+
+| 자료 | 파일 |
+|---|---|
+| 원고 | [Term Paper v2](BlueOLED_Term_Paper_Final_v2.md), 로컬 Word와 PDF |
+| 발표 | [PowerPoint v2](BlueOLED_Presentation_Final_v2.pptx) · [PDF](BlueOLED_Presentation_Final_v2.pdf) · [설계 v1.8](OLED_PPT_design_v1.8.md) |
+| 보충자료 | [PDF](supplementary_materials.pdf) · [문헌 45편 근거표](literature_evidence_matrix.csv) · [V4 전체 후보표](v4_candidate_table.csv) · [25개 구조 카드](v4_candidate_cards.md) |
+| 연습 | [10분 대본](presentation_script_10min_v2.md) · [학습서](oral_exam_study_guide_v2.md) · [54문항](oral_exam_question_bank_v2.md) |
+| 검증 | [최종 개정 감사](final_revision_audit.md) · [제출 상태](submission_readiness_v2.json) |
+
+## 제출 안내와 이전 판
+
 내부 완료 목표는 **2026년 12월 10일**, 공지상 공식 마감은 **2026년 12월 13일 일요일 23:59 KST**다. 제출은 학생에게 공유될 Drive 경로 또는 공지의 이메일 경로를 사용한다. 한국어 10분 영상과 10분 1:1 Zoom 구두시험 안내를 반영했다. 제출 및 예약은 별도다.
 
 | 사용 목적 | 자료 |
